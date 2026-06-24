@@ -1,0 +1,309 @@
+[
+  {
+    "sample_id": "pair_0000_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is a band from Indianapolis, Indiana",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Telos is an album by Forevermore",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indianapolis, Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "Telos was an album by a band who formed in what city?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "agentic-rag",
+    "metadata": {}
+  },
+  {
+    "sample_id": "pair_0001_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "2015 Masters Tournament",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jordan Spieth was born in 1993",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Jordan Spieth participated in the 2015 Masters Tournament",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "2015 Masters Tournament",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "A golfer born in 1993 participated in which tournament?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "agentic-rag",
+    "metadata": {}
+  },
+  {
+    "sample_id": "pair_0000_miss",
+    "predicted_state": "conflicting",
+    "predicted_action": "report-conflict",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is an American Christian metal band from Indianapolis, Indiana, formed in 2009.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "\"Telos\" is their first work on the label.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "The evidence mentions 'Telos' as an album by Forevermore from Indianapolis, but the Ramones and Los Microwaves are also mentioned, which could lead to confusion about which band the question refers to.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "Telos was an album by a band who formed in what city?"
+        ],
+        "new_doc_ids": [],
+        "state": "conflicting",
+        "action": "report-conflict",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "agentic-rag",
+    "metadata": {}
+  },
+  {
+    "sample_id": "pair_0001_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "2015 Masters Tournament",
+        "claims": [
+          {
+            "claim_id": "v1_c0",
+            "text": "Jordan Spieth was born in 1993",
+            "source_answer_idx": 1
+          },
+          {
+            "claim_id": "v1_c1",
+            "text": "Jordan Spieth won the 2015 Masters Tournament",
+            "source_answer_idx": 1
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 1,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "2015 Masters Tournament",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "A golfer born in 1993 participated in which tournament?"
+        ],
+        "new_doc_ids": [],
+        "state": "missing",
+        "action": "retrieve-more",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      },
+      {
+        "round_idx": 1,
+        "queries": [
+          "golfers born in 1993 2015 Masters participants"
+        ],
+        "new_doc_ids": [
+          "pair_0001_miss_9"
+        ],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 5
+      }
+    ],
+    "cost": {
+      "llm_calls": 5.0,
+      "rounds": 2.0,
+      "budget": 30.0
+    },
+    "method": "agentic-rag",
+    "metadata": {}
+  }
+]

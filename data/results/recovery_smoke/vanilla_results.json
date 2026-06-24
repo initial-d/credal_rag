@@ -1,0 +1,195 @@
+[
+  {
+    "sample_id": "pair_0000_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is a band from Indianapolis, Indiana",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Telos is an album by Forevermore",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indianapolis, Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indianapolis, Indiana"
+    }
+  },
+  {
+    "sample_id": "pair_0001_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "2015 Masters Tournament",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jordan Spieth was born in 1993",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Jordan Spieth participated in the 2015 Masters Tournament",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "2015 Masters Tournament",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "2015 Masters Tournament"
+    }
+  },
+  {
+    "sample_id": "pair_0001_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence of a golfer born in 1993 participating in any tournament."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0000_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is an American Christian metal band from Indianapolis, Indiana, formed in 2009.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "\"Telos\" is their first work on the label.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indianapolis, Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indianapolis, Indiana"
+    }
+  }
+]

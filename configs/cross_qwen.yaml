@@ -1,0 +1,72 @@
+models:
+  decomposer: alibaba/qwen3.5-35b-a3b
+  query_rewriter: alibaba/qwen3.5-35b-a3b
+  answer_generator: alibaba/qwen3.5-35b-a3b
+  claim_extractor: alibaba/qwen3.5-35b-a3b
+  claim_verifier: alibaba/qwen3.5-35b-a3b
+  intent_analyzer: alibaba/qwen3.5-35b-a3b
+  cross_answer_check: alibaba/qwen3.5-35b-a3b
+  need_coverage: alibaba/qwen3.5-35b-a3b
+  gap_query_gen: alibaba/qwen3.5-35b-a3b
+  clarification: alibaba/qwen3.5-35b-a3b
+  conflict_report: alibaba/qwen3.5-35b-a3b
+  abstention: alibaba/qwen3.5-35b-a3b
+  underspecified_injector: alibaba/qwen3.5-35b-a3b
+  outdated_injector: alibaba/qwen3.5-35b-a3b
+
+api:
+  base_url: https://api.360.cn/v1
+  # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
+
+retrieval:
+  num_query_variants: 3
+  top_k: 5
+  method: bm25
+
+pipeline:
+  max_claims_per_answer: 8
+  max_evidence_docs_for_verification: 10
+
+controller:
+  type: rule
+
+loop:
+  max_rounds: 3
+  budget_calls: 30
+  early_stop: true
+
+thresholds:
+  coverage: 0.5
+  support: 0.5
+  conflict: 0.3
+  disagreement: 0.5
+  novelty: 0.1
+  intent_ambiguity: 0.25
+  freshness: 0.2
+
+data:
+  hotpotqa_split: validation
+  total_samples: 240
+  num_samples_per_state: 40
+  states: [sufficient, missing, conflicting, unanswerable, underspecified, outdated]
+  raw_dir: data/raw
+  benchmark_dir: data/benchmark
+  results_dir: data/results
+
+openai:
+  max_retries: 3
+  retry_delay: 2.0
+  timeout: 60
+  temperature_answer: 0.3
+  temperature_claims: 0.0
+  temperature_decomposer: 0.0
+  temperature_rewriter: 0.5
+
+embedding:
+  model: all-MiniLM-L6-v2
+
+learned_classifier:
+  backends: [logistic, xgboost]
+  cv_folds: 5
+  random_state: 42
+  models_dir: data/models

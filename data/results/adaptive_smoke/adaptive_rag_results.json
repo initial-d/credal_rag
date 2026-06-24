@@ -1,0 +1,372 @@
+[
+  {
+    "sample_id": "suff_0000",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Netherlands",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Party for Freedom is a Dutch political party",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Eric Lucassen was born in Amsterdam and was a member of the Party for Freedom",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Netherlands",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "What country of origin does Eric Lucassen and Party for Freedom have in common?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "adaptive-rag",
+    "metadata": {
+      "complexity": "A",
+      "initial_answer": "Netherlands"
+    }
+  },
+  {
+    "sample_id": "suff_0001",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Sandy Bentley and Amanda (Mandy) Bentley",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Sandy Bentley and her sister Amanda (Mandy) Bentley were Hugh Hefner's live-in lovers at the Playboy Mansion during 1999 and 2000.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Sandy Bentley and Amanda (Mandy) Bentley",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "Who were the live-in lovers of the founder of \"Playboy\" magazine in 1999 and 2000?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "adaptive-rag",
+    "metadata": {
+      "complexity": "A",
+      "initial_answer": "Sandy Bentley and Amanda (Mandy) Bentley"
+    }
+  },
+  {
+    "sample_id": "suff_0002",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Fran",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Miriam Margolyes played Mim in the sitcom 'Bucket'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Frog Stone played Fran, Mim's daughter in 'Bucket'",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Fran",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "The actor of Professor Sprout in \"Harry Potter\" acted as a mother in a sitcom. In that sitcom, what was the daughter's name?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "adaptive-rag",
+    "metadata": {
+      "complexity": "A",
+      "initial_answer": "Fran"
+    }
+  },
+  {
+    "sample_id": "suff_0003",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "bands",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Om is an American heavy metal band",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Six Organs of Admittance is a band",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "Om / Six Organs of Admittance is a split 7\" by the bands Om and Six Organs of Admittance",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "bands",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          " Om and SIx Organs of Admittance are both what?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "adaptive-rag",
+    "metadata": {
+      "complexity": "A",
+      "initial_answer": "bands"
+    }
+  },
+  {
+    "sample_id": "suff_0004",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Fulgencio Batista",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Fulgencio Batista overthrew Carlos Prio in a military coup.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Mary Tarrero-Serrano was the wife of Carlos Prio.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Fulgencio Batista",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [
+      {
+        "round_idx": 0,
+        "queries": [
+          "What Cuban preisdent overthrew Mary Tarrero-Serrano?"
+        ],
+        "new_doc_ids": [],
+        "state": "sufficient",
+        "action": "answer",
+        "features": {
+          "need_coverage": 0.0,
+          "answer_support": 0.0,
+          "source_conflict": 0.0,
+          "answer_disagreement": 0.0,
+          "claim_disagreement": 0.0,
+          "retrieval_novelty": 1.0,
+          "intent_ambiguity": 0.0,
+          "freshness": 1.0,
+          "critical_need_recall": 1.0
+        },
+        "llm_calls": 2
+      }
+    ],
+    "cost": {
+      "llm_calls": 2.0,
+      "rounds": 1.0,
+      "budget": 30.0
+    },
+    "method": "adaptive-rag",
+    "metadata": {
+      "complexity": "A",
+      "initial_answer": "Fulgencio Batista"
+    }
+  }
+]

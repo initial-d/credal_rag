@@ -1,0 +1,43 @@
+# ---- Secrets (NEVER commit) ----
+get_360api_results.py
+configs/cross_gemini.yaml
+*.key
+.env
+
+# ---- Paper & project notes (excluded by request) ----
+paper/
+Claude.md
+CLAUDE.md
+
+# ---- LLM cache & raw datasets (large, reproducible) ----
+data/cache/
+data/raw/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Scratch / logs ----
+tmp/
+*.log
+
+# ---- LaTeX build artifacts ----
+*.aux
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+paper/main.pdf
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

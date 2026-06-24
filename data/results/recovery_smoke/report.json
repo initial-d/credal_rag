@@ -1,0 +1,214 @@
+{
+  "vanilla": {
+    "n": 4,
+    "answer_quality": {
+      "sufficient": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.5,
+        "final_em": 0.0,
+        "final_f1": 0.5
+      },
+      "__all__": {
+        "n": 4,
+        "initial_em": 0.0,
+        "initial_f1": 0.41666666666666663,
+        "final_em": 0.0,
+        "final_f1": 0.41666666666666663
+      },
+      "missing": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.3333333333333333,
+        "final_em": 0.0,
+        "final_f1": 0.3333333333333333
+      }
+    },
+    "recovery": {
+      "recovery_em": 0.0,
+      "recovery_f1": 0.0,
+      "n_initial_wrong_em": 2,
+      "n_initial_wrong_f1": 1
+    },
+    "no_harm": {
+      "no_harm_f1": 1.0,
+      "no_harm_em": 1.0,
+      "n": 2
+    },
+    "hidden_evidence": {
+      "hidden_recall_post": 0.0,
+      "post_retrieval_precision": 0.0,
+      "n": 2
+    },
+    "control": {
+      "pairwise_control_acc": 0.0,
+      "suff_to_answer": 1.0,
+      "miss_to_retrieve": 0.0,
+      "n_pairs": 2
+    },
+    "cost": {
+      "avg_llm_calls": 1.0,
+      "avg_rounds": 1.0,
+      "n": 4
+    }
+  },
+  "always_retrieve": {
+    "n": 4,
+    "answer_quality": {
+      "sufficient": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.5,
+        "final_em": 0.0,
+        "final_f1": 0.5
+      },
+      "__all__": {
+        "n": 4,
+        "initial_em": 0.0,
+        "initial_f1": 0.41666666666666663,
+        "final_em": 0.0,
+        "final_f1": 0.5
+      },
+      "missing": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.3333333333333333,
+        "final_em": 0.0,
+        "final_f1": 0.5
+      }
+    },
+    "recovery": {
+      "recovery_em": 0.0,
+      "recovery_f1": 0.0,
+      "n_initial_wrong_em": 2,
+      "n_initial_wrong_f1": 1
+    },
+    "no_harm": {
+      "no_harm_f1": 1.0,
+      "no_harm_em": 1.0,
+      "n": 2
+    },
+    "hidden_evidence": {
+      "hidden_recall_post": 1.0,
+      "post_retrieval_precision": 1.0,
+      "n": 2
+    },
+    "control": {
+      "pairwise_control_acc": 0.0,
+      "suff_to_answer": 1.0,
+      "miss_to_retrieve": 0.0,
+      "n_pairs": 2
+    },
+    "cost": {
+      "avg_llm_calls": 2.0,
+      "avg_rounds": 2.0,
+      "n": 4
+    }
+  },
+  "agentic": {
+    "n": 4,
+    "answer_quality": {
+      "sufficient": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.5,
+        "final_em": 0.0,
+        "final_f1": 0.5
+      },
+      "__all__": {
+        "n": 4,
+        "initial_em": 0.0,
+        "initial_f1": 0.34848484848484845,
+        "final_em": 0.0,
+        "final_f1": 0.34848484848484845
+      },
+      "missing": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.19696969696969696,
+        "final_em": 0.0,
+        "final_f1": 0.19696969696969696
+      }
+    },
+    "recovery": {
+      "recovery_em": 0.0,
+      "recovery_f1": 0.0,
+      "n_initial_wrong_em": 2,
+      "n_initial_wrong_f1": 2
+    },
+    "no_harm": {
+      "no_harm_f1": 1.0,
+      "no_harm_em": 1.0,
+      "n": 2
+    },
+    "hidden_evidence": {
+      "hidden_recall_post": 0.5,
+      "post_retrieval_precision": 1.0,
+      "n": 2
+    },
+    "control": {
+      "pairwise_control_acc": 0.0,
+      "suff_to_answer": 1.0,
+      "miss_to_retrieve": 0.0,
+      "n_pairs": 2
+    },
+    "cost": {
+      "avg_llm_calls": 2.75,
+      "avg_rounds": 1.25,
+      "n": 4
+    }
+  },
+  "oesc": {
+    "n": 4,
+    "answer_quality": {
+      "sufficient": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.5,
+        "final_em": 0.0,
+        "final_f1": 0.3333333333333333
+      },
+      "__all__": {
+        "n": 4,
+        "initial_em": 0.0,
+        "initial_f1": 0.41666666666666663,
+        "final_em": 0.0,
+        "final_f1": 0.3333333333333333
+      },
+      "missing": {
+        "n": 2,
+        "initial_em": 0.0,
+        "initial_f1": 0.3333333333333333,
+        "final_em": 0.0,
+        "final_f1": 0.3333333333333333
+      }
+    },
+    "recovery": {
+      "recovery_em": 0.0,
+      "recovery_f1": 0.0,
+      "n_initial_wrong_em": 2,
+      "n_initial_wrong_f1": 1
+    },
+    "no_harm": {
+      "no_harm_f1": 0.5,
+      "no_harm_em": 1.0,
+      "n": 2
+    },
+    "hidden_evidence": {
+      "hidden_recall_post": 0.0,
+      "post_retrieval_precision": 0.0,
+      "n": 2
+    },
+    "control": {
+      "pairwise_control_acc": 0.0,
+      "suff_to_answer": 0.5,
+      "miss_to_retrieve": 0.0,
+      "n_pairs": 2
+    },
+    "cost": {
+      "avg_llm_calls": 12.75,
+      "avg_rounds": 1.0,
+      "n": 4
+    }
+  }
+}

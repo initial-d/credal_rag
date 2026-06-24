@@ -1,0 +1,72 @@
+models:
+  decomposer: volcengine/doubao-seed-1-8
+  query_rewriter: volcengine/doubao-seed-1-8
+  answer_generator: volcengine/doubao-seed-1-8
+  claim_extractor: volcengine/doubao-seed-1-8
+  claim_verifier: volcengine/doubao-seed-1-8
+  intent_analyzer: volcengine/doubao-seed-1-8
+  cross_answer_check: volcengine/doubao-seed-1-8
+  need_coverage: volcengine/doubao-seed-1-8
+  gap_query_gen: volcengine/doubao-seed-1-8
+  clarification: volcengine/doubao-seed-1-8
+  conflict_report: volcengine/doubao-seed-1-8
+  abstention: volcengine/doubao-seed-1-8
+  underspecified_injector: volcengine/doubao-seed-1-8
+  outdated_injector: volcengine/doubao-seed-1-8
+
+api:
+  base_url: https://api.360.cn/v1
+  # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
+
+retrieval:
+  num_query_variants: 3
+  top_k: 5
+  method: bm25
+
+pipeline:
+  max_claims_per_answer: 8
+  max_evidence_docs_for_verification: 10
+
+controller:
+  type: rule
+
+loop:
+  max_rounds: 3
+  budget_calls: 30
+  early_stop: true
+
+thresholds:
+  coverage: 0.5
+  support: 0.5
+  conflict: 0.3
+  disagreement: 0.5
+  novelty: 0.1
+  intent_ambiguity: 0.25
+  freshness: 0.2
+
+data:
+  hotpotqa_split: validation
+  total_samples: 240
+  num_samples_per_state: 40
+  states: [sufficient, missing, conflicting, unanswerable, underspecified, outdated]
+  raw_dir: data/raw
+  benchmark_dir: data/benchmark
+  results_dir: data/results
+
+openai:
+  max_retries: 3
+  retry_delay: 2.0
+  timeout: 60
+  temperature_answer: 0.3
+  temperature_claims: 0.0
+  temperature_decomposer: 0.0
+  temperature_rewriter: 0.5
+
+embedding:
+  model: all-MiniLM-L6-v2
+
+learned_classifier:
+  backends: [logistic, xgboost]
+  cv_folds: 5
+  random_state: 42
+  models_dir: data/models

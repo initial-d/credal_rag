@@ -1,0 +1,136 @@
+{
+  "n_seeds": 5,
+  "tune_mean": 0.45,
+  "tune_std": 0.014907119849998594,
+  "test_mean": 0.4583333333333333,
+  "test_std": 0.014907119849998594,
+  "gap_mean": -0.008333333333333304,
+  "gap_std": 0.029814239699997188,
+  "per_seed": [
+    {
+      "seed": 0,
+      "tune_acc": 0.43333333333333335,
+      "test_acc": 0.475,
+      "gap": -0.04166666666666663,
+      "test_per_state_acc": {
+        "conflicting": 0.8,
+        "missing": 0.45,
+        "outdated": 0.0,
+        "sufficient": 0.5,
+        "unanswerable": 0.85,
+        "underspecified": 0.25
+      },
+      "best_thresholds": {
+        "coverage": 0.2,
+        "support": 0.2,
+        "conflict": 0.2,
+        "intent_ambiguity": 0.15,
+        "freshness": 0.1,
+        "unanswerable_coverage": 0.05,
+        "unanswerable_support": 0.1,
+        "critical_need": 0.7,
+        "disagreement": 0.5
+      }
+    },
+    {
+      "seed": 1,
+      "tune_acc": 0.4666666666666667,
+      "test_acc": 0.44166666666666665,
+      "gap": 0.025000000000000022,
+      "test_per_state_acc": {
+        "conflicting": 0.7,
+        "missing": 0.55,
+        "outdated": 0.0,
+        "sufficient": 0.45,
+        "unanswerable": 0.75,
+        "underspecified": 0.2
+      },
+      "best_thresholds": {
+        "coverage": 0.2,
+        "support": 0.2,
+        "conflict": 0.2,
+        "intent_ambiguity": 0.15,
+        "freshness": 0.1,
+        "unanswerable_coverage": 0.05,
+        "unanswerable_support": 0.1,
+        "critical_need": 0.7,
+        "disagreement": 0.5
+      }
+    },
+    {
+      "seed": 2,
+      "tune_acc": 0.43333333333333335,
+      "test_acc": 0.475,
+      "gap": -0.04166666666666663,
+      "test_per_state_acc": {
+        "conflicting": 0.75,
+        "missing": 0.55,
+        "outdated": 0.0,
+        "sufficient": 0.5,
+        "unanswerable": 0.75,
+        "underspecified": 0.3
+      },
+      "best_thresholds": {
+        "coverage": 0.2,
+        "support": 0.2,
+        "conflict": 0.2,
+        "intent_ambiguity": 0.15,
+        "freshness": 0.1,
+        "unanswerable_coverage": 0.05,
+        "unanswerable_support": 0.1,
+        "critical_need": 0.7,
+        "disagreement": 0.5
+      }
+    },
+    {
+      "seed": 3,
+      "tune_acc": 0.45,
+      "test_acc": 0.4583333333333333,
+      "gap": -0.008333333333333304,
+      "test_per_state_acc": {
+        "conflicting": 0.75,
+        "missing": 0.5,
+        "outdated": 0.0,
+        "sufficient": 0.45,
+        "unanswerable": 0.75,
+        "underspecified": 0.3
+      },
+      "best_thresholds": {
+        "coverage": 0.2,
+        "support": 0.2,
+        "conflict": 0.2,
+        "intent_ambiguity": 0.15,
+        "freshness": 0.1,
+        "unanswerable_coverage": 0.05,
+        "unanswerable_support": 0.1,
+        "critical_need": 0.7,
+        "disagreement": 0.5
+      }
+    },
+    {
+      "seed": 4,
+      "tune_acc": 0.4666666666666667,
+      "test_acc": 0.44166666666666665,
+      "gap": 0.025000000000000022,
+      "test_per_state_acc": {
+        "conflicting": 0.7,
+        "missing": 0.45,
+        "outdated": 0.0,
+        "sufficient": 0.3,
+        "unanswerable": 0.8,
+        "underspecified": 0.4
+      },
+      "best_thresholds": {
+        "coverage": 0.2,
+        "support": 0.2,
+        "conflict": 0.2,
+        "intent_ambiguity": 0.15,
+        "freshness": 0.1,
+        "unanswerable_coverage": 0.05,
+        "unanswerable_support": 0.1,
+        "critical_need": 0.7,
+        "disagreement": 0.5
+      }
+    }
+  ]
+}

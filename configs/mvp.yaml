@@ -1,0 +1,46 @@
+models:
+  decomposer: huaweicloud/deepseek-v3
+  query_rewriter: huaweicloud/deepseek-v3
+  answer_generator: huaweicloud/deepseek-v3
+  claim_extractor: huaweicloud/deepseek-v3
+  claim_verifier: huaweicloud/deepseek-v3
+
+api:
+  base_url: https://api.360.cn/v1
+  # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
+
+retrieval:
+  num_query_variants: 3
+  top_k: 5
+  method: bm25
+
+pipeline:
+  max_claims_per_answer: 8
+  max_evidence_docs_for_verification: 10
+
+thresholds:
+  coverage: 0.5
+  support: 0.5
+  conflict: 0.3
+  disagreement: 0.5
+  novelty: 0.1
+
+data:
+  hotpotqa_split: validation
+  num_samples_per_state: 20
+  total_samples: 80
+  raw_dir: data/raw
+  benchmark_dir: data/benchmark
+  results_dir: data/results
+
+openai:
+  max_retries: 3
+  retry_delay: 2.0
+  timeout: 60
+  temperature_answer: 0.3
+  temperature_claims: 0.0
+  temperature_decomposer: 0.0
+  temperature_rewriter: 0.5
+
+embedding:
+  model: all-MiniLM-L6-v2

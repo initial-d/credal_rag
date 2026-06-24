@@ -1,0 +1,3898 @@
+[
+  {
+    "sample_id": "pair_0002_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Hovsep Pushman",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Hovsep Pushman was known for his contemplative still lifes and sensitive portraits of women",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Hovsep Pushman was most closely associated with the Grand Central Art Galleries, which represented him from its opening in 1922 until his death in 1966",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence found about Armen Chakmakian's works being seen in an art gallery"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Hovsep Pushman",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Hovsep Pushman"
+    }
+  },
+  {
+    "sample_id": "pair_0004_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Exeter College, Oxford",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Tariq Ali read PPE at Exeter College, Oxford.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Extreme Centre: A Warning is a book by Tariq Ali.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Exeter College, Oxford",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Exeter College, Oxford"
+    }
+  },
+  {
+    "sample_id": "pair_0003_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Samantha Cristoforetti",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Samantha Cristoforetti is known as the first person who brewed an espresso coffee in space.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Samantha Cristoforetti",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Samantha Cristoforetti"
+    }
+  },
+  {
+    "sample_id": "pair_0002_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Hovsep Pushman",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Armen Chakmakian is a musician, composer, recording artist, and producer",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Althea Thauberger is an artist whose work has been exhibited in various galleries",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "Alison Norlen is a visual artist with works in public collections",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence about Hovsep Pushman's works in galleries, but Armen Chakmakian is not a visual artist"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Hovsep Pushman",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Hovsep Pushman"
+    }
+  },
+  {
+    "sample_id": "pair_0003_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Samantha Cristoforetti",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Samantha Cristoforetti is the first person who brewed an espresso coffee in space.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Samantha Cristoforetti",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Samantha Cristoforetti"
+    }
+  },
+  {
+    "sample_id": "pair_0001_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence of a golfer born in 1993 participating in any tournament."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0001_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "2015 Masters Tournament",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jordan Spieth was born in 1993",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Jordan Spieth participated in the 2015 Masters Tournament",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "2015 Masters Tournament",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "2015 Masters Tournament"
+    }
+  },
+  {
+    "sample_id": "pair_0000_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is a band from Indianapolis, Indiana",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Telos is an album by Forevermore",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indianapolis, Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indianapolis, Indiana"
+    }
+  },
+  {
+    "sample_id": "pair_0000_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indianapolis, Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Forevermore is an American Christian metal band from Indianapolis, Indiana, formed in 2009.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "\"Telos\" is their first work on the label.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indianapolis, Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indianapolis, Indiana"
+    }
+  },
+  {
+    "sample_id": "pair_0005_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Peter Kay's Car Share",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Sian Gibson co-wrote the comedy series 'Peter Kay's Car Share'",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Peter Kay's Car Share",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Peter Kay's Car Share"
+    }
+  },
+  {
+    "sample_id": "pair_0005_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Peter Kay's Car Share",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Sian Gibson co-wrote 'Peter Kay's Car Share'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "'Peter Kay's Car Share' is a British sitcom set around a supermarket and car share scheme",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Peter Kay's Car Share",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Peter Kay's Car Share"
+    }
+  },
+  {
+    "sample_id": "pair_0006_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "the Sun",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Gary L. Bennett worked on the Ulysses space mission",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Ulysses's primary mission was to orbit the Sun and study it at all latitudes",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "conflict: Bennett also worked on Voyager and Galileo, but their primary destinations are not mentioned in the evidence"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "the Sun",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "the Sun"
+    }
+  },
+  {
+    "sample_id": "pair_0004_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided about the college Tariq Ali attended"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0008_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "6 miles east of Carson City",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Moonlite BunnyRanch is 6 mi east of Carson City.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": "The exact time in minutes to travel 6 miles is not provided."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "6 miles east of Carson City",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "6 miles east of Carson City"
+    }
+  },
+  {
+    "sample_id": "pair_0008_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "6 miles east of Carson City",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Moonlite BunnyRanch is 6 mi east of Carson City.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.9,
+        "evidence_view_idx": 0,
+        "missing_info": "The exact time in minutes to travel 6 miles is not specified."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "6 miles east of Carson City",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "6 miles east of Carson City"
+    }
+  },
+  {
+    "sample_id": "pair_0007_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Art Bell",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Art Bell was the original host of 'Coast to Coast AM'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Art Bell is an author",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence links Art Bell to the book 'The Coming Global Superstorm'"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Art Bell",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Art Bell"
+    }
+  },
+  {
+    "sample_id": "pair_0006_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "the Sun",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Ulysses' primary mission was to orbit the Sun and study it at all latitudes",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "no direct evidence linking Gary L. Bennett to Ulysses or other missions"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "the Sun",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "the Sun"
+    }
+  },
+  {
+    "sample_id": "pair_0010_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Polvo",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Polvo is an American indie noise rock band from Chapel Hill, North Carolina.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Polvo",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Polvo"
+    }
+  },
+  {
+    "sample_id": "pair_0009_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Eleventh Dream Day is from Chicago, Illinois, and The Shins are from Albuquerque, New Mexico",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Eleventh Dream Day is an American alternative rock band from Chicago, Illinois",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Shins are an American indie rock band from Albuquerque, New Mexico",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Eleventh Dream Day is from Chicago, Illinois, and The Shins are from Albuquerque, New Mexico",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Eleventh Dream Day is from Chicago, Illinois, and The Shins are from Albuquerque, New Mexico"
+    }
+  },
+  {
+    "sample_id": "pair_0007_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Art Bell",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Coming Global Superstorm is a book by Art Bell and Whitley Strieber",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Art Bell was the original host of the radio program 'Coast to Coast AM'",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": "Whitley Strieber is also a co-author of the book, but there is no evidence he hosted 'Coast to Coast AM'"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Art Bell",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Art Bell"
+    }
+  },
+  {
+    "sample_id": "pair_0011_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Texas Christian University was established first",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Texas Christian University was established in 1873",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Waco Female College, a precursor of Texas Christian University, opened in 1857",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided for the establishment date of the University of Washington"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Texas Christian University was established first",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Texas Christian University was established first"
+    }
+  },
+  {
+    "sample_id": "pair_0012_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Northeast megalopolis includes the major cities of Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C."
+    }
+  },
+  {
+    "sample_id": "pair_0010_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Polvo",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Black Keys are from Akron, Ohio",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Polvo is not mentioned in the evidence, but The Black Keys are confirmed to be from Ohio",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence about Polvo's origin is provided, but The Black Keys are confirmed to be from Ohio, not Chapel Hill, North Carolina"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Polvo",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Polvo"
+    }
+  },
+  {
+    "sample_id": "pair_0013_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Bazhong has a higher population",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Bazhong's population was 3,284,000 at the 2013 census",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Kaiyuan's population is not provided in the evidence",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "Kaiyuan's population data is missing"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Bazhong has a higher population",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Bazhong has a higher population"
+    }
+  },
+  {
+    "sample_id": "pair_0011_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "University of Washington",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Texas Christian University was established in 1873.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "University of Washington was established in 1861.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "University of Washington",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "University of Washington"
+    }
+  },
+  {
+    "sample_id": "pair_0009_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Eleventh Dream Day is from Chicago, Illinois, United States; The Shins' origin is not specified in the evidence.",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Eleventh Dream Day is an American alternative rock band from Chicago, Illinois, United States.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "The Shins' origin is not specified in the evidence."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Eleventh Dream Day is from Chicago, Illinois, United States; The Shins' origin is not specified in the evidence.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Eleventh Dream Day is from Chicago, Illinois, United States; The Shins' origin is not specified in the evidence."
+    }
+  },
+  {
+    "sample_id": "pair_0013_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No population data provided for Bazhong or Kaiyuan, Liaoning"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0012_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Northeast megalopolis includes the major cities of Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C."
+    }
+  },
+  {
+    "sample_id": "pair_0014_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Prudential Center",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Prudential Center is the home of the New Jersey Devils",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Prudential Center is the home of the Seton Hall Pirates men's basketball team",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Prudential Center",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Prudential Center"
+    }
+  },
+  {
+    "sample_id": "pair_0014_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Prudential Center in Newark, New Jersey",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Seton Hall Pirates played home games at the Prudential Center in Newark, New Jersey during the 2011–12, 2012–13, and 2016–17 seasons.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided about the New Jersey Devils' home venue."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Prudential Center in Newark, New Jersey",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Prudential Center in Newark, New Jersey"
+    }
+  },
+  {
+    "sample_id": "pair_0015_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "nominated for the Academy Award for Best Animated Feature",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "House of Many Ways is set in the same world as Howl's Moving Castle",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Howl's Moving Castle was adapted into an animated film nominated for the Academy Award for Best Animated Feature",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "nominated for the Academy Award for Best Animated Feature",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "nominated for the Academy Award for Best Animated Feature"
+    }
+  },
+  {
+    "sample_id": "pair_0016_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Sir Nicholas Winterton",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jane Ann, Lady Winterton is married to Sir Nicholas Winterton",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Sir Nicholas Winterton is a former Conservative MP",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not confirm if Sir Nicholas Winterton was the MP for Macclesfield, only that he was a former Conservative MP"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Sir Nicholas Winterton",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Sir Nicholas Winterton"
+    }
+  },
+  {
+    "sample_id": "pair_0018_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Greek Fire originated in a more southern location",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Greek Fire is from St. Louis, Missouri",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Smashing Pumpkins originated in Chicago, Illinois",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Greek Fire originated in a more southern location",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Greek Fire originated in a more southern location"
+    }
+  },
+  {
+    "sample_id": "pair_0015_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "House of Many Ways is set in the same world as 'Howl's Moving Castle', which was adapted into an animated film nominated for the Academy Award for Best Animated Feature.",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "House of Many Ways is set in the same world as 'Howl's Moving Castle'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "'Howl's Moving Castle' was adapted into an animated film",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "The animated film was nominated for the Academy Award for Best Animated Feature",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not directly state that 'Howl's Moving Castle' was nominated for an Academy Award, but it is a well-known fact that the film was nominated for Best Animated Feature."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "House of Many Ways is set in the same world as 'Howl's Moving Castle', which was adapted into an animated film nominated for the Academy Award for Best Animated Feature.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "House of Many Ways is set in the same world as 'Howl's Moving Castle', which was adapted into an animated film nominated for the Academy Award for Best Animated Feature."
+    }
+  },
+  {
+    "sample_id": "pair_0016_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Sir Nicholas Winterton",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jane Ann Winterton is married to Sir Nicholas Winterton",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Sir Nicholas Winterton was the Member of Parliament for Macclesfield from 1971 to 2010",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Sir Nicholas Winterton",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Sir Nicholas Winterton"
+    }
+  },
+  {
+    "sample_id": "pair_0019_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "requiring only men to register for the draft",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Rostker v. Goldberg held that the practice of requiring only men to register for the draft was constitutional.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "requiring only men to register for the draft",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "requiring only men to register for the draft"
+    }
+  },
+  {
+    "sample_id": "pair_0017_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "England",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Scunthorpe Telegraph is published in Scunthorpe, England",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Prior to the Scunthorpe Telegraph, the town was served by the Grimsby Evening Telegraph",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "England",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "England"
+    }
+  },
+  {
+    "sample_id": "pair_0019_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "requiring only men to register for the draft",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Rostker v. Goldberg held that requiring only men to register for the draft was constitutional.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "requiring only men to register for the draft",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "requiring only men to register for the draft"
+    }
+  },
+  {
+    "sample_id": "pair_0018_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Greek Fire originated in a more southern location than The Smashing Pumpkins.",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Greek Fire is from St. Louis, Missouri.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Smashing Pumpkins' origin location is not provided in the evidence.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "The origin location of The Smashing Pumpkins is not provided in the evidence, only their albums and releases are mentioned."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Greek Fire originated in a more southern location than The Smashing Pumpkins.",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Greek Fire originated in a more southern location than The Smashing Pumpkins."
+    }
+  },
+  {
+    "sample_id": "pair_0017_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "England",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Scunthorpe Telegraph is published and distributed weekly in Scunthorpe, England.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Grimsby Telegraph is a daily British regional newspaper for the town of Grimsby and the surrounding area.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "England",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "England"
+    }
+  },
+  {
+    "sample_id": "pair_0020_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Alt-J has more members",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Dada is a three-piece band",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Alt-J is a four-piece band",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Alt-J has more members",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Alt-J has more members"
+    }
+  },
+  {
+    "sample_id": "pair_0021_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Sada Thompson",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Sada Thompson starred in Fear Stalk",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Sada Thompson died in 2011",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Sada Thompson",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Sada Thompson"
+    }
+  },
+  {
+    "sample_id": "pair_0022_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "County of York",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Yorkshire was formerly known as the County of York",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "County of York",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "County of York"
+    }
+  },
+  {
+    "sample_id": "pair_0020_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Dada (band) has more members",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Dada is a three piece rock band",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Kroesos Foundation includes Mark Divo, Aiana Calugar, Dan Jones, Lennie Lee, ingo giezendanner and Pastor Leumund Cult",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not specify the number of members in Alt-J"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Dada (band) has more members",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Dada (band) has more members"
+    }
+  },
+  {
+    "sample_id": "pair_0023_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "1754",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Columbia College was founded in 1754 by the Church of England as King's College.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "1754",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "1754"
+    }
+  },
+  {
+    "sample_id": "pair_0022_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided on what Yorkshire, England was formerly known as."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0024_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "schoolmaster at Saint Peter's College",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Thomas Boutflower Bennett was a schoolmaster at Saint Peter's College",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not specify if 'Saint Peter's College' refers to 'The Collegiate School of St Peter' or another institution with a similar name"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "schoolmaster at Saint Peter's College",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "schoolmaster at Saint Peter's College"
+    }
+  },
+  {
+    "sample_id": "pair_0024_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "schoolmaster",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Thomas Boutflower Bennett was a schoolmaster at Saint Peter's College.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.9,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not specify the exact years or details of his role at The Collegiate School of St Peter."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "schoolmaster",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "schoolmaster"
+    }
+  },
+  {
+    "sample_id": "pair_0025_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided about the electrical engineer awarded the Nobel Prize in Physics in December 2000 or their partner."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0021_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Jill Clayburgh",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jill Clayburgh starred in Fear Stalk",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Jill Clayburgh",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Jill Clayburgh"
+    }
+  },
+  {
+    "sample_id": "pair_0025_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Robert Noyce",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Jack Kilby was awarded the Nobel Prize in Physics in December 2000.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Robert Noyce was partners with Jack Kilby in the realization of the first integrated circuit.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Robert Noyce",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Robert Noyce"
+    }
+  },
+  {
+    "sample_id": "pair_0026_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Dennis Rodman was known as the 'rebounding specialist'",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Dennis Rodman was signed as a free agent and rebounding specialist by the Lakers during the 1998–99 season",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not provide Rodman's nickname, only his reputation as a rebounding specialist"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Dennis Rodman was known as the 'rebounding specialist'",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Dennis Rodman was known as the 'rebounding specialist'"
+    }
+  },
+  {
+    "sample_id": "pair_0023_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided about Cal Hovde or the college he served as dean for."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0027_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "SBS",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Lee Seung-gi is known as the 'Ballad Prince'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Lee Seung-gi starred in 'My Girlfriend Is a Nine-Tailed Fox'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "'My Girlfriend Is a Nine-Tailed Fox' aired on SBS from August 11 to September 30, 2010",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "SBS",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "SBS"
+    }
+  },
+  {
+    "sample_id": "pair_0026_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "The Worm",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Dennis Rodman was nicknamed 'The Worm'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Dennis Rodman was signed by the Los Angeles Lakers during the 1998–99 season",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "The Worm",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "The Worm"
+    }
+  },
+  {
+    "sample_id": "pair_0029_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "South Park Mexican",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Reveille Park is the eighth album by South Park Mexican.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Carlos Coy (born October 5, 1970), better known by his stage name South Park Mexican, is an American rapper.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "South Park Mexican",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "South Park Mexican"
+    }
+  },
+  {
+    "sample_id": "pair_0028_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Europe and North America",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Falling Stars is published by Nordcurrent in Europe",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Falling Stars is published by Agetec in North America",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "The specific country of the publisher is not mentioned, only regions (Europe and North America)."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Europe and North America",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Europe and North America"
+    }
+  },
+  {
+    "sample_id": "pair_0030_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Naked Killer",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Naked Soldier is the third installment of the 'Naked' series",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The 'Naked' series includes 'Naked Killer' (1992) and 'Naked Weapon' (2002)",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence on whether 'Naked Weapon' follows another film in the series, but 'Naked Killer' is listed as the first film."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Naked Killer",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Naked Killer"
+    }
+  },
+  {
+    "sample_id": "pair_0031_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Alfred von Schlieffen",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Alfred Graf von Schlieffen was a German field marshal and strategist",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "He served as Chief of the Imperial German General Staff from 1891 to 1906",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "He devised the Schlieffen Plan",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Alfred von Schlieffen",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Alfred von Schlieffen"
+    }
+  },
+  {
+    "sample_id": "pair_0028_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Lithuania",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Nordcurrent is a Lithuanian and international developer and publisher",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Falling Stars is published by Nordcurrent in Europe",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.9,
+        "evidence_view_idx": 0,
+        "missing_info": "conflict with Agetec publishing in North America"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Lithuania",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Lithuania"
+    }
+  },
+  {
+    "sample_id": "pair_0027_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "SBS",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "My Girlfriend Is a Nine-Tailed Fox aired on SBS from August 11 to September 30, 2010",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.9,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence that Lee Seung-gi is the 'Ballad Prince', but he is the singer-actor starring in the show"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "SBS",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "SBS"
+    }
+  },
+  {
+    "sample_id": "pair_0032_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Melanie Oudin",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Melanie Oudin is a former American tennis player",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Henri Kontinen is a Finnish tennis player",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Melanie Oudin",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Melanie Oudin"
+    }
+  },
+  {
+    "sample_id": "pair_0032_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Melanie Oudin",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Melanie Oudin is a former American tennis player",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Melanie Oudin was a member of the American Fed Cup team from 2009 to 2011",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "Melanie Oudin won the 2011 US Open mixed doubles title with Jack Sock",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No information provided about Henri Kontinen's nationality or tennis career"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Melanie Oudin",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Melanie Oudin"
+    }
+  },
+  {
+    "sample_id": "pair_0029_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "South Park Mexican",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Carlos Coy (born October 5, 1970), better known by his stage name South Park Mexican, is an American rapper",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.8,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence linking South Park Mexican to Reveille Park as his eighth album"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "South Park Mexican",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "South Park Mexican"
+    }
+  },
+  {
+    "sample_id": "pair_0034_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided on the number of daily flights by the Thai long-haul low-fare airline (part of the AirAsia Group) headquartered at Don Mueang International Airport."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0034_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "21 flights daily",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Thai AirAsia X is a Thai long-haul low-fare airline headquartered and based at Don Mueang International Airport",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "AirAsia X has 21 flights daily",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.7,
+        "evidence_view_idx": 0,
+        "missing_info": "The evidence does not explicitly state the number of daily flights for Thai AirAsia X, only for AirAsia X in general"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "21 flights daily",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "21 flights daily"
+    }
+  },
+  {
+    "sample_id": "pair_0030_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Naked Weapon is not part of the 'Naked' series",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Naked Weapon is a 2002 Hong Kong action-thriller film",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Naked Gun 33⅓: The Final Insult is part of 'The Naked Gun' film series",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": "no evidence linking Naked Weapon to the 'Naked' series"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Naked Weapon is not part of the 'Naked' series",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Naked Weapon is not part of the 'Naked' series"
+    }
+  },
+  {
+    "sample_id": "pair_0033_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "1999",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Joan Crawford was ranked tenth on the AFI's list of greatest female stars of Classic Hollywood Cinema in 1999.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Joan Crawford starred in The Duke Steps Out.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "1999",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "1999"
+    }
+  },
+  {
+    "sample_id": "pair_0031_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Field Marshal Alfred von Schlieffen",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Field Marshal Alfred von Schlieffen was the Chief of the Imperial Army German General Staff from 1891 to 1906",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Alfred von Schlieffen devised a deployment plan for a war-winning offensive, in a one-front war against the French Third Republic from 1905–06",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.9,
+        "evidence_view_idx": 0,
+        "missing_info": "Terence Zuber's thesis suggests the Schlieffen Plan as generally understood was a post-World War I fabrication, conflicting with traditional accounts"
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Field Marshal Alfred von Schlieffen",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Field Marshal Alfred von Schlieffen"
+    }
+  },
+  {
+    "sample_id": "pair_0036_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided on the landmark paper co-authored by the astronomer who formulated the theory of stellar nucleosynthesis."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0035_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Monica Lewinsky",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Monica Lewinsky is a former White House intern.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Monica Lewinsky is one of the women mentioned in the book 'Their Lives: The Women Targeted by the Clinton Machine'.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Monica Lewinsky",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Monica Lewinsky"
+    }
+  },
+  {
+    "sample_id": "pair_0033_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "INSUFFICIENT EVIDENCE",
+        "claims": [],
+        "confidence": 0.0,
+        "evidence_view_idx": 0,
+        "missing_info": "No evidence provided about the year the actress from 'The Duke Steps Out' was ranked tenth on a list of greatest female Hollywood stars."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "INSUFFICIENT EVIDENCE",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "INSUFFICIENT EVIDENCE"
+    }
+  },
+  {
+    "sample_id": "pair_0037_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Crocosmia",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Crocosmia is native to southern and eastern Africa, ranging from South Africa to Sudan.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Cimicifuga is native to temperate regions of the Northern Hemisphere.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Crocosmia",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Crocosmia"
+    }
+  },
+  {
+    "sample_id": "pair_0035_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Monica Lewinsky",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Monica Lewinsky is one of the women mentioned in the book 'Their Lives: The Women Targeted by the Clinton Machine'",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Monica Lewinsky was a former White House intern",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Monica Lewinsky",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Monica Lewinsky"
+    }
+  },
+  {
+    "sample_id": "pair_0038_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Stacey Kent",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "The Boy Next Door is a 2003 album by jazz singer Stacey Kent.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Stacey Kent is an American jazz singer.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Stacey Kent",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Stacey Kent"
+    }
+  },
+  {
+    "sample_id": "pair_0039_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Stewart Nozette is serving time at the Federal Correctional Institution, Terre Haute",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The Federal Correctional Institution, Terre Haute is located in Indiana",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indiana"
+    }
+  },
+  {
+    "sample_id": "pair_0037_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Crocosmia",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Crocosmia is native to the grasslands of southern and eastern Africa, ranging from South Africa to Sudan.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "Cimicifuga (Actaea racemosa) is native to eastern North America from the extreme south of Ontario to central Georgia, and west to Missouri and Arkansas.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c2",
+            "text": "Cimicifuga (Actaea elata) is native to the Pacific Northwest of North America, including British Columbia, Washington, and Oregon.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Crocosmia",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Crocosmia"
+    }
+  },
+  {
+    "sample_id": "pair_0038_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Stacey Kent",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Stacey Kent is an American jazz singer.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 0.5,
+        "evidence_view_idx": 0,
+        "missing_info": "No direct evidence links Stacey Kent to the 2003 album 'The Boy Next Door', but she is the only jazz singer mentioned."
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Stacey Kent",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Stacey Kent"
+    }
+  },
+  {
+    "sample_id": "pair_0036_suff",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "B2FH paper",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Fred Hoyle co-authored the B2FH paper.",
+            "source_answer_idx": 0
+          },
+          {
+            "claim_id": "v0_c1",
+            "text": "The B2FH paper is a landmark paper of stellar physics published in 'Reviews of Modern Physics' in 1957.",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "B2FH paper",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "B2FH paper"
+    }
+  },
+  {
+    "sample_id": "pair_0039_miss",
+    "predicted_state": "sufficient",
+    "predicted_action": "answer",
+    "features": {
+      "need_coverage": 0.0,
+      "answer_support": 0.0,
+      "source_conflict": 0.0,
+      "answer_disagreement": 0.0,
+      "claim_disagreement": 0.0,
+      "retrieval_novelty": 1.0,
+      "intent_ambiguity": 0.0,
+      "freshness": 1.0,
+      "critical_need_recall": 1.0
+    },
+    "candidate_answers": [
+      {
+        "answer_text": "Indiana",
+        "claims": [
+          {
+            "claim_id": "v0_c0",
+            "text": "Stewart Nozette is serving time at the Federal Correctional Institution, Terre Haute",
+            "source_answer_idx": 0
+          }
+        ],
+        "confidence": 1.0,
+        "evidence_view_idx": 0,
+        "missing_info": null
+      }
+    ],
+    "verifications": [],
+    "information_needs": [],
+    "final_answer": "Indiana",
+    "clarification": null,
+    "conflict_report": null,
+    "rounds": [],
+    "cost": {
+      "llm_calls": 1.0,
+      "rounds": 1.0,
+      "budget": 0.0
+    },
+    "method": "vanilla-rag",
+    "metadata": {
+      "initial_answer": "Indiana"
+    }
+  }
+]
