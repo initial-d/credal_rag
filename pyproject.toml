@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "oesc-rag"
 version = "0.1.0"
-description = "Open Evidence-State Control for Retrieval-Augmented LLMs"
+description = "Evidence-state-aware control for retrieval-augmented generation"
 requires-python = ">=3.10"
 dependencies = [
     "openai>=1.30",
