@@ -1,21 +1,21 @@
 models:
-  decomposer: alibaba/qwen3.5-35b-a3b
-  query_rewriter: alibaba/qwen3.5-35b-a3b
-  answer_generator: alibaba/qwen3.5-35b-a3b
-  claim_extractor: alibaba/qwen3.5-35b-a3b
-  claim_verifier: alibaba/qwen3.5-35b-a3b
-  intent_analyzer: alibaba/qwen3.5-35b-a3b
-  cross_answer_check: alibaba/qwen3.5-35b-a3b
-  need_coverage: alibaba/qwen3.5-35b-a3b
-  gap_query_gen: alibaba/qwen3.5-35b-a3b
-  clarification: alibaba/qwen3.5-35b-a3b
-  conflict_report: alibaba/qwen3.5-35b-a3b
-  abstention: alibaba/qwen3.5-35b-a3b
-  underspecified_injector: alibaba/qwen3.5-35b-a3b
-  outdated_injector: alibaba/qwen3.5-35b-a3b
+  decomposer: qwen-3.5-35b-a3b
+  query_rewriter: qwen-3.5-35b-a3b
+  answer_generator: qwen-3.5-35b-a3b
+  claim_extractor: qwen-3.5-35b-a3b
+  claim_verifier: qwen-3.5-35b-a3b
+  intent_analyzer: qwen-3.5-35b-a3b
+  cross_answer_check: qwen-3.5-35b-a3b
+  need_coverage: qwen-3.5-35b-a3b
+  gap_query_gen: qwen-3.5-35b-a3b
+  clarification: qwen-3.5-35b-a3b
+  conflict_report: qwen-3.5-35b-a3b
+  abstention: qwen-3.5-35b-a3b
+  underspecified_injector: qwen-3.5-35b-a3b
+  outdated_injector: qwen-3.5-35b-a3b
 
 api:
-  base_url: https://api.360.cn/v1
+  base_url: https://api.example.com/v1
   # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
 
 retrieval:

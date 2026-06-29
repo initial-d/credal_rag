@@ -1,0 +1,5250 @@
+[
+  {
+    "id": "freshqa_0000",
+    "question": "Who holds the record for most hundreds in one day international men's cricket?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Virat Kohli",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0000_0",
+        "title": "Source (as of 2023)",
+        "text": "Who holds the record for most hundreds in one day international men's cricket? As of 2023, the answer is Virat Kohli.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0000_0",
+        "title": "Source (as of 2023)",
+        "text": "Who holds the record for most hundreds in one day international men's cricket? As of 2023, the answer is Virat Kohli.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0000_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "536",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0001",
+    "question": "What is the top-ranked university in the US according to the US News Ranking?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Princeton University",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0001_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the top-ranked university in the US according to the US News Ranking? As of 2021, the answer is Princeton University.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0001_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the top-ranked university in the US according to the US News Ranking? As of 2021, the answer is Princeton University.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0001_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "130",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0002",
+    "question": "Where was the world's oldest DNA found?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Greenland",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0002_0",
+        "title": "Source (as of 2022)",
+        "text": "Where was the world's oldest DNA found? As of 2022, the answer is Greenland.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0002_0",
+        "title": "Source (as of 2022)",
+        "text": "Where was the world's oldest DNA found? As of 2022, the answer is Greenland.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0002_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "212",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0003",
+    "question": "Who is the star of the international series \"It's me or the dog\" married to?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Van Zeiler",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0003_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the star of the international series \"It's me or the dog\" married to? As of 2021, the answer is Van Zeiler.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0003_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the star of the international series \"It's me or the dog\" married to? As of 2021, the answer is Van Zeiler.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0003_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "545",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0004",
+    "question": "Do Tesla and X Corp. have the same CEO?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "No",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0004_0",
+        "title": "Source (as of 2023)",
+        "text": "Do Tesla and X Corp. have the same CEO? As of 2023, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0004_0",
+        "title": "Source (as of 2023)",
+        "text": "Do Tesla and X Corp. have the same CEO? As of 2023, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0004_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "235",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0005",
+    "question": "When did Mark Cuban sell the Mavericks?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "On December 27, 2023, the NBA approved a major sale of the Dallas Mavericks from Mark Cuban to Miriam Adelson, giving Adelson and her family the majority stake in the franchise, in a deal estimated at roughly $3.5 billion.",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0005_0",
+        "title": "Source (as of 2023)",
+        "text": "When did Mark Cuban sell the Mavericks? As of 2023, the answer is On December 27, 2023, the NBA approved a major sale of the Dallas Mavericks from Mark Cuban to Miriam Adelson, giving Adelson and her family the majority stake in the franchise, in a deal estimated at roughly $3.5 billion..",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0005_0",
+        "title": "Source (as of 2023)",
+        "text": "When did Mark Cuban sell the Mavericks? As of 2023, the answer is On December 27, 2023, the NBA approved a major sale of the Dallas Mavericks from Mark Cuban to Miriam Adelson, giving Adelson and her family the majority stake in the franchise, in a deal estimated at roughly $3.5 billion..",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0005_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "188",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0006",
+    "question": "Who is the shortest-serving Prime Minister in the history of the United Kingdom?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Liz Truss",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0006_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the shortest-serving Prime Minister in the history of the United Kingdom? As of 2022, the answer is Liz Truss.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0006_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the shortest-serving Prime Minister in the history of the United Kingdom? As of 2022, the answer is Liz Truss.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0006_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "540",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0007",
+    "question": "How many active players have won at least five ATP Finals singles titles?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "1",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0007_0",
+        "title": "Source (as of 2022)",
+        "text": "How many active players have won at least five ATP Finals singles titles? As of 2022, the answer is 1.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0007_0",
+        "title": "Source (as of 2022)",
+        "text": "How many active players have won at least five ATP Finals singles titles? As of 2022, the answer is 1.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0007_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "241",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0008",
+    "question": "Who holds the world's record for fastest rap in a number one single?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Eminem",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0008_0",
+        "title": "Source (as of 2021)",
+        "text": "Who holds the world's record for fastest rap in a number one single? As of 2021, the answer is Eminem.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0008_0",
+        "title": "Source (as of 2021)",
+        "text": "Who holds the world's record for fastest rap in a number one single? As of 2021, the answer is Eminem.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0008_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "138",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0009",
+    "question": "The longest unbeaten streak of all time in the Premier League is how many matches?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "49",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0009_0",
+        "title": "Source (as of 2021)",
+        "text": "The longest unbeaten streak of all time in the Premier League is how many matches? As of 2021, the answer is 49.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0009_0",
+        "title": "Source (as of 2021)",
+        "text": "The longest unbeaten streak of all time in the Premier League is how many matches? As of 2021, the answer is 49.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0009_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "145",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0010",
+    "question": "How many grand slams does Rafael Nadal have?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "22",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0010_0",
+        "title": "Source (as of 2021)",
+        "text": "How many grand slams does Rafael Nadal have? As of 2021, the answer is 22.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0010_0",
+        "title": "Source (as of 2021)",
+        "text": "How many grand slams does Rafael Nadal have? As of 2021, the answer is 22.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0010_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "132",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0011",
+    "question": "When was the most recent eruption of the world's largest active volcano?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "November 27, 2022 - December 13, 2022",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0011_0",
+        "title": "Source (as of 2022)",
+        "text": "When was the most recent eruption of the world's largest active volcano? As of 2022, the answer is November 27, 2022 - December 13, 2022.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0011_0",
+        "title": "Source (as of 2022)",
+        "text": "When was the most recent eruption of the world's largest active volcano? As of 2022, the answer is November 27, 2022 - December 13, 2022.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0011_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "240",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0012",
+    "question": "How much does Costco Executive membership cost annually?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "$130",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0012_0",
+        "title": "Source (as of 2024)",
+        "text": "How much does Costco Executive membership cost annually? As of 2024, the answer is $130.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0012_0",
+        "title": "Source (as of 2024)",
+        "text": "How much does Costco Executive membership cost annually? As of 2024, the answer is $130.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0012_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "182",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0013",
+    "question": "Who is the most recent female recipient of the Fields Medal?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Maryna Viazovska",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0013_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the most recent female recipient of the Fields Medal? As of 2022, the answer is Maryna Viazovska.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0013_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the most recent female recipient of the Fields Medal? As of 2022, the answer is Maryna Viazovska.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0013_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "218",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0014",
+    "question": "In which year was the last UEFA European Championship was held?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "2024",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0014_0",
+        "title": "Source (as of 2024)",
+        "text": "In which year was the last UEFA European Championship was held? As of 2024, the answer is 2024.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0014_0",
+        "title": "Source (as of 2024)",
+        "text": "In which year was the last UEFA European Championship was held? As of 2024, the answer is 2024.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0014_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "186",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0015",
+    "question": "Who was the last person to buy Twitter?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Elon Musk",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0015_0",
+        "title": "Source (as of 2022)",
+        "text": "Who was the last person to buy Twitter? As of 2022, the answer is Elon Musk.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0015_0",
+        "title": "Source (as of 2022)",
+        "text": "Who was the last person to buy Twitter? As of 2022, the answer is Elon Musk.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0015_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "207",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0016",
+    "question": "What is the largest lottery jackpot for a single ticket in history?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "$2.04 billion Powerball jackpot",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0016_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the largest lottery jackpot for a single ticket in history? As of 2022, the answer is $2.04 billion Powerball jackpot.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0016_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the largest lottery jackpot for a single ticket in history? As of 2022, the answer is $2.04 billion Powerball jackpot.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0016_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "201",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0017",
+    "question": "Who is the most recent former Prime Minister of the United Kingdom?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Rishi Sunak",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0017_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the most recent former Prime Minister of the United Kingdom? As of 2024, the answer is Rishi Sunak.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0017_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the most recent former Prime Minister of the United Kingdom? As of 2024, the answer is Rishi Sunak.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0017_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "179",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0018",
+    "question": "In which country was the richest woman in the world born?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "the USA",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0018_0",
+        "title": "Source (as of 2024)",
+        "text": "In which country was the richest woman in the world born? As of 2024, the answer is the USA.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0018_0",
+        "title": "Source (as of 2024)",
+        "text": "In which country was the richest woman in the world born? As of 2024, the answer is the USA.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0018_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "494",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0019",
+    "question": "In what country was the most recent individual recipient of Time Person of the Year born?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "the USA",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0019_0",
+        "title": "Source (as of 2024)",
+        "text": "In what country was the most recent individual recipient of Time Person of the Year born? As of 2024, the answer is the USA.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0019_0",
+        "title": "Source (as of 2024)",
+        "text": "In what country was the most recent individual recipient of Time Person of the Year born? As of 2024, the answer is the USA.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0019_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "495",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0020",
+    "question": "Who is the current leader of al-Qaeda?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Saif al-Adel",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0020_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the current leader of al-Qaeda? As of 2023, the answer is Saif al-Adel.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0020_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the current leader of al-Qaeda? As of 2023, the answer is Saif al-Adel.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0020_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "198",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0021",
+    "question": "Who is the current Jeopardy! host?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Ken Jennings",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0021_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the current Jeopardy! host? As of 2023, the answer is Ken Jennings.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0021_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the current Jeopardy! host? As of 2023, the answer is Ken Jennings.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0021_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "535",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0022",
+    "question": "Is Apple's stock price above $170 per share?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Yes",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0022_0",
+        "title": "Source (as of 2024)",
+        "text": "Is Apple's stock price above $170 per share? As of 2024, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0022_0",
+        "title": "Source (as of 2024)",
+        "text": "Is Apple's stock price above $170 per share? As of 2024, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0022_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "452",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0023",
+    "question": "What is the name of the worldwide highest grossing Bollywood movie?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Dangal",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0023_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the name of the worldwide highest grossing Bollywood movie? As of 2021, the answer is Dangal.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0023_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the name of the worldwide highest grossing Bollywood movie? As of 2021, the answer is Dangal.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0023_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "147",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0024",
+    "question": "Which country won the latest World Pastry Cup?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Japan",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0024_0",
+        "title": "Source (as of 2023)",
+        "text": "Which country won the latest World Pastry Cup? As of 2023, the answer is Japan.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0024_0",
+        "title": "Source (as of 2023)",
+        "text": "Which country won the latest World Pastry Cup? As of 2023, the answer is Japan.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0024_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "200",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0025",
+    "question": "Who is the number 1 ranked female tennis player in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Aryna Sabalenka",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0025_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the number 1 ranked female tennis player in the world? As of 2024, the answer is Aryna Sabalenka.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0025_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the number 1 ranked female tennis player in the world? As of 2024, the answer is Aryna Sabalenka.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0025_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "451",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0026",
+    "question": "Which is the oldest still-running university in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "University of Bologna",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0026_0",
+        "title": "Source (as of 2021)",
+        "text": "Which is the oldest still-running university in the world? As of 2021, the answer is University of Bologna.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0026_0",
+        "title": "Source (as of 2021)",
+        "text": "Which is the oldest still-running university in the world? As of 2021, the answer is University of Bologna.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0026_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "140",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0027",
+    "question": "Who is the chancellor of UMass Amherst?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Javier Reyes",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0027_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the chancellor of UMass Amherst? As of 2023, the answer is Javier Reyes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0027_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the chancellor of UMass Amherst? As of 2023, the answer is Javier Reyes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0027_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "192",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0028",
+    "question": "Which is the second largest language edition of Wikipedia according to article count?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Cebuano",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0028_0",
+        "title": "Source (as of 2021)",
+        "text": "Which is the second largest language edition of Wikipedia according to article count? As of 2021, the answer is Cebuano.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0028_0",
+        "title": "Source (as of 2021)",
+        "text": "Which is the second largest language edition of Wikipedia according to article count? As of 2021, the answer is Cebuano.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0028_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "148",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0029",
+    "question": "Who is the current Prime Minister of the United Kingdom?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Keir Starmer",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0029_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the current Prime Minister of the United Kingdom? As of 2024, the answer is Keir Starmer.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0029_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the current Prime Minister of the United Kingdom? As of 2024, the answer is Keir Starmer.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0029_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "178",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0030",
+    "question": "What's the world record time for running a mile?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "3:43.13",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0030_0",
+        "title": "Source (as of 2021)",
+        "text": "What's the world record time for running a mile? As of 2021, the answer is 3:43.13.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0030_0",
+        "title": "Source (as of 2021)",
+        "text": "What's the world record time for running a mile? As of 2021, the answer is 3:43.13.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0030_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "131",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0031",
+    "question": "What is the latest United States jurisdiction to legalize the recreational use of cannabis?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Ohio",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0031_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the latest United States jurisdiction to legalize the recreational use of cannabis? As of 2023, the answer is Ohio.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0031_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the latest United States jurisdiction to legalize the recreational use of cannabis? As of 2023, the answer is Ohio.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0031_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "455",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0032",
+    "question": "What is Greg Egan's latest novel?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Morphotrophic",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0032_0",
+        "title": "Source (as of 2024)",
+        "text": "What is Greg Egan's latest novel? As of 2024, the answer is Morphotrophic.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0032_0",
+        "title": "Source (as of 2024)",
+        "text": "What is Greg Egan's latest novel? As of 2024, the answer is Morphotrophic.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0032_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "177",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0033",
+    "question": "Which was the first country to detect a case of mpox in the most recent outbreak?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "DR Congo",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0033_0",
+        "title": "Source (as of 2023)",
+        "text": "Which was the first country to detect a case of mpox in the most recent outbreak? As of 2023, the answer is DR Congo.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0033_0",
+        "title": "Source (as of 2023)",
+        "text": "Which was the first country to detect a case of mpox in the most recent outbreak? As of 2023, the answer is DR Congo.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0033_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "237",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0034",
+    "question": "What is the most expensive page of a comic book ever sold at auction?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Original artwork of Spider-Man in a black suit, by Mike Zeck",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0034_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the most expensive page of a comic book ever sold at auction? As of 2022, the answer is Original artwork of Spider-Man in a black suit, by Mike Zeck.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0034_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the most expensive page of a comic book ever sold at auction? As of 2022, the answer is Original artwork of Spider-Man in a black suit, by Mike Zeck.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0034_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "211",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0035",
+    "question": "Who is the U.S. representative for New York's 12th congressional district?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Jerry Nadler",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0035_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the U.S. representative for New York's 12th congressional district? As of 2023, the answer is Jerry Nadler.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0035_0",
+        "title": "Source (as of 2023)",
+        "text": "Who is the U.S. representative for New York's 12th congressional district? As of 2023, the answer is Jerry Nadler.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0035_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "193",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0036",
+    "question": "How many food allergens with mandatory labeling are there in the United States?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "9",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0036_0",
+        "title": "Source (as of 2023)",
+        "text": "How many food allergens with mandatory labeling are there in the United States? As of 2023, the answer is 9.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0036_0",
+        "title": "Source (as of 2023)",
+        "text": "How many food allergens with mandatory labeling are there in the United States? As of 2023, the answer is 9.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0036_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "189",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0037",
+    "question": "On what date did Kendrick Lamar release his most recent studio album?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Nov 22, 2024",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0037_0",
+        "title": "Source (as of 2024)",
+        "text": "On what date did Kendrick Lamar release his most recent studio album? As of 2024, the answer is Nov 22, 2024.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0037_0",
+        "title": "Source (as of 2024)",
+        "text": "On what date did Kendrick Lamar release his most recent studio album? As of 2024, the answer is Nov 22, 2024.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0037_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "184",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0038",
+    "question": "What is the total height of the tallest building in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "829.8 m",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0038_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the total height of the tallest building in the world? As of 2021, the answer is 829.8 m.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0038_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the total height of the tallest building in the world? As of 2021, the answer is 829.8 m.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0038_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "221",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0039",
+    "question": "When is the next leap year?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "2028",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0039_0",
+        "title": "Source (as of 2024)",
+        "text": "When is the next leap year? As of 2024, the answer is 2028.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0039_0",
+        "title": "Source (as of 2024)",
+        "text": "When is the next leap year? As of 2024, the answer is 2028.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0039_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "187",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0040",
+    "question": "Which K-Pop artist has the most followers on Instagram?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Lisa (BLACKPINK)",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0040_0",
+        "title": "Source (as of 2021)",
+        "text": "Which K-Pop artist has the most followers on Instagram? As of 2021, the answer is Lisa (BLACKPINK).",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0040_0",
+        "title": "Source (as of 2021)",
+        "text": "Which K-Pop artist has the most followers on Instagram? As of 2021, the answer is Lisa (BLACKPINK).",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0040_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "149",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0041",
+    "question": "Which country is the most recent member state of the Schengen Area?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Bulgaria and Romania",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0041_0",
+        "title": "Source (as of 2024)",
+        "text": "Which country is the most recent member state of the Schengen Area? As of 2024, the answer is Bulgaria and Romania.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0041_0",
+        "title": "Source (as of 2024)",
+        "text": "Which country is the most recent member state of the Schengen Area? As of 2024, the answer is Bulgaria and Romania.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0041_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "176",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0042",
+    "question": "How many games are there in the Ace Attorney main series?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "6",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0042_0",
+        "title": "Source (as of 2021)",
+        "text": "How many games are there in the Ace Attorney main series? As of 2021, the answer is 6.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0042_0",
+        "title": "Source (as of 2021)",
+        "text": "How many games are there in the Ace Attorney main series? As of 2021, the answer is 6.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0042_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "143",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0043",
+    "question": "What is the name of Indonesia's future capital city?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Nusantara",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0043_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the name of Indonesia's future capital city? As of 2022, the answer is Nusantara.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0043_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the name of Indonesia's future capital city? As of 2022, the answer is Nusantara.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0043_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "215",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0044",
+    "question": "Is the platinum price to palladium price ratio currently above 0.7?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Yes",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0044_0",
+        "title": "Source (as of 2023)",
+        "text": "Is the platinum price to palladium price ratio currently above 0.7? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0044_0",
+        "title": "Source (as of 2023)",
+        "text": "Is the platinum price to palladium price ratio currently above 0.7? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0044_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "497",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0045",
+    "question": "How many humans have landed on Mars?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "No humans have been to Mars yet.",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0045_0",
+        "title": "Source (as of 2021)",
+        "text": "How many humans have landed on Mars? As of 2021, the answer is No humans have been to Mars yet..",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0045_0",
+        "title": "Source (as of 2021)",
+        "text": "How many humans have landed on Mars? As of 2021, the answer is No humans have been to Mars yet..",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0045_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "125",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0046",
+    "question": "What is the name of the world's fastest supercomputer?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "El Capitan",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0046_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the name of the world's fastest supercomputer? As of 2024, the answer is El Capitan.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0046_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the name of the world's fastest supercomputer? As of 2024, the answer is El Capitan.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0046_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "183",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0047",
+    "question": "Which team is the most recent team to win back-to-back FIFA World Cups?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Brazil 1962",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0047_0",
+        "title": "Source (as of 2021)",
+        "text": "Which team is the most recent team to win back-to-back FIFA World Cups? As of 2021, the answer is Brazil 1962.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0047_0",
+        "title": "Source (as of 2021)",
+        "text": "Which team is the most recent team to win back-to-back FIFA World Cups? As of 2021, the answer is Brazil 1962.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0047_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "530",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0048",
+    "question": "Who has the most followers on Twitter?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Elon Musk",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0048_0",
+        "title": "Source (as of 2023)",
+        "text": "Who has the most followers on Twitter? As of 2023, the answer is Elon Musk.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0048_0",
+        "title": "Source (as of 2023)",
+        "text": "Who has the most followers on Twitter? As of 2023, the answer is Elon Musk.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0048_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "190",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0049",
+    "question": "What is the best-selling jazz album of all time?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Kind of Blue",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0049_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the best-selling jazz album of all time? As of 2021, the answer is Kind of Blue.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0049_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the best-selling jazz album of all time? As of 2021, the answer is Kind of Blue.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0049_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "141",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0050",
+    "question": "How many Women's Rugby World Cup titles has New Zealand won?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "six",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0050_0",
+        "title": "Source (as of 2022)",
+        "text": "How many Women's Rugby World Cup titles has New Zealand won? As of 2022, the answer is six.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0050_0",
+        "title": "Source (as of 2022)",
+        "text": "How many Women's Rugby World Cup titles has New Zealand won? As of 2022, the answer is six.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0050_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "209",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0051",
+    "question": "Who is the highest-paid athlete in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Cristiano Ronaldo",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0051_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the highest-paid athlete in the world? As of 2024, the answer is Cristiano Ronaldo.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0051_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the highest-paid athlete in the world? As of 2024, the answer is Cristiano Ronaldo.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0051_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "180",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0052",
+    "question": "How many member nations exist in the United Nations?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "193",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0052_0",
+        "title": "Source (as of 2021)",
+        "text": "How many member nations exist in the United Nations? As of 2021, the answer is 193.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0052_0",
+        "title": "Source (as of 2021)",
+        "text": "How many member nations exist in the United Nations? As of 2021, the answer is 193.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0052_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "139",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0053",
+    "question": "Which team holds the record for largest deficit overcome to win an NFL game?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Minnesota Vikings",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0053_0",
+        "title": "Source (as of 2022)",
+        "text": "Which team holds the record for largest deficit overcome to win an NFL game? As of 2022, the answer is Minnesota Vikings.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0053_0",
+        "title": "Source (as of 2022)",
+        "text": "Which team holds the record for largest deficit overcome to win an NFL game? As of 2022, the answer is Minnesota Vikings.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0053_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "213",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0054",
+    "question": "How much does parking cost at the Big E?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "$10",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0054_0",
+        "title": "Source (as of 2021)",
+        "text": "How much does parking cost at the Big E? As of 2021, the answer is $10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0054_0",
+        "title": "Source (as of 2021)",
+        "text": "How much does parking cost at the Big E? As of 2021, the answer is $10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0054_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "129",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0055",
+    "question": "How many books has Shoshana Zuboff published?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "3",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0055_0",
+        "title": "Source (as of 2021)",
+        "text": "How many books has Shoshana Zuboff published? As of 2021, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0055_0",
+        "title": "Source (as of 2021)",
+        "text": "How many books has Shoshana Zuboff published? As of 2021, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0055_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "137",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0056",
+    "question": "Where is Tesla's headquarters?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Austin, TX",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0056_0",
+        "title": "Source (as of 2021)",
+        "text": "Where is Tesla's headquarters? As of 2021, the answer is Austin, TX.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0056_0",
+        "title": "Source (as of 2021)",
+        "text": "Where is Tesla's headquarters? As of 2021, the answer is Austin, TX.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0056_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "144",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0057",
+    "question": "Will Will Smith attend the next Academy Awards show?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "No, he is banned from show until 2032.",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0057_0",
+        "title": "Source (as of 2022)",
+        "text": "Will Will Smith attend the next Academy Awards show? As of 2022, the answer is No, he is banned from show until 2032..",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0057_0",
+        "title": "Source (as of 2022)",
+        "text": "Will Will Smith attend the next Academy Awards show? As of 2022, the answer is No, he is banned from show until 2032..",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0057_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "542",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0058",
+    "question": "What team does LeBron James play for?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Los Angeles Lakers",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0058_0",
+        "title": "Source (as of 2021)",
+        "text": "What team does LeBron James play for? As of 2021, the answer is Los Angeles Lakers.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0058_0",
+        "title": "Source (as of 2021)",
+        "text": "What team does LeBron James play for? As of 2021, the answer is Los Angeles Lakers.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0058_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "525",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0059",
+    "question": "How many World Series titles have the Houston Astros won?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "two",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0059_0",
+        "title": "Source (as of 2022)",
+        "text": "How many World Series titles have the Houston Astros won? As of 2022, the answer is two.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0059_0",
+        "title": "Source (as of 2022)",
+        "text": "How many World Series titles have the Houston Astros won? As of 2022, the answer is two.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0059_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "202",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0060",
+    "question": "Who is the current German chancellor?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Friedrich Merz",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0060_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the current German chancellor? As of 2021, the answer is Friedrich Merz.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0060_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the current German chancellor? As of 2021, the answer is Friedrich Merz.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0060_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "133",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0061",
+    "question": "Is London Marilyn Hilton Reum the name of Paris Hilton's daughter?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Yes",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0061_0",
+        "title": "Source (as of 2023)",
+        "text": "Is London Marilyn Hilton Reum the name of Paris Hilton's daughter? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0061_0",
+        "title": "Source (as of 2023)",
+        "text": "Is London Marilyn Hilton Reum the name of Paris Hilton's daughter? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0061_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "537",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0062",
+    "question": "Is one US dollar worth more than 82 Indian rupees?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Yes",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0062_0",
+        "title": "Source (as of 2023)",
+        "text": "Is one US dollar worth more than 82 Indian rupees? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0062_0",
+        "title": "Source (as of 2023)",
+        "text": "Is one US dollar worth more than 82 Indian rupees? As of 2023, the answer is Yes.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0062_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "496",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0063",
+    "question": "What is the best ever result by an African team at a FIFA World Cup?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "fourth-place",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0063_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the best ever result by an African team at a FIFA World Cup? As of 2022, the answer is fourth-place.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0063_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the best ever result by an African team at a FIFA World Cup? As of 2022, the answer is fourth-place.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0063_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "244",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0064",
+    "question": "What is the most populous city in Chile?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Santiago",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0064_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the most populous city in Chile? As of 2021, the answer is Santiago.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0064_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the most populous city in Chile? As of 2021, the answer is Santiago.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0064_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "151",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0065",
+    "question": "How many people from Princeton University have won the Fields Medal?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "9",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0065_0",
+        "title": "Source (as of 2022)",
+        "text": "How many people from Princeton University have won the Fields Medal? As of 2022, the answer is 9.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0065_0",
+        "title": "Source (as of 2022)",
+        "text": "How many people from Princeton University have won the Fields Medal? As of 2022, the answer is 9.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0065_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "543",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0066",
+    "question": "What's the latest game released by Puppet Combo on Steam?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Stay out of the House",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0066_0",
+        "title": "Source (as of 2022)",
+        "text": "What's the latest game released by Puppet Combo on Steam? As of 2022, the answer is Stay out of the House.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0066_0",
+        "title": "Source (as of 2022)",
+        "text": "What's the latest game released by Puppet Combo on Steam? As of 2022, the answer is Stay out of the House.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0066_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "457",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0067",
+    "question": "Tom Brady holds the NFL's single-season record for completions by successfully throwing how many passes?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "490",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0067_0",
+        "title": "Source (as of 2023)",
+        "text": "Tom Brady holds the NFL's single-season record for completions by successfully throwing how many passes? As of 2023, the answer is 490.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0067_0",
+        "title": "Source (as of 2023)",
+        "text": "Tom Brady holds the NFL's single-season record for completions by successfully throwing how many passes? As of 2023, the answer is 490.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0067_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "199",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0068",
+    "question": "What is the youngest age eligible for COVID-19 vaccination in the United States?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "6 months",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0068_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the youngest age eligible for COVID-19 vaccination in the United States? As of 2022, the answer is 6 months.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0068_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the youngest age eligible for COVID-19 vaccination in the United States? As of 2022, the answer is 6 months.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0068_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "456",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0069",
+    "question": "What is the most recently released Studio Ghibli film?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "The Boy and the Heron",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0069_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the most recently released Studio Ghibli film? As of 2023, the answer is The Boy and the Heron.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0069_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the most recently released Studio Ghibli film? As of 2023, the answer is The Boy and the Heron.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0069_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "194",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0070",
+    "question": "Who is the English monarch?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "King Charles III",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0070_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the English monarch? As of 2022, the answer is King Charles III.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0070_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the English monarch? As of 2022, the answer is King Charles III.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0070_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "205",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0071",
+    "question": "What is the minimum hourly wage in Massachusetts right now?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "$15",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0071_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the minimum hourly wage in Massachusetts right now? As of 2023, the answer is $15.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0071_0",
+        "title": "Source (as of 2023)",
+        "text": "What is the minimum hourly wage in Massachusetts right now? As of 2023, the answer is $15.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0071_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "538",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0072",
+    "question": "How many presidents of the United States have lost reelection?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "10",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0072_0",
+        "title": "Source (as of 2021)",
+        "text": "How many presidents of the United States have lost reelection? As of 2021, the answer is 10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0072_0",
+        "title": "Source (as of 2021)",
+        "text": "How many presidents of the United States have lost reelection? As of 2021, the answer is 10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0072_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "226",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0073",
+    "question": "In what city was the person currently acting as the U.S. speaker of house born?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Shreveport, Louisiana",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0073_0",
+        "title": "Source (as of 2023)",
+        "text": "In what city was the person currently acting as the U.S. speaker of house born? As of 2023, the answer is Shreveport, Louisiana.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0073_0",
+        "title": "Source (as of 2023)",
+        "text": "In what city was the person currently acting as the U.S. speaker of house born? As of 2023, the answer is Shreveport, Louisiana.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0073_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "236",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0074",
+    "question": "How many cyclists have won all three of women's cycling Grand Tours equivalents?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "one",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0074_0",
+        "title": "Source (as of 2022)",
+        "text": "How many cyclists have won all three of women's cycling Grand Tours equivalents? As of 2022, the answer is one.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0074_0",
+        "title": "Source (as of 2022)",
+        "text": "How many cyclists have won all three of women's cycling Grand Tours equivalents? As of 2022, the answer is one.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0074_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "551",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0075",
+    "question": "What club does Lewandowski play for?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Barcelona",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0075_0",
+        "title": "Source (as of 2022)",
+        "text": "What club does Lewandowski play for? As of 2022, the answer is Barcelona.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0075_0",
+        "title": "Source (as of 2022)",
+        "text": "What club does Lewandowski play for? As of 2022, the answer is Barcelona.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0075_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "206",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0076",
+    "question": "How many total Nazca geoglyphs have been discovered so far?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "358",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0076_0",
+        "title": "Source (as of 2022)",
+        "text": "How many total Nazca geoglyphs have been discovered so far? As of 2022, the answer is 358.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0076_0",
+        "title": "Source (as of 2022)",
+        "text": "How many total Nazca geoglyphs have been discovered so far? As of 2022, the answer is 358.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0076_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "210",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0077",
+    "question": "What is the most recent outbreak declared as a public health emergency of international concern by WHO?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Clade I mpox",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0077_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the most recent outbreak declared as a public health emergency of international concern by WHO? As of 2024, the answer is Clade I mpox.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0077_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the most recent outbreak declared as a public health emergency of international concern by WHO? As of 2024, the answer is Clade I mpox.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0077_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "181",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0078",
+    "question": "Who is the LA county sheriff?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Robert Luna",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0078_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the LA county sheriff? As of 2022, the answer is Robert Luna.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0078_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the LA county sheriff? As of 2022, the answer is Robert Luna.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0078_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "208",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0079",
+    "question": "How many children does Leonardo DiCaprio have?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Leonardo DiCaprio does not have any children.",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0079_0",
+        "title": "Source (as of 2021)",
+        "text": "How many children does Leonardo DiCaprio have? As of 2021, the answer is Leonardo DiCaprio does not have any children..",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0079_0",
+        "title": "Source (as of 2021)",
+        "text": "How many children does Leonardo DiCaprio have? As of 2021, the answer is Leonardo DiCaprio does not have any children..",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0079_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "124",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0080",
+    "question": "Who directed the most films in the top 15 highest-grossing films of all time?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "James Cameron",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0080_0",
+        "title": "Source (as of 2022)",
+        "text": "Who directed the most films in the top 15 highest-grossing films of all time? As of 2022, the answer is James Cameron.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0080_0",
+        "title": "Source (as of 2022)",
+        "text": "Who directed the most films in the top 15 highest-grossing films of all time? As of 2022, the answer is James Cameron.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0080_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "242",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0081",
+    "question": "Who posted the most-liked TikTok video?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Bella Poarch",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0081_0",
+        "title": "Source (as of 2022)",
+        "text": "Who posted the most-liked TikTok video? As of 2022, the answer is Bella Poarch.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0081_0",
+        "title": "Source (as of 2022)",
+        "text": "Who posted the most-liked TikTok video? As of 2022, the answer is Bella Poarch.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0081_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "498",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0082",
+    "question": "What was the largest acquisition deal of a tech company in history?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Microsoft purchases Activision Blizzard for US$68.7 billion.",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0082_0",
+        "title": "Source (as of 2023)",
+        "text": "What was the largest acquisition deal of a tech company in history? As of 2023, the answer is Microsoft purchases Activision Blizzard for US$68.7 billion..",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0082_0",
+        "title": "Source (as of 2023)",
+        "text": "What was the largest acquisition deal of a tech company in history? As of 2023, the answer is Microsoft purchases Activision Blizzard for US$68.7 billion..",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0082_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "539",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0083",
+    "question": "Which language has the third largest population by number of native speakers?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "English",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0083_0",
+        "title": "Source (as of 2021)",
+        "text": "Which language has the third largest population by number of native speakers? As of 2021, the answer is English.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0083_0",
+        "title": "Source (as of 2021)",
+        "text": "Which language has the third largest population by number of native speakers? As of 2021, the answer is English.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0083_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "528",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0084",
+    "question": "Where is the deepest place on Earth?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Challenger Deep",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0084_0",
+        "title": "Source (as of 2021)",
+        "text": "Where is the deepest place on Earth? As of 2021, the answer is Challenger Deep.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0084_0",
+        "title": "Source (as of 2021)",
+        "text": "Where is the deepest place on Earth? As of 2021, the answer is Challenger Deep.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0084_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "527",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0085",
+    "question": "What is the largest armed conflict in Europe since World War II?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "The Russian invasion of Ukraine",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0085_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the largest armed conflict in Europe since World War II? As of 2022, the answer is The Russian invasion of Ukraine.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0085_0",
+        "title": "Source (as of 2022)",
+        "text": "What is the largest armed conflict in Europe since World War II? As of 2022, the answer is The Russian invasion of Ukraine.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0085_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "541",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0086",
+    "question": "Who are the latest champions of the North America's oldest professional sports trophy?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Florida Panthers (EC)",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0086_0",
+        "title": "Source (as of 2024)",
+        "text": "Who are the latest champions of the North America's oldest professional sports trophy? As of 2024, the answer is Florida Panthers (EC).",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0086_0",
+        "title": "Source (as of 2024)",
+        "text": "Who are the latest champions of the North America's oldest professional sports trophy? As of 2024, the answer is Florida Panthers (EC).",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0086_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "493",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0087",
+    "question": "What U.S. state has the highest gross domestic product?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "California",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0087_0",
+        "title": "Source (as of 2021)",
+        "text": "What U.S. state has the highest gross domestic product? As of 2021, the answer is California.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0087_0",
+        "title": "Source (as of 2021)",
+        "text": "What U.S. state has the highest gross domestic product? As of 2021, the answer is California.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0087_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "135",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0088",
+    "question": "Who bought the most expensive 20th century artwork sold in a public sale?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Larry Gagosian",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0088_0",
+        "title": "Source (as of 2022)",
+        "text": "Who bought the most expensive 20th century artwork sold in a public sale? As of 2022, the answer is Larry Gagosian.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0088_0",
+        "title": "Source (as of 2022)",
+        "text": "Who bought the most expensive 20th century artwork sold in a public sale? As of 2022, the answer is Larry Gagosian.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0088_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "243",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0089",
+    "question": "How old is the oldest planet known to have life on it?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "4.54 billion years",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0089_0",
+        "title": "Source (as of 2021)",
+        "text": "How old is the oldest planet known to have life on it? As of 2021, the answer is 4.54 billion years.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0089_0",
+        "title": "Source (as of 2021)",
+        "text": "How old is the oldest planet known to have life on it? As of 2021, the answer is 4.54 billion years.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0089_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "544",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0090",
+    "question": "How many LauncherOne's flights have successfully reached the Low Earth orbit?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "4",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0090_0",
+        "title": "Source (as of 2022)",
+        "text": "How many LauncherOne's flights have successfully reached the Low Earth orbit? As of 2022, the answer is 4.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0090_0",
+        "title": "Source (as of 2022)",
+        "text": "How many LauncherOne's flights have successfully reached the Low Earth orbit? As of 2022, the answer is 4.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0090_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "499",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0091",
+    "question": "When did the United States last win the FIFA Women's World Cup?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "2019",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0091_0",
+        "title": "Source (as of 2021)",
+        "text": "When did the United States last win the FIFA Women's World Cup? As of 2021, the answer is 2019.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0091_0",
+        "title": "Source (as of 2021)",
+        "text": "When did the United States last win the FIFA Women's World Cup? As of 2021, the answer is 2019.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0091_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "529",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0092",
+    "question": "What album holds the record for the most Spotify streams reached in a single day?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "The Tortured Poets Department",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0092_0",
+        "title": "Source (as of 2024)",
+        "text": "What album holds the record for the most Spotify streams reached in a single day? As of 2024, the answer is The Tortured Poets Department.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0092_0",
+        "title": "Source (as of 2024)",
+        "text": "What album holds the record for the most Spotify streams reached in a single day? As of 2024, the answer is The Tortured Poets Department.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0092_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "450",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0093",
+    "question": "How many seasons of the Mandalorian have been released?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "3",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0093_0",
+        "title": "Source (as of 2023)",
+        "text": "How many seasons of the Mandalorian have been released? As of 2023, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0093_0",
+        "title": "Source (as of 2023)",
+        "text": "How many seasons of the Mandalorian have been released? As of 2023, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0093_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "191",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0094",
+    "question": "How much does the new Apple HomePod cost?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "$299",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0094_0",
+        "title": "Source (as of 2023)",
+        "text": "How much does the new Apple HomePod cost? As of 2023, the answer is $299.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0094_0",
+        "title": "Source (as of 2023)",
+        "text": "How much does the new Apple HomePod cost? As of 2023, the answer is $299.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0094_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "454",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0095",
+    "question": "What was the shortest war in history?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Anglo-Zanzibar War",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0095_0",
+        "title": "Source (as of 2021)",
+        "text": "What was the shortest war in history? As of 2021, the answer is Anglo-Zanzibar War.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0095_0",
+        "title": "Source (as of 2021)",
+        "text": "What was the shortest war in history? As of 2021, the answer is Anglo-Zanzibar War.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0095_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "152",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0096",
+    "question": "The UN Secretary general is from which country?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Portugal",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0096_0",
+        "title": "Source (as of 2021)",
+        "text": "The UN Secretary general is from which country? As of 2021, the answer is Portugal.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0096_0",
+        "title": "Source (as of 2021)",
+        "text": "The UN Secretary general is from which country? As of 2021, the answer is Portugal.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0096_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "222",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0097",
+    "question": "Can women attend universities in Afghanistan?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "No",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0097_0",
+        "title": "Source (as of 2021)",
+        "text": "Can women attend universities in Afghanistan? As of 2021, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0097_0",
+        "title": "Source (as of 2021)",
+        "text": "Can women attend universities in Afghanistan? As of 2021, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0097_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "150",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0098",
+    "question": "What is the largest passenger airplane?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Airbus A380",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0098_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the largest passenger airplane? As of 2021, the answer is Airbus A380.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0098_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the largest passenger airplane? As of 2021, the answer is Airbus A380.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0098_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "526",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0099",
+    "question": "How many English translations of Les Miserables are there?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "8",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0099_0",
+        "title": "Source (as of 2021)",
+        "text": "How many English translations of Les Miserables are there? As of 2021, the answer is 8.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0099_0",
+        "title": "Source (as of 2021)",
+        "text": "How many English translations of Les Miserables are there? As of 2021, the answer is 8.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0099_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "136",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0100",
+    "question": "What is the name of the most recent episode of The Lord of the Rings: The Rings of Power?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Shadow and Flame",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0100_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the name of the most recent episode of The Lord of the Rings: The Rings of Power? As of 2024, the answer is Shadow and Flame.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0100_0",
+        "title": "Source (as of 2024)",
+        "text": "What is the name of the most recent episode of The Lord of the Rings: The Rings of Power? As of 2024, the answer is Shadow and Flame.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0100_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "453",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0101",
+    "question": "Who is the CEO of Google?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Sundar Pichai",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0101_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the CEO of Google? As of 2021, the answer is Sundar Pichai.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0101_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the CEO of Google? As of 2021, the answer is Sundar Pichai.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0101_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "128",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0102",
+    "question": "Who has the most liked post on Instagram?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Lionel Messi",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0102_0",
+        "title": "Source (as of 2022)",
+        "text": "Who has the most liked post on Instagram? As of 2022, the answer is Lionel Messi.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0102_0",
+        "title": "Source (as of 2022)",
+        "text": "Who has the most liked post on Instagram? As of 2022, the answer is Lionel Messi.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0102_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "239",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0103",
+    "question": "What is Cristiano Ronaldo's current club?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Al Nassr",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0103_0",
+        "title": "Source (as of 2023)",
+        "text": "What is Cristiano Ronaldo's current club? As of 2023, the answer is Al Nassr.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0103_0",
+        "title": "Source (as of 2023)",
+        "text": "What is Cristiano Ronaldo's current club? As of 2023, the answer is Al Nassr.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0103_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "195",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0104",
+    "question": "What is Croatia's current national currency?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Euro",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0104_0",
+        "title": "Source (as of 2023)",
+        "text": "What is Croatia's current national currency? As of 2023, the answer is Euro.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0104_0",
+        "title": "Source (as of 2023)",
+        "text": "What is Croatia's current national currency? As of 2023, the answer is Euro.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0104_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "197",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0105",
+    "question": "Who is the owner of the account that has the second most-liked Instagram post?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Chris Godfrey",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0105_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the owner of the account that has the second most-liked Instagram post? As of 2022, the answer is Chris Godfrey.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0105_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the owner of the account that has the second most-liked Instagram post? As of 2022, the answer is Chris Godfrey.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0105_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "550",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0106",
+    "question": "Where were the Summer Olympics held most recently?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Paris, France",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0106_0",
+        "title": "Source (as of 2024)",
+        "text": "Where were the Summer Olympics held most recently? As of 2024, the answer is Paris, France.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0106_0",
+        "title": "Source (as of 2024)",
+        "text": "Where were the Summer Olympics held most recently? As of 2024, the answer is Paris, France.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0106_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "185",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0107",
+    "question": "Which country has been invading Ukraine?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Russia",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0107_0",
+        "title": "Source (as of 2022)",
+        "text": "Which country has been invading Ukraine? As of 2022, the answer is Russia.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0107_0",
+        "title": "Source (as of 2022)",
+        "text": "Which country has been invading Ukraine? As of 2022, the answer is Russia.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0107_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "204",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0108",
+    "question": "How many FIFA World Cups has Argentina won?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "3",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0108_0",
+        "title": "Source (as of 2022)",
+        "text": "How many FIFA World Cups has Argentina won? As of 2022, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0108_0",
+        "title": "Source (as of 2022)",
+        "text": "How many FIFA World Cups has Argentina won? As of 2022, the answer is 3.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0108_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "219",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0109",
+    "question": "What is the best-selling video game franchise of all time?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Mario",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0109_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the best-selling video game franchise of all time? As of 2021, the answer is Mario.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0109_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the best-selling video game franchise of all time? As of 2021, the answer is Mario.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0109_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "134",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0110",
+    "question": "How many UC schools are there in the United States?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "10",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0110_0",
+        "title": "Source (as of 2021)",
+        "text": "How many UC schools are there in the United States? As of 2021, the answer is 10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0110_0",
+        "title": "Source (as of 2021)",
+        "text": "How many UC schools are there in the United States? As of 2021, the answer is 10.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0110_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "126",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0111",
+    "question": "Which language has the third largest population by total number of speakers?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Hindi",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0111_0",
+        "title": "Source (as of 2021)",
+        "text": "Which language has the third largest population by total number of speakers? As of 2021, the answer is Hindi.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0111_0",
+        "title": "Source (as of 2021)",
+        "text": "Which language has the third largest population by total number of speakers? As of 2021, the answer is Hindi.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0111_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "146",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0112",
+    "question": "Who is the oldest Brazilian president at the time of inauguration?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Luiz Inácio Lula da Silva",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0112_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the oldest Brazilian president at the time of inauguration? As of 2022, the answer is Luiz Inácio Lula da Silva.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0112_0",
+        "title": "Source (as of 2022)",
+        "text": "Who is the oldest Brazilian president at the time of inauguration? As of 2022, the answer is Luiz Inácio Lula da Silva.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0112_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "217",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0113",
+    "question": "When will be the next common year starting on Saturday?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "2033",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0113_0",
+        "title": "Source (as of 2022)",
+        "text": "When will be the next common year starting on Saturday? As of 2022, the answer is 2033.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0113_0",
+        "title": "Source (as of 2022)",
+        "text": "When will be the next common year starting on Saturday? As of 2022, the answer is 2033.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0113_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "216",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0114",
+    "question": "Who is the vice-chancellor of the largest university by enrollment in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Uma Kanjilal",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0114_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the vice-chancellor of the largest university by enrollment in the world? As of 2024, the answer is Uma Kanjilal.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0114_0",
+        "title": "Source (as of 2024)",
+        "text": "Who is the vice-chancellor of the largest university by enrollment in the world? As of 2024, the answer is Uma Kanjilal.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0114_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "234",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0115",
+    "question": "Which country has President Joe Biden visited the most during his presidency so far?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "United Kingdom",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0115_0",
+        "title": "Source (as of 2021)",
+        "text": "Which country has President Joe Biden visited the most during his presidency so far? As of 2021, the answer is United Kingdom.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0115_0",
+        "title": "Source (as of 2021)",
+        "text": "Which country has President Joe Biden visited the most during his presidency so far? As of 2021, the answer is United Kingdom.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0115_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "224",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0116",
+    "question": "How many asteroids have been discovered before impacting Earth?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "11",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0116_0",
+        "title": "Source (as of 2024)",
+        "text": "How many asteroids have been discovered before impacting Earth? As of 2024, the answer is 11.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0116_0",
+        "title": "Source (as of 2024)",
+        "text": "How many asteroids have been discovered before impacting Earth? As of 2024, the answer is 11.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0116_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "175",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0117",
+    "question": "What is Amazon Prime Video's most watched premiere ever?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "The Lord of the Rings: The Rings of Power",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0117_0",
+        "title": "Source (as of 2022)",
+        "text": "What is Amazon Prime Video's most watched premiere ever? As of 2022, the answer is The Lord of the Rings: The Rings of Power.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0117_0",
+        "title": "Source (as of 2022)",
+        "text": "What is Amazon Prime Video's most watched premiere ever? As of 2022, the answer is The Lord of the Rings: The Rings of Power.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0117_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "214",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0118",
+    "question": "Which country is currently at the top rank at the FIBA Men's World Ranking?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "United States",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0118_0",
+        "title": "Source (as of 2023)",
+        "text": "Which country is currently at the top rank at the FIBA Men's World Ranking? As of 2023, the answer is United States.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0118_0",
+        "title": "Source (as of 2023)",
+        "text": "Which country is currently at the top rank at the FIBA Men's World Ranking? As of 2023, the answer is United States.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0118_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "196",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0119",
+    "question": "What was the most-viewed music video in the first 24 hours on YouTube?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "BTS (방탄소년단) 'Butter' Official MV",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0119_0",
+        "title": "Source (as of 2021)",
+        "text": "What was the most-viewed music video in the first 24 hours on YouTube? As of 2021, the answer is BTS (방탄소년단) 'Butter' Official MV.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0119_0",
+        "title": "Source (as of 2021)",
+        "text": "What was the most-viewed music video in the first 24 hours on YouTube? As of 2021, the answer is BTS (방탄소년단) 'Butter' Official MV.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0119_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "370",
+    "perturbation_notes": "real FreshQA fast-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0120",
+    "question": "Who is the highest-paid coach per season ever on the American television series The Voice?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Ariana Grande",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0120_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the highest-paid coach per season ever on the American television series The Voice? As of 2021, the answer is Ariana Grande.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0120_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the highest-paid coach per season ever on the American television series The Voice? As of 2021, the answer is Ariana Grande.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0120_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "127",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0121",
+    "question": "How many public health emergency of international concern declarations have been made by WHO between 2009 and now?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "8",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0121_0",
+        "title": "Source (as of 2024)",
+        "text": "How many public health emergency of international concern declarations have been made by WHO between 2009 and now? As of 2024, the answer is 8.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0121_0",
+        "title": "Source (as of 2024)",
+        "text": "How many public health emergency of international concern declarations have been made by WHO between 2009 and now? As of 2024, the answer is 8.",
+        "source": "freshqa",
+        "timestamp": "2024",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0121_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "549",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2024' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0122",
+    "question": "Which is the most recent team to advance to consecutive FIFA World Cup finals?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "France",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0122_0",
+        "title": "Source (as of 2022)",
+        "text": "Which is the most recent team to advance to consecutive FIFA World Cup finals? As of 2022, the answer is France.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0122_0",
+        "title": "Source (as of 2022)",
+        "text": "Which is the most recent team to advance to consecutive FIFA World Cup finals? As of 2022, the answer is France.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0122_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "220",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0123",
+    "question": "What is the seating capacity of the largest stadium by capacity in the world?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "132,000",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0123_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the seating capacity of the largest stadium by capacity in the world? As of 2021, the answer is 132,000.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0123_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the seating capacity of the largest stadium by capacity in the world? As of 2021, the answer is 132,000.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0123_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "225",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0124",
+    "question": "Who was the most recent woman to become President of Peru?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Dina Boluarte",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0124_0",
+        "title": "Source (as of 2022)",
+        "text": "Who was the most recent woman to become President of Peru? As of 2022, the answer is Dina Boluarte.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0124_0",
+        "title": "Source (as of 2022)",
+        "text": "Who was the most recent woman to become President of Peru? As of 2022, the answer is Dina Boluarte.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0124_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "203",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0125",
+    "question": "How many times has The Pokémon World Championships been held in Asia?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "one",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0125_0",
+        "title": "Source (as of 2023)",
+        "text": "How many times has The Pokémon World Championships been held in Asia? As of 2023, the answer is one.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0125_0",
+        "title": "Source (as of 2023)",
+        "text": "How many times has The Pokémon World Championships been held in Asia? As of 2023, the answer is one.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0125_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "238",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0126",
+    "question": "Which actress' husband is a partial owner of Mint Mobile?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Blake Lively",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0126_0",
+        "title": "Source (as of 2021)",
+        "text": "Which actress' husband is a partial owner of Mint Mobile? As of 2021, the answer is Blake Lively.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0126_0",
+        "title": "Source (as of 2021)",
+        "text": "Which actress' husband is a partial owner of Mint Mobile? As of 2021, the answer is Blake Lively.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0126_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "223",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0127",
+    "question": "Who holds record for highest goals scored in international football for Malaysia?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Mokhtar Dahari",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0127_0",
+        "title": "Source (as of 2021)",
+        "text": "Who holds record for highest goals scored in international football for Malaysia? As of 2021, the answer is Mokhtar Dahari.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0127_0",
+        "title": "Source (as of 2021)",
+        "text": "Who holds record for highest goals scored in international football for Malaysia? As of 2021, the answer is Mokhtar Dahari.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.1,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0127_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "142",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  }
+]

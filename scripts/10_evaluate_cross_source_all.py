@@ -3,9 +3,9 @@ benchmark with the same rule-controller thresholds (deepseek-v3-tuned).
 
 Backbones:
   * deepseek-v3              (in-sample; benchmark perturb-judge)
-  * alibaba/qwen-3.5-35b-a3b (existing cross-source)
+  * qwen-3.5-35b-a3b (existing cross-source)
   * moonshot/kimi-k2.5       (NEW)
-  * google/gemini-3-flash-preview (NEW)
+  * gemini-3-flash-preview (NEW)
 
 Produces data/results/cross_source_full_report.json with per-backbone metrics
 and per-state F1 for the appendix table.
@@ -119,7 +119,7 @@ def main() -> None:
 
     runs = {
         "deepseek-v3": _load_results(Path(args.deepseek)),
-        "qwen-3.5-35b": _load_results(Path(args.qwen)),
+        "qwen-3.5-35b-a3b": _load_results(Path(args.qwen)),
         "gpt-5-nano": _load_results(Path(args.gpt5nano)),
         "gemini-3-flash-preview": _load_results(Path(args.gemini)),
     }

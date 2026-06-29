@@ -1,0 +1,131 @@
+{
+  "benchmark": "data/benchmark/samples_full.json",
+  "n": 240,
+  "majority_baseline_acc": 0.16666666666666666,
+  "uniform_chance": 0.16666666666666666,
+  "style_only": {
+    "logreg": {
+      "cv_accuracy": 0.17083333333333334,
+      "macro_f1": 0.156637132067492,
+      "per_state_recall": {
+        "conflicting": {
+          "recall": 0.125,
+          "support": 40
+        },
+        "missing": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "outdated": {
+          "recall": 0.125,
+          "support": 40
+        },
+        "sufficient": {
+          "recall": 0.05,
+          "support": 40
+        },
+        "unanswerable": {
+          "recall": 0.025,
+          "support": 40
+        },
+        "underspecified": {
+          "recall": 0.5,
+          "support": 40
+        }
+      }
+    },
+    "rf": {
+      "cv_accuracy": 0.2,
+      "macro_f1": 0.19663925937224022,
+      "per_state_recall": {
+        "conflicting": {
+          "recall": 0.25,
+          "support": 40
+        },
+        "missing": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "outdated": {
+          "recall": 0.225,
+          "support": 40
+        },
+        "sufficient": {
+          "recall": 0.275,
+          "support": 40
+        },
+        "unanswerable": {
+          "recall": 0.075,
+          "support": 40
+        },
+        "underspecified": {
+          "recall": 0.175,
+          "support": 40
+        }
+      }
+    }
+  },
+  "style_plus_lexical": {
+    "logreg": {
+      "cv_accuracy": 0.175,
+      "macro_f1": 0.15288162548399403,
+      "per_state_recall": {
+        "conflicting": {
+          "recall": 0.05,
+          "support": 40
+        },
+        "missing": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "outdated": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "sufficient": {
+          "recall": 0.05,
+          "support": 40
+        },
+        "unanswerable": {
+          "recall": 0.025,
+          "support": 40
+        },
+        "underspecified": {
+          "recall": 0.525,
+          "support": 40
+        }
+      }
+    },
+    "rf": {
+      "cv_accuracy": 0.17083333333333334,
+      "macro_f1": 0.17011620029912713,
+      "per_state_recall": {
+        "conflicting": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "missing": {
+          "recall": 0.175,
+          "support": 40
+        },
+        "outdated": {
+          "recall": 0.2,
+          "support": 40
+        },
+        "sufficient": {
+          "recall": 0.125,
+          "support": 40
+        },
+        "unanswerable": {
+          "recall": 0.125,
+          "support": 40
+        },
+        "underspecified": {
+          "recall": 0.2,
+          "support": 40
+        }
+      }
+    }
+  },
+  "reference_oesc_learned_cv": 0.564
+}

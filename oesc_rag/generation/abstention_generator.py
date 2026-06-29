@@ -38,7 +38,7 @@ def generate_abstention(
     question: str,
     missing_needs: list[InformationNeed],
     reason: str = "missing-evidence",
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> str:
     """Return a short abstention string."""
     if missing_needs:

@@ -56,7 +56,7 @@ def generate_gap_queries(
     client: LLMClient,
     question: str,
     uncovered_needs: list[InformationNeed],
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> list[str]:
     """Generate targeted queries for missing evidence."""
     if not uncovered_needs:
@@ -85,7 +85,7 @@ def generate_gap_queries(
 def generate_freshness_queries(
     client: LLMClient,
     question: str,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> list[str]:
     """Generate queries aimed at retrieving the most recent evidence."""
     prompt = FRESHNESS_QUERY_PROMPT.format(question=question)

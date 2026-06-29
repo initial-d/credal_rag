@@ -1,0 +1,79 @@
+models:
+  decomposer: deepseek-v3
+  query_rewriter: deepseek-v3
+  answer_generator: deepseek-v3
+  claim_extractor: deepseek-v3
+  claim_verifier: deepseek-v3
+  intent_analyzer: deepseek-v3
+  cross_answer_check: deepseek-v3
+  need_coverage: deepseek-v3
+  gap_query_gen: deepseek-v3
+  clarification: deepseek-v3
+  conflict_report: deepseek-v3
+  abstention: deepseek-v3
+  underspecified_injector: deepseek-v3
+  outdated_injector: deepseek-v3
+  # ISOLATED SWAP: only the volatility scorer runs on a second backbone. Every
+  # other module is identical to the deepseek volatility run, so any change in
+  # outdated recall is attributable to the volatility estimator's backbone alone.
+  volatility_scorer: gemini-3-flash-preview
+
+api:
+  base_url: https://api.example.com/v1
+  # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
+
+retrieval:
+  num_query_variants: 3
+  top_k: 5
+  method: bm25
+
+pipeline:
+  max_claims_per_answer: 8
+  max_evidence_docs_for_verification: 10
+
+controller:
+  type: rule
+
+loop:
+  max_rounds: 3
+  budget_calls: 30
+  early_stop: true
+
+freshness:
+  volatility_aware: true
+
+thresholds:
+  coverage: 0.5
+  support: 0.5
+  conflict: 0.3
+  disagreement: 0.5
+  novelty: 0.1
+  intent_ambiguity: 0.25
+  freshness: 0.2
+
+data:
+  hotpotqa_split: validation
+  total_samples: 240
+  num_samples_per_state: 40
+  states: [sufficient, missing, conflicting, unanswerable, underspecified, outdated]
+  raw_dir: data/raw
+  benchmark_dir: data/benchmark
+  results_dir: data/results
+
+openai:
+  max_retries: 3
+  retry_delay: 2.0
+  timeout: 60
+  temperature_answer: 0.3
+  temperature_claims: 0.0
+  temperature_decomposer: 0.0
+  temperature_rewriter: 0.5
+
+embedding:
+  model: all-MiniLM-L6-v2
+
+learned_classifier:
+  backends: [logistic, xgboost]
+  cv_folds: 5
+  random_state: 42
+  models_dir: data/models

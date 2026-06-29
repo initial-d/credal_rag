@@ -86,6 +86,7 @@ class _LLMClassifierPipeline(OESCPipeline):
         features: StateFeatures,
         num_claims: int,
         time_sensitive: bool,
+        round_idx: int = 0,
     ) -> str:
         if num_claims == 0:
             return "unanswerable"

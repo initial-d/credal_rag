@@ -40,7 +40,7 @@ def check_answer_contradiction(
     question: str,
     answer_a: str,
     answer_b: str,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> dict:
     """Return {contradicts: bool, contradictory_claims: list, rationale: str}."""
     prompt = CONTRADICTION_PROMPT.format(
@@ -67,7 +67,7 @@ def check_pairwise_contradictions(
     client: LLMClient,
     question: str,
     answers: list[CandidateAnswer],
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> float:
     """Return a conflict score in [0, 1] based on pairwise contradiction checks.
 

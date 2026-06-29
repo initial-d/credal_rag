@@ -59,11 +59,18 @@ def main() -> None:
         if args.controller == "rule":
             new_state = classify_state(feats, num_claims=num_claims, time_sensitive=time_sensitive)
         elif args.controller == "learned":
-            new_state = learned.predict(feats)
+            # Mirror the pipeline _classify guard: no verifiable claims -> unanswerable
+            if num_claims == 0:
+                new_state = "unanswerable"
+            else:
+                new_state = learned.predict(feats)
         else:  # hybrid
-            # Rule override for outdated, then learned
+            # Rule override for outdated, then the learned head (with the same
+            # no-claims guard the live pipeline applies before learned.predict).
             if time_sensitive and feats.freshness < 0.15:
                 new_state = "outdated"
+            elif num_claims == 0:
+                new_state = "unanswerable"
             else:
                 new_state = learned.predict(feats)
 

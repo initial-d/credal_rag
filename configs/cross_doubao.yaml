@@ -15,7 +15,7 @@ models:
   outdated_injector: volcengine/doubao-seed-1-8
 
 api:
-  base_url: https://api.360.cn/v1
+  base_url: https://api.example.com/v1
   # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
 
 retrieval:

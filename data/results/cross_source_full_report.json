@@ -1,7 +1,7 @@
 {
   "n_samples": {
     "deepseek-v3": 240,
-    "qwen-3.5-35b": 240,
+    "qwen-3.5-35b-a3b": 240,
     "gpt-5-nano": 240,
     "gemini-3-flash-preview": 240
   },
@@ -197,7 +197,7 @@
         }
       }
     },
-    "qwen-3.5-35b": {
+    "qwen-3.5-35b-a3b": {
       "n": 240,
       "action_accuracy": 0.4041666666666667,
       "state_accuracy": 0.4041666666666667,

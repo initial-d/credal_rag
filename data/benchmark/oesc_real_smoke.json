@@ -1,0 +1,2151 @@
+[
+  {
+    "id": "suff_0000",
+    "question": "Do D-A-D and Gândul Mâței play the same style of rock music?",
+    "gold_state": "sufficient",
+    "gold_action": "answer",
+    "gold_answer": "no",
+    "initial_evidence": [
+      {
+        "doc_id": "suff_0000_7",
+        "title": "D-A-D",
+        "text": "D-A-D is a Danish rock band.  It was originally named \"Disneyland After Dark\", but had to be renamed after The Walt Disney Company threatened a lawsuit.  Their style of music is often categorized as melodic heavy rock.  The band has also stylized its name as D.A.D., D•A•D, and D:A:D, each name representing a period in the band's history.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0000_9",
+        "title": "Gândul Mâței",
+        "text": "Gândul Mâței (] , Translation: The cat's thought) is a Moldovan alternative rock band from Chișinău, formed in 1996.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "suff_0000_7",
+        "title": "D-A-D",
+        "text": "D-A-D is a Danish rock band.  It was originally named \"Disneyland After Dark\", but had to be renamed after The Walt Disney Company threatened a lawsuit.  Their style of music is often categorized as melodic heavy rock.  The band has also stylized its name as D.A.D., D•A•D, and D:A:D, each name representing a period in the band's history.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0000_9",
+        "title": "Gândul Mâței",
+        "text": "Gândul Mâței (] , Translation: The cat's thought) is a Moldovan alternative rock band from Chișinău, formed in 1996.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0000_0",
+        "title": "Nicu Țărnă",
+        "text": "Nicu Țărnă (born July 25, 1977 in Chișinău, Moldova) is a musician, actor, songwriter, showman, and TV presenter from Moldova.  He is the lead vocalist for the Moldovan alternative rock band Gândul Mâței.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0000_1",
+        "title": "Rock music",
+        "text": "Rock music is a genre of popular music that originated as \"rock and roll\" in the United States in the early 1950s, and developed into a range of different styles in the 1960s and later, particularly in the United Kingdom and the United States.  It has its roots in 1940s and 1950s rock and roll, a style which drew heavily on the African-American genres of blues and rhythm and blues, and from country music.  Rock music also drew strongly on a number of other genres such as electric blues and folk, and incorporated influences from jazz, classical and other musical styles.  Musically, rock has centered on the electric guitar, usually as part of a rock group with electric bass and drums and one or more singers. Typically, rock is song-based music usually with a 4/4 time signature using a verse–chorus form, but the genre has become extremely diverse.  Like pop music, lyrics often stress romantic love but also address a wide variety of other themes that are frequently social or political.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "suff_0000_7",
+      "suff_0000_9"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5ade84d7554299728e26c72b",
+    "perturbation_notes": "all supporting paragraphs kept",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "suff_0001",
+    "question": "Where is Anticimex's parent company headquartered?",
+    "gold_state": "sufficient",
+    "gold_action": "answer",
+    "gold_answer": "EQT Plaza in Pittsburgh, Pennsylvania",
+    "initial_evidence": [
+      {
+        "doc_id": "suff_0001_3",
+        "title": "Anticimex",
+        "text": "Anticimex is an international modern pest control company.  Anticimex means \"Against bed bugs\".  Anticimex is wholly owned by EQT and have subsidiaries in 17 countries.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0001_7",
+        "title": "EQT",
+        "text": "EQT Corporation is a petroleum and natural gas exploration and pipeline company headquartered in EQT Plaza in Pittsburgh, Pennsylvania.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "suff_0001_3",
+        "title": "Anticimex",
+        "text": "Anticimex is an international modern pest control company.  Anticimex means \"Against bed bugs\".  Anticimex is wholly owned by EQT and have subsidiaries in 17 countries.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0001_7",
+        "title": "EQT",
+        "text": "EQT Corporation is a petroleum and natural gas exploration and pipeline company headquartered in EQT Plaza in Pittsburgh, Pennsylvania.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0001_0",
+        "title": "American Airlines Group",
+        "text": "American Airlines Group, Inc. is an American publicly traded airline holding company headquartered in Fort Worth, Texas.  It was formed December 9, 2013, in the merger of AMR Corporation, the parent company of American Airlines, and US Airways Group, the parent company of US Airways.  The airline groups together form the largest airline in the world, with more than 6,700 daily flights to 336 locations in 56 countries worldwide, about $40 billion in operating revenue, over 100,000 employees, and plans to take delivery of 607 new aircraft, including 517 narrowbody aircraft and 90 widebody international aircraft.  The integration of American Airlines and US Airways was completed when the Federal Aviation Administration granted a single operating certificate for both carriers on April 8, 2015.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0001_1",
+        "title": "Suez North America",
+        "text": "Suez North America, founded as the Hackensack Water Company in 1869 and later named United Water, is an American water service company headquartered in Paramus, New Jersey.  It owns and operates 16 water and waste water utilities, and operates 90 municipal water and waste water systems through public-private partnerships and contract agreements.  The company has over 2,300 employees, and in 2013, United Water generated $764 million in revenue, and managed $3.2 billion in total assets.  United Water became a subsidiary of Suez Environnement, a French-based utility company, in 2000.  It changed its name to reflect that of its parent company in 2015.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "suff_0001_3",
+      "suff_0001_7"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5ab969ca55429970cfb8eac9",
+    "perturbation_notes": "all supporting paragraphs kept",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "suff_0002",
+    "question": "While Jennifer Granholm was the Govenor of Michigan from 2003-2011, Ray Wert was responsible for doing what for her?",
+    "gold_state": "sufficient",
+    "gold_action": "answer",
+    "gold_answer": "senior staffer",
+    "initial_evidence": [
+      {
+        "doc_id": "suff_0002_2",
+        "title": "Jennifer Granholm",
+        "text": "Jennifer Mulhern Granholm (born February 5, 1959) is a Canadian-American politician, lawyer, educator, author, political commentator and member of the Democratic Party who served as the Attorney General of Michigan from 1999 to 2003 and as the Governor of Michigan from 2003 to 2011.  She is currently an MSNBC political contributor.  In January 2017, she became a CNN political contributor.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0002_8",
+        "title": "Ray Wert",
+        "text": "Ray Wert is the former head of Gawker's content sales department of Gawker Media, and used to be the Editor in Chief of the Gawker-owned automotive weblog Jalopnik.  He has been a senior staffer for Michigan Governor Jennifer Granholm, and a campaign organizer on staff for Presidential candidate John Kerry.  Wert has written for \"The New York Times\" and \"Popular Mechanics\", and is a regular contributor to various CNBC shows such as \"On the Money\".  Wert splits his time between New York City and metro Detroit.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "suff_0002_2",
+        "title": "Jennifer Granholm",
+        "text": "Jennifer Mulhern Granholm (born February 5, 1959) is a Canadian-American politician, lawyer, educator, author, political commentator and member of the Democratic Party who served as the Attorney General of Michigan from 1999 to 2003 and as the Governor of Michigan from 2003 to 2011.  She is currently an MSNBC political contributor.  In January 2017, she became a CNN political contributor.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0002_8",
+        "title": "Ray Wert",
+        "text": "Ray Wert is the former head of Gawker's content sales department of Gawker Media, and used to be the Editor in Chief of the Gawker-owned automotive weblog Jalopnik.  He has been a senior staffer for Michigan Governor Jennifer Granholm, and a campaign organizer on staff for Presidential candidate John Kerry.  Wert has written for \"The New York Times\" and \"Popular Mechanics\", and is a regular contributor to various CNBC shows such as \"On the Money\".  Wert splits his time between New York City and metro Detroit.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0002_0",
+        "title": "Alexander Lipsey",
+        "text": "Alexander \"Sandy\" Lipsey is a Democratic politician from the U.S. state of Michigan.  As a member of the Michigan State House of Representatives, he represented the 60th District from 2000 to 2006.  On July 20, 2007, Lipsey was appointed by Michigan Governor Jennifer Granholm to replace Judge Philip Schaefer on the Kalamazoo County Circuit Court.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0002_1",
+        "title": "Cool Cities Initiative",
+        "text": "Cool Cities Initiative began as an initiative started by Michigan Governor Jennifer Granholm to spur growth and investment in Northern Cities.  The Initiative was proposed in 2003 in response to students attending college in Michigan and then seeking employment out of state.  The Stadium District, immediately south of Oldsmobile Park in Lansing, was redeveloped using a grant from the Cool Cities project.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "suff_0002_2",
+      "suff_0002_8"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5ae3f6775542991a06ce9a3f",
+    "perturbation_notes": "all supporting paragraphs kept",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "suff_0003",
+    "question": "which star of Hwarang: The Poet Warrior Youth was born on November 16, 1991 ?",
+    "gold_state": "sufficient",
+    "gold_action": "answer",
+    "gold_answer": "Park Hyung-Sik",
+    "initial_evidence": [
+      {
+        "doc_id": "suff_0003_6",
+        "title": "Park Hyung-sik",
+        "text": "Park Hyung-Sik (born November 16, 1991), known mononymously as Hyungsik, is a South Korean singer and actor.  He is a member of the South Korean boy group, and its sub-group ZE:A Five.  Apart from his singing career, he is most well known for his work in \"The Heirs\" (2013), \"High Society\" (2015), \"\" (2016) and \"Strong Woman Do Bong-soon\" (2017).",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0003_7",
+        "title": "Hwarang: The Poet Warrior Youth",
+        "text": "Hwarang: The Poet Warrior Youth () is a South Korean television series starring Park Seo-joon, Go A-ra, and Park Hyung-sik.  It evolves around an elite group of young men called \"Hwarang\" who discover their passions, love and friendship in the turmoil of the Silla Kingdom (57 B.C. - A.D. 935).  The series aired every Monday and Tuesday at 22:00 (KST) on KBS2, from December 19, 2016 to February 21, 2017.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "suff_0003_6",
+        "title": "Park Hyung-sik",
+        "text": "Park Hyung-Sik (born November 16, 1991), known mononymously as Hyungsik, is a South Korean singer and actor.  He is a member of the South Korean boy group, and its sub-group ZE:A Five.  Apart from his singing career, he is most well known for his work in \"The Heirs\" (2013), \"High Society\" (2015), \"\" (2016) and \"Strong Woman Do Bong-soon\" (2017).",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0003_7",
+        "title": "Hwarang: The Poet Warrior Youth",
+        "text": "Hwarang: The Poet Warrior Youth () is a South Korean television series starring Park Seo-joon, Go A-ra, and Park Hyung-sik.  It evolves around an elite group of young men called \"Hwarang\" who discover their passions, love and friendship in the turmoil of the Silla Kingdom (57 B.C. - A.D. 935).  The series aired every Monday and Tuesday at 22:00 (KST) on KBS2, from December 19, 2016 to February 21, 2017.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0003_0",
+        "title": "Nemanja Cerovac",
+        "text": "Nemanja Cerovac (born November 16, 1991) is a Serbian middle-distance runner.  He ran in the youth races at the European Cross Country Championships in 2010 and 2013.  He has competed in various cross country distances, but specializes in the middle-distances, particularly in the 1500 meters.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0003_1",
+        "title": "James Fraser Mustard",
+        "text": "James Fraser Mustard, {'1': \", '2': \", '3': \", '4': \"} (October 16, 1927 – November 16, 2011) was a Canadian doctor and renowned researcher in early childhood development.  Born, raised and educated in Toronto, Ontario, Mustard began his career as a research fellow at the University of Toronto where he studied the effects of blood lipids, their relation to heart disease and how Aspirin could mitigate those effects.  He published the first clinical trial showing that aspirin could prevent heart attacks and strokes.  In 1966, he was one of the founding faculty members at McMaster University's newly established medical school.  He was the Dean of the Faculty of Health Sciences and the medical school at McMaster University from 1972-1982.  In 1982, he helped found the Canadian Institute for Advanced Research and served as its founding president, serving until 1996.  He wrote several papers and studies on early childhood development, including a report used by the Ontario Government that helped create a province-wide full-day kindergarten program.  He won many awards including being made a companion of the Order of Canada – the order's highest level – and was inducted into the Canadian Medical Hall of Fame.  He died November 16th, 2011.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "suff_0003_6",
+      "suff_0003_7"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5a74524455429979e28828f6",
+    "perturbation_notes": "all supporting paragraphs kept",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "suff_0004",
+    "question": "Which documentary was made first, The Shame of a City or Unchained Memories?",
+    "gold_state": "sufficient",
+    "gold_action": "answer",
+    "gold_answer": "Unchained Memories",
+    "initial_evidence": [
+      {
+        "doc_id": "suff_0004_2",
+        "title": "The Shame of a City",
+        "text": "The Shame of a City is a 2006 feature-length documentary, which premiered at the Philadelphia Film Festival.  Filmmaker Tigre Hill chronicles the 2003 Philadelphia mayoral race between Democrat incumbent mayor John Street and Republican challenger Sam Katz.  Early polls showed Katz with a small lead in this predominantly Democratic city but twenty-seven days before the election, an FBI bug was found in the mayor’s office.  The discovery at first seemed like a death knell to the Street campaign and a near certain victory for Katz.  Yet this prediction was proven wrong when Street and his supporters successfully polarized the campaign by leveling accusations of instituational racial prejudice and playing on historical skepticism of the Republican-controlled federal government.  As a result, Street won re-election by a sixteen-point margin.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0004_5",
+        "title": "Unchained Memories",
+        "text": "Unchained Memories is a 2003 documentary film about the stories of former slaves interviewed during the 1930s as part of the Federal Writers' Project and preserved in the WPA Slave Narrative Collection.  This HBO film interpretation directed by Ed Bell and Thomas Lennon is a compilation of slave narratives, narrated by actors, emulating the original conversation with the interviewer.  The slave narratives may be the most accurate in terms of the everyday activities of the enslaved, serving as personal memoirs of more than two thousand former slaves.  The documentary depicts the emotions of the slaves and what they endured.  The \"Master\" had the opportunity to sell, trade, or kill the enslaved, for retribution should one slave not obey.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "suff_0004_2",
+        "title": "The Shame of a City",
+        "text": "The Shame of a City is a 2006 feature-length documentary, which premiered at the Philadelphia Film Festival.  Filmmaker Tigre Hill chronicles the 2003 Philadelphia mayoral race between Democrat incumbent mayor John Street and Republican challenger Sam Katz.  Early polls showed Katz with a small lead in this predominantly Democratic city but twenty-seven days before the election, an FBI bug was found in the mayor’s office.  The discovery at first seemed like a death knell to the Street campaign and a near certain victory for Katz.  Yet this prediction was proven wrong when Street and his supporters successfully polarized the campaign by leveling accusations of instituational racial prejudice and playing on historical skepticism of the Republican-controlled federal government.  As a result, Street won re-election by a sixteen-point margin.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0004_5",
+        "title": "Unchained Memories",
+        "text": "Unchained Memories is a 2003 documentary film about the stories of former slaves interviewed during the 1930s as part of the Federal Writers' Project and preserved in the WPA Slave Narrative Collection.  This HBO film interpretation directed by Ed Bell and Thomas Lennon is a compilation of slave narratives, narrated by actors, emulating the original conversation with the interviewer.  The slave narratives may be the most accurate in terms of the everyday activities of the enslaved, serving as personal memoirs of more than two thousand former slaves.  The documentary depicts the emotions of the slaves and what they endured.  The \"Master\" had the opportunity to sell, trade, or kill the enslaved, for retribution should one slave not obey.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0004_0",
+        "title": "Keiko Utoku",
+        "text": "Keiko Utoku (宇徳敬子 , \"Utoku Keiko\" , born April 7, 1967 in Izumi, Kagoshima, Japan) is a Japanese singer and songwriter under UK Sweet label.Keiko made first debut with chorus part in band B.B.Queens then joined with J-pop female band Mi-Ke from 1991 to 1993, before starting a solo career.  As a child, Utoku listened to a lot of music, including music made by Momoe Yamaguchi.  She has written and sung many songs, such as \"Wasurenagusa\", and Sonic the Hedgehog fans remember her for her vocal work in the original version of the Sonic CD video game's opening and closing themes in Japan and Europe, \"Sonic – You Can Do Anything\" and \"Cosmic Eternity – Believe In Yourself\" in 1993.  In addition, she also provided Sonic's vocals in the game.  At recent dates, she has released 15 singles, 5 digital singles, 4 studio albums, 1 mini and 2 best albums.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "suff_0004_1",
+        "title": "Juliet Weber",
+        "text": "Juliet Weber is a producer, director, writer, and an editor for the film industry.  She co-produced films such as Fastpitch (2000) and Unchained Memories (2003).",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "suff_0004_2",
+      "suff_0004_5"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5a76404b5542994ccc91873d",
+    "perturbation_notes": "all supporting paragraphs kept",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "miss_0150",
+    "question": "Have filmmakers Enrico Cocozza and Mira Nair both been nominated for awards for their work?",
+    "gold_state": "missing",
+    "gold_action": "retrieve-more",
+    "gold_answer": "yes",
+    "initial_evidence": [
+      {
+        "doc_id": "miss_0150_1",
+        "title": "Enrico Cocozza",
+        "text": "Enrico Cocozza (6 November 1921 – 27 December 1997), was a Scottish filmmaker who won many film awards during the 1940s and 1950s.  His often surreal films were mainly filmed in and around the town of Wishaw in Scotland, where his family owned the popular Belhaven Cafe.  These include \"Chick's Day\" (1950), a prize winner at the 1951 Scottish Amateur Film Festival, \"The Living Ghost\" (1957), and \"Glasgow's Docklands\" (1959).  Illness later forced him to give up making films and he spent most of his working life teaching at the University of Strathclyde in Glasgow.  In 2001 he was the subject of the Channel 4 documentary \"Artery: the Story of Enrico Cocozza\".",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0150_0",
+        "title": "Vanity Fair (2004 film)",
+        "text": "Vanity Fair is a 2004 British-American historical drama film directed by Mira Nair and adapted from William Makepeace Thackeray's novel of the same name.  The novel has been the subject of numerous television and film adaptations, and Nair's version made notable changes in the development of main character Becky Sharp.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0150_2",
+        "title": "The Namesake (film)",
+        "text": "The Namesake is a 2006 Indian-American drama film which was released in the United States on 9 March 2007, following screenings at film festivals in Toronto and New York City.  It was directed by Mira Nair and is based upon the novel of the same name by Jhumpa Lahiri, who appeared in the movie.  Sooni Taraporevala wrote the screenplay.  The film received positive reviews from American critics.  The film stars Tabu, Irrfan Khan, Kal Penn and Sahira Nair.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "miss_0150_1",
+        "title": "Enrico Cocozza",
+        "text": "Enrico Cocozza (6 November 1921 – 27 December 1997), was a Scottish filmmaker who won many film awards during the 1940s and 1950s.  His often surreal films were mainly filmed in and around the town of Wishaw in Scotland, where his family owned the popular Belhaven Cafe.  These include \"Chick's Day\" (1950), a prize winner at the 1951 Scottish Amateur Film Festival, \"The Living Ghost\" (1957), and \"Glasgow's Docklands\" (1959).  Illness later forced him to give up making films and he spent most of his working life teaching at the University of Strathclyde in Glasgow.  In 2001 he was the subject of the Channel 4 documentary \"Artery: the Story of Enrico Cocozza\".",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0150_0",
+        "title": "Vanity Fair (2004 film)",
+        "text": "Vanity Fair is a 2004 British-American historical drama film directed by Mira Nair and adapted from William Makepeace Thackeray's novel of the same name.  The novel has been the subject of numerous television and film adaptations, and Nair's version made notable changes in the development of main character Becky Sharp.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0150_2",
+        "title": "The Namesake (film)",
+        "text": "The Namesake is a 2006 Indian-American drama film which was released in the United States on 9 March 2007, following screenings at film festivals in Toronto and New York City.  It was directed by Mira Nair and is based upon the novel of the same name by Jhumpa Lahiri, who appeared in the movie.  Sooni Taraporevala wrote the screenplay.  The film received positive reviews from American critics.  The film stars Tabu, Irrfan Khan, Kal Penn and Sahira Nair.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0150_8",
+        "title": "Mira Nair",
+        "text": "Mira Nair (born 15 October 1957) is an Indian American filmmaker based in New York City.  Her production company, Mirabai Films, specializes in films for international audiences on Indian society, whether in the economic, social or cultural spheres.  Among her best known films are \"Mississippi Masala\", \"The Namesake\", the Golden Lion-winning \"Monsoon Wedding\" and \"Salaam Bombay! \", which was nominated for the Academy Award for Best Foreign Language Film.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "miss_0150_1",
+      "miss_0150_8"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5a8230af554299676cceb227",
+    "perturbation_notes": "hidden 1 supporting paragraph(s) from initial evidence",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "miss_0151",
+    "question": "What Australian beer is a British style pale ale whose label features a character conceived in 1926? ",
+    "gold_state": "missing",
+    "gold_action": "retrieve-more",
+    "gold_answer": "Ballarat Bitter is a 4.9% (abv) Australian beer",
+    "initial_evidence": [
+      {
+        "doc_id": "miss_0151_6",
+        "title": "Ballarat Bitter",
+        "text": "Ballarat Bitter is a 4.9% (abv) Australian beer, originally brewed in Ballarat, Australia by the Ballarat Brewing Company.  The beer is of the bitter top fermented ale variety, and was traditionally sold in 750ml longnecked bottles, with the label featuring the character \"Ballarat Bertie\", who was conceived in 1926 on a train journey between Melbourne and Sydney by a Ballarat Brewing Company director and an advertising agency.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0151_0",
+        "title": "Beer in San Diego County, California",
+        "text": "San Diego County, California has been called \"the Craft Beer Capital of America.\"  As of 2016 the county was home to 125 licensed craft breweries - the most of any region in the United States.  Based on 2016 sales volume, three San Diego County breweries - Stone, Green Flash, and Karl Strauss - rank among the 50 largest craft brewers in the United States.  San Diego County brewers pioneered the specialty beer style known as Double India Pale Ale (Double IPA), sometimes called San Diego Pale Ale.  Its beer culture is a draw for tourism, particularly during major festivals such as San Diego Beer Week and the San Diego International Beer Competition.  San Diego County breweries like Stone Brewing Co., AleSmith Brewing Company and Ballast Point Brewing Company are consistently rated among the top breweries in the world.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0151_1",
+        "title": "Rye IPA",
+        "text": "Rye India Pale Ale is a style of Rye Beer that has a strong hoppy character comparable to the India Pale Ale.  The Rye India Pale Ale is a Beer style that uses malted rye grains in the mash ingredients.  The addition of rye adds a tangy or spicy character to the beer.  Its use has recently grown in popularity among American Craft Brewers but has been a traditional brewing grain for many eastern European breweries for many years.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "miss_0151_6",
+        "title": "Ballarat Bitter",
+        "text": "Ballarat Bitter is a 4.9% (abv) Australian beer, originally brewed in Ballarat, Australia by the Ballarat Brewing Company.  The beer is of the bitter top fermented ale variety, and was traditionally sold in 750ml longnecked bottles, with the label featuring the character \"Ballarat Bertie\", who was conceived in 1926 on a train journey between Melbourne and Sydney by a Ballarat Brewing Company director and an advertising agency.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0151_0",
+        "title": "Beer in San Diego County, California",
+        "text": "San Diego County, California has been called \"the Craft Beer Capital of America.\"  As of 2016 the county was home to 125 licensed craft breweries - the most of any region in the United States.  Based on 2016 sales volume, three San Diego County breweries - Stone, Green Flash, and Karl Strauss - rank among the 50 largest craft brewers in the United States.  San Diego County brewers pioneered the specialty beer style known as Double India Pale Ale (Double IPA), sometimes called San Diego Pale Ale.  Its beer culture is a draw for tourism, particularly during major festivals such as San Diego Beer Week and the San Diego International Beer Competition.  San Diego County breweries like Stone Brewing Co., AleSmith Brewing Company and Ballast Point Brewing Company are consistently rated among the top breweries in the world.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0151_1",
+        "title": "Rye IPA",
+        "text": "Rye India Pale Ale is a style of Rye Beer that has a strong hoppy character comparable to the India Pale Ale.  The Rye India Pale Ale is a Beer style that uses malted rye grains in the mash ingredients.  The addition of rye adds a tangy or spicy character to the beer.  Its use has recently grown in popularity among American Craft Brewers but has been a traditional brewing grain for many eastern European breweries for many years.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0151_8",
+        "title": "Bitter (beer)",
+        "text": "Bitter is a British style of pale ale that varies in colour from gold to dark amber, and in strength from 3% to 7% alcohol by volume.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "miss_0151_6",
+      "miss_0151_8"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5a721d5a55429971e9dc9283",
+    "perturbation_notes": "hidden 1 supporting paragraph(s) from initial evidence",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "miss_0152",
+    "question": "Which contest did the singer of the song Mama's Song win ?",
+    "gold_state": "missing",
+    "gold_action": "retrieve-more",
+    "gold_answer": "American Idol\"",
+    "initial_evidence": [
+      {
+        "doc_id": "miss_0152_1",
+        "title": "Mama's Song",
+        "text": "\"Mama's Song\" is a song recorded by American country music singer Carrie Underwood, co-written by her along with Kara DioGuardi, Marti Frederiksen, and Luke Laird.  It was released in November 2010 as the fourth and final single from her third studio album, \"Play On\".  These songwriters also wrote her previous single, \"Undo It\".",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0152_0",
+        "title": "Eurovision Song Contest 2003",
+        "text": "The Eurovision Song Contest 2003 was the 48th annual Eurovision Song Contest.  The contest took place in Riga, Latvia on 24 May 2003, following Marie N's win in the 2002 contest with the song \"I Wanna\".  It was the first win and hosting of the competition for Latvia with only their third participation after debuting at the 2000 contest.  Latvijas Televīzija (LTV) chose the Skonto Hall as the venue after conducting a bidding process among several cities and venues in Latvia.  The hosts for the contest were the previous year's winner Marie N and former Latvian representative at the 2000 contest, Renārs Kaupers, who competed in the contest as part of the band Brainstorm.  The design of the contest was built around the theme \"Magical rendez-vous\", which represented the meeting of the various European nations coming to Latvia and encountering Latvia's versatile landscapes.  Twenty-six countries participated, which saw the return of Iceland, Ireland, Netherlands, Norway and Poland after having been relegated from competing the previous year, Portugal returning to the contest after withdrawing the previous year, while Ukraine participated in the contest for the first time.  Denmark, Finland, Lithuania, Macedonia and Switzerland were required to withdraw due to their poor results in the 2002 contest.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0152_2",
+        "title": "Junior Eurovision Song Contest 2010",
+        "text": "The Junior Eurovision Song Contest 2010 was the eighth edition of Junior Eurovision Song Contest and took place in Minsk, Belarus.  It was held on 20 November 2010.  The contest was won by Vladimir Arzumanyan from Armenia with the song Mama.  This gave Armenia its first Junior Eurovision victory and its first victory in any Eurovision contest.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "miss_0152_1",
+        "title": "Mama's Song",
+        "text": "\"Mama's Song\" is a song recorded by American country music singer Carrie Underwood, co-written by her along with Kara DioGuardi, Marti Frederiksen, and Luke Laird.  It was released in November 2010 as the fourth and final single from her third studio album, \"Play On\".  These songwriters also wrote her previous single, \"Undo It\".",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0152_0",
+        "title": "Eurovision Song Contest 2003",
+        "text": "The Eurovision Song Contest 2003 was the 48th annual Eurovision Song Contest.  The contest took place in Riga, Latvia on 24 May 2003, following Marie N's win in the 2002 contest with the song \"I Wanna\".  It was the first win and hosting of the competition for Latvia with only their third participation after debuting at the 2000 contest.  Latvijas Televīzija (LTV) chose the Skonto Hall as the venue after conducting a bidding process among several cities and venues in Latvia.  The hosts for the contest were the previous year's winner Marie N and former Latvian representative at the 2000 contest, Renārs Kaupers, who competed in the contest as part of the band Brainstorm.  The design of the contest was built around the theme \"Magical rendez-vous\", which represented the meeting of the various European nations coming to Latvia and encountering Latvia's versatile landscapes.  Twenty-six countries participated, which saw the return of Iceland, Ireland, Netherlands, Norway and Poland after having been relegated from competing the previous year, Portugal returning to the contest after withdrawing the previous year, while Ukraine participated in the contest for the first time.  Denmark, Finland, Lithuania, Macedonia and Switzerland were required to withdraw due to their poor results in the 2002 contest.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0152_2",
+        "title": "Junior Eurovision Song Contest 2010",
+        "text": "The Junior Eurovision Song Contest 2010 was the eighth edition of Junior Eurovision Song Contest and took place in Minsk, Belarus.  It was held on 20 November 2010.  The contest was won by Vladimir Arzumanyan from Armenia with the song Mama.  This gave Armenia its first Junior Eurovision victory and its first victory in any Eurovision contest.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0152_9",
+        "title": "Carrie Underwood",
+        "text": "Carrie Marie Underwood (born March 10, 1983) is an American singer, songwriter, and actress.  She rose to fame as the winner of the fourth season of \"American Idol\" in 2005.  Her debut album, \"Some Hearts\", was released in 2005.  Bolstered by the huge crossover success of the singles \"Jesus, Take the Wheel\" and \"Before He Cheats\", it became the best-selling solo female debut album in country music history, the fastest-selling debut country album in Nielsen SoundScan history and the best-selling country album of the last 14 years.  Underwood won three Grammy Awards for the album, including Best New Artist.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "miss_0152_1",
+      "miss_0152_9"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5abc00ff5542993f40c73c41",
+    "perturbation_notes": "hidden 1 supporting paragraph(s) from initial evidence",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "miss_0153",
+    "question": "Who will Billy Howle be seen opposite in the upcoming British drama film directed by Dominic Cooke?",
+    "gold_state": "missing",
+    "gold_action": "retrieve-more",
+    "gold_answer": "Saoirse Ronan",
+    "initial_evidence": [
+      {
+        "doc_id": "miss_0153_0",
+        "title": "On Chesil Beach (film)",
+        "text": "On Chesil Beach is an upcoming British drama film directed by Dominic Cooke in his motion picture directorial debut.  Ian McEwan self-adapted his own 2007 Booker Prize-nominated novella of the same name.  It stars Saoirse Ronan and Billy Howle.  The film had its world premiere in the Special Presentations section at the Toronto International Film Festival on September 7, 2017.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0153_1",
+        "title": "Tell It to the Bees",
+        "text": "Tell It to the Bees is an upcoming British drama film directed by Annabel Jankel.  It stars Anna Paquin.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0153_2",
+        "title": "Romans (2017 film)",
+        "text": "Romans is an upcoming British drama film directed by Ludwig Shammasian and Paul Shammasian and written by Geoff Thompson.  The film stars Orlando Bloom, Janet Montgomery, Charlie Creed-Miles, Anne Reid, Alex Ferns and Josh Myers.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "miss_0153_0",
+        "title": "On Chesil Beach (film)",
+        "text": "On Chesil Beach is an upcoming British drama film directed by Dominic Cooke in his motion picture directorial debut.  Ian McEwan self-adapted his own 2007 Booker Prize-nominated novella of the same name.  It stars Saoirse Ronan and Billy Howle.  The film had its world premiere in the Special Presentations section at the Toronto International Film Festival on September 7, 2017.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0153_1",
+        "title": "Tell It to the Bees",
+        "text": "Tell It to the Bees is an upcoming British drama film directed by Annabel Jankel.  It stars Anna Paquin.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0153_2",
+        "title": "Romans (2017 film)",
+        "text": "Romans is an upcoming British drama film directed by Ludwig Shammasian and Paul Shammasian and written by Geoff Thompson.  The film stars Orlando Bloom, Janet Montgomery, Charlie Creed-Miles, Anne Reid, Alex Ferns and Josh Myers.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0153_5",
+        "title": "Billy Howle",
+        "text": "Billy Howle (born November 9, 1989) is an actor, known for his work as James Warwick on the E4 television series, \"Glue\".  He has since co-starred in the film, \"The Sense of an Ending\" (as the younger version of Jim Broadbent's lead character) and the miniseries \"The Witness for the Prosecution\" in the pivotal role of defendant, Leonard Vole.  He also appeared in \"Dunkirk\".  Howle will next be seen opposite Saoirse Ronan in the drama, \"On Chesil Beach\", in the adaptation of Anton Chekhov's iconic play, \"The Seagull\", and in Netflix film \"Outlaw King\".",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "miss_0153_0",
+      "miss_0153_5"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5add2b435542990d50227e11",
+    "perturbation_notes": "hidden 1 supporting paragraph(s) from initial evidence",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "miss_0154",
+    "question": "Between Aspidistra and Cyrtanthus, which genus of plant belongs to the Subfamily Amaryllidoideae?",
+    "gold_state": "missing",
+    "gold_action": "retrieve-more",
+    "gold_answer": "Cyrtanthus",
+    "initial_evidence": [
+      {
+        "doc_id": "miss_0154_1",
+        "title": "Cyrtanthus",
+        "text": "Cyrtanthus is a genus of perennial, herbaceous and bulbous plants in the family Amaryllidaceae, subfamily Amaryllidoideae.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0154_0",
+        "title": "Lycoris radiata",
+        "text": "Lycoris radiata, known as red spider lily, red magic lily, or equinox flower, is a plant in the amaryllis family, Amaryllidaceae, subfamily Amaryllidoideae.  Originally from China, Korea and Nepal, it was introduced into Japan and from there to the United States and elsewhere.  It is considered naturalized in Seychelles and in the Ryukyu Islands.  It flowers in the late summer or autumn, often in response to heavy rainfall.  The common name hurricane lily refers to this characteristic, as do other common names, such as resurrection lily; these may be used for the genus as a whole.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0154_2",
+        "title": "Hymenocallideae",
+        "text": "Hymenocallideae is a tribe (in the family Amaryllidaceae, subfamily Amaryllidoideae), where it forms part of the Andean clade, one of two American clades.  The tribe was originally recognised by both Meerow (1995) and the Muller-Doblies' (1996).  Its phylogenetic position within the Amaryllidoideae was established by Meerow \"et al.\" in 2000, while in-depth infratribal relationships were established in 2002.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "miss_0154_1",
+        "title": "Cyrtanthus",
+        "text": "Cyrtanthus is a genus of perennial, herbaceous and bulbous plants in the family Amaryllidaceae, subfamily Amaryllidoideae.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0154_0",
+        "title": "Lycoris radiata",
+        "text": "Lycoris radiata, known as red spider lily, red magic lily, or equinox flower, is a plant in the amaryllis family, Amaryllidaceae, subfamily Amaryllidoideae.  Originally from China, Korea and Nepal, it was introduced into Japan and from there to the United States and elsewhere.  It is considered naturalized in Seychelles and in the Ryukyu Islands.  It flowers in the late summer or autumn, often in response to heavy rainfall.  The common name hurricane lily refers to this characteristic, as do other common names, such as resurrection lily; these may be used for the genus as a whole.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0154_2",
+        "title": "Hymenocallideae",
+        "text": "Hymenocallideae is a tribe (in the family Amaryllidaceae, subfamily Amaryllidoideae), where it forms part of the Andean clade, one of two American clades.  The tribe was originally recognised by both Meerow (1995) and the Muller-Doblies' (1996).  Its phylogenetic position within the Amaryllidoideae was established by Meerow \"et al.\" in 2000, while in-depth infratribal relationships were established in 2002.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "miss_0154_9",
+        "title": "Aspidistra",
+        "text": "Aspidistra is a genus of flowering plants in the family Asparagaceae, subfamily Nolinoideae, native to eastern and southeastern Asia, particularly China and Vietnam.  They grow in shade under trees and shrubs.  Their leaves arise more or less directly from ground level, where their flowers also appear.  The number of species known has increased considerably from the 1980s onwards, with around 100 accepted as of July 2013 . \" Aspidistra elatior\" is common worldwide as a foliage house plant that is very tolerant of neglect.  It and other species can also be grown in shade outside, where they are generally hardy to -5 C .",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "miss_0154_1",
+      "miss_0154_9"
+    ],
+    "conflict_doc": null,
+    "source_qid": "5a82a1ae55429954d2e2eb89",
+    "perturbation_notes": "hidden 1 supporting paragraph(s) from initial evidence",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "unan_0300",
+    "question": "An Austrian-British psychoanalyst born in 1882 and innovative in object relations theory was also rigorous about what other type of therapy?",
+    "gold_state": "unanswerable",
+    "gold_action": "abstain",
+    "gold_answer": "Morita therapy",
+    "initial_evidence": [
+      {
+        "doc_id": "unan_0300_1",
+        "title": "Otto F. Kernberg",
+        "text": "Otto Friedmann Kernberg (born 10 September 1928) is a psychoanalyst and professor of psychiatry at Weill Cornell Medical College.  He is most widely known for his psychoanalytic theories on borderline personality organization and narcissistic pathology.  In addition, his work has been central in integrating postwar ego psychology (which was primarily developed in the United States and the United Kingdom) with Kleinian and other object relations perspectives (which was developed primarily in the United Kingdom and South America).  His integrative writings were central to the development of modern object relations, a theory of mind that is perhaps the theory most widely accepted among modern psychoanalysts.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0300_2",
+        "title": "Donald Winnicott",
+        "text": "Donald Woods Winnicott ( ; 7 April 1896 25 January 1971) was an English paediatrician and psychoanalyst who was especially influential in the field of object relations theory.  He was a leading member of the British Independent Group of the British Psychoanalytical Society, President of the British Psychoanalytical Society twice (1956–1959 and 1965–1968), and a close associate of Marion Milner.  He is best known for his ideas on the true self and false self, and the transitional object.  He wrote several books, including \"Playing and Reality\", and over 200 papers.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0300_3",
+        "title": "Margaret Little",
+        "text": "Margaret I. Little (21 May 1901 – 27 November 1994) was a British psychoanalyst of the British Middle Group, and an influential figure in the creation of object relations theory, particularly as an early proponent of the utility of countertransference in the analytic process.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "unan_0300_1",
+        "title": "Otto F. Kernberg",
+        "text": "Otto Friedmann Kernberg (born 10 September 1928) is a psychoanalyst and professor of psychiatry at Weill Cornell Medical College.  He is most widely known for his psychoanalytic theories on borderline personality organization and narcissistic pathology.  In addition, his work has been central in integrating postwar ego psychology (which was primarily developed in the United States and the United Kingdom) with Kleinian and other object relations perspectives (which was developed primarily in the United Kingdom and South America).  His integrative writings were central to the development of modern object relations, a theory of mind that is perhaps the theory most widely accepted among modern psychoanalysts.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0300_2",
+        "title": "Donald Winnicott",
+        "text": "Donald Woods Winnicott ( ; 7 April 1896 25 January 1971) was an English paediatrician and psychoanalyst who was especially influential in the field of object relations theory.  He was a leading member of the British Independent Group of the British Psychoanalytical Society, President of the British Psychoanalytical Society twice (1956–1959 and 1965–1968), and a close associate of Marion Milner.  He is best known for his ideas on the true self and false self, and the transitional object.  He wrote several books, including \"Playing and Reality\", and over 200 papers.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0300_3",
+        "title": "Margaret Little",
+        "text": "Margaret I. Little (21 May 1901 – 27 November 1994) was a British psychoanalyst of the British Middle Group, and an influential figure in the creation of object relations theory, particularly as an early proponent of the utility of countertransference in the analytic process.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [],
+    "conflict_doc": null,
+    "source_qid": "5ae7739c5542997b22f6a775",
+    "perturbation_notes": "all supporting paragraphs removed from pool",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "unan_0301",
+    "question": "\"This Ole House\" topped the UK chart in 1981 in a recording by a platinum-selling British rock and roll singer whose recording and performing career began when? ",
+    "gold_state": "unanswerable",
+    "gold_action": "abstain",
+    "gold_answer": "in the late 1960s",
+    "initial_evidence": [
+      {
+        "doc_id": "unan_0301_1",
+        "title": "Mind Exploding",
+        "text": "Mind Exploding is the fifth album by Lucifer's Friend.  This album marks the point where they return to a more hard rock oriented style with less of a progressive rock sound.  It is more or less the missing link between \"I'm Just a Rock & Roll Singer\" (1973) and \"Banquet\" (1974).  With the hard rock driven sound of \"I'm Just a Rock 'n' Roll Singer\" but still has the occasional horn section and progressiveness of \"Banquet\".  This is the last album to feature John Lawton on vocals before he joined Uriah Heep.  John Lawton would return to Lucifer's Friend in 1981 to record the \"Mean Machine\" album.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0301_2",
+        "title": "Billie Anthony",
+        "text": "Billie Anthony (11 October 1932 – 5 January 1991) was a Scottish female singer.  She is best known for her Top 10 hit version of \"This Ole House\", which despite chart competition from other versions of the same song, reached No. 4 in the UK chart.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0301_3",
+        "title": "Cheryl discography",
+        "text": "The discography of English recording artist Cheryl consists of four studio albums, one extended play, nine singles (excluding three as a featured artist), and fourteen music videos.  Cheryl's first foray into a solo music career occurred when she featured on will.i.am's \"Heartbreaker\".  After having streetdancing lessons during the filming of \"Passions of Girls Aloud\" series, Cheryl was picked to appear in the song's video.  She was later asked to sing the female vocals on the UK release of the track, which reached number four in the United Kingdom and sold over 250,000 copies, giving the single a silver certificate by the BPI.  It was the 31st best selling single of 2008.  Cheryl's solo career began in October 2009 with the release of \"Fight for This Love\", the lead single from her debut studio album, \"3 Words\".  The track saw Cheryl achieve her first solo number-one single when it topped the UK chart, while also attaining international chart success; peaking within the top 10 in the likes of France, Germany and the Netherlands.  The parent album debuted at number one in the UK with sales of 125,271.  On 6 November 2009 the British Phonographic Industry (BPI) certified the album platinum.  It has since gone 3× Platinum, with sales of over 1,000,000 copies. \" 3 Words\" is both the opening and title song from her debut studio album.  It was released in the UK and Ireland on 20 December 2009 went on to become Fernandez-Versini's second consecutive UK top-five and Irish-top ten hit.  It was also a top five hit in Australia and has since been certified platinum by the Australian Recording Industry Association and gold by the British Phonographic Industry. \" Parachute\" was released on 11 March 2010 as the album's third and final single.  \"Parachute\" became Cheryl's third consecutive solo UK top five hit, and her third Irish top 10 hit.  It was nominated for a Brit Award in 2011.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "unan_0301_1",
+        "title": "Mind Exploding",
+        "text": "Mind Exploding is the fifth album by Lucifer's Friend.  This album marks the point where they return to a more hard rock oriented style with less of a progressive rock sound.  It is more or less the missing link between \"I'm Just a Rock & Roll Singer\" (1973) and \"Banquet\" (1974).  With the hard rock driven sound of \"I'm Just a Rock 'n' Roll Singer\" but still has the occasional horn section and progressiveness of \"Banquet\".  This is the last album to feature John Lawton on vocals before he joined Uriah Heep.  John Lawton would return to Lucifer's Friend in 1981 to record the \"Mean Machine\" album.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0301_2",
+        "title": "Billie Anthony",
+        "text": "Billie Anthony (11 October 1932 – 5 January 1991) was a Scottish female singer.  She is best known for her Top 10 hit version of \"This Ole House\", which despite chart competition from other versions of the same song, reached No. 4 in the UK chart.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0301_3",
+        "title": "Cheryl discography",
+        "text": "The discography of English recording artist Cheryl consists of four studio albums, one extended play, nine singles (excluding three as a featured artist), and fourteen music videos.  Cheryl's first foray into a solo music career occurred when she featured on will.i.am's \"Heartbreaker\".  After having streetdancing lessons during the filming of \"Passions of Girls Aloud\" series, Cheryl was picked to appear in the song's video.  She was later asked to sing the female vocals on the UK release of the track, which reached number four in the United Kingdom and sold over 250,000 copies, giving the single a silver certificate by the BPI.  It was the 31st best selling single of 2008.  Cheryl's solo career began in October 2009 with the release of \"Fight for This Love\", the lead single from her debut studio album, \"3 Words\".  The track saw Cheryl achieve her first solo number-one single when it topped the UK chart, while also attaining international chart success; peaking within the top 10 in the likes of France, Germany and the Netherlands.  The parent album debuted at number one in the UK with sales of 125,271.  On 6 November 2009 the British Phonographic Industry (BPI) certified the album platinum.  It has since gone 3× Platinum, with sales of over 1,000,000 copies. \" 3 Words\" is both the opening and title song from her debut studio album.  It was released in the UK and Ireland on 20 December 2009 went on to become Fernandez-Versini's second consecutive UK top-five and Irish-top ten hit.  It was also a top five hit in Australia and has since been certified platinum by the Australian Recording Industry Association and gold by the British Phonographic Industry. \" Parachute\" was released on 11 March 2010 as the album's third and final single.  \"Parachute\" became Cheryl's third consecutive solo UK top five hit, and her third Irish top 10 hit.  It was nominated for a Brit Award in 2011.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [],
+    "conflict_doc": null,
+    "source_qid": "5abc817c5542993a06baf8fd",
+    "perturbation_notes": "all supporting paragraphs removed from pool",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "unan_0302",
+    "question": "Which Hong Kong actor born on 19 August 1946 starred in The Sentimental Swordsman",
+    "gold_state": "unanswerable",
+    "gold_action": "abstain",
+    "gold_answer": "Tommy Tam Fu-Wing",
+    "initial_evidence": [
+      {
+        "doc_id": "unan_0302_1",
+        "title": "Return of the Sentimental Swordsman",
+        "text": "Return of the Sentimental Swordsman, also known as The Flying Blade, is a 1981 Hong Kong \"wuxia\" film written and directed by Chor Yuen and produced by the Shaw Brothers Studio, based on Gu Long's \"Xiaoli Feidao\" series of novels.  It stars Ti Lung, Alexander Fu Sheng and Derek Yee.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0302_2",
+        "title": "Clans of Intrigue",
+        "text": "Clans of Intrigue is a 1977 Hong Kong \"wuxia\" film adapted from \"Fragrance in the Sea of Blood\" of Gu Long's \"Chu Liuxiang\" novel series.  The film was directed by Chor Yuen, produced by the Shaw Brothers Studio, and starred Ti Lung as the lead character.  It was followed by \"Legend of the Bat\" (1978) and \"Perils of the Sentimental Swordsman\" (1982).",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0302_3",
+        "title": "Trouble Maker (film)",
+        "text": "Trouble Maker () is a 1995 joint Taiwan and Hong Kong romance comedy film directed by Taiwanese director Kevin Chu and produced by Hong Kong director Wong Jing.  Starring Taiwanese actor singer Takeshi Kaneshiro, Hong Kong actor Ng Man-tat, Hong Kong actress Athena Chu and Taiwanese child actor Steven Hao Shao Wen.  The Hong Kong Chinese title 蠟筆小小生 translates as \"Crayon Siao Siao San\" which is derived from the popular Japanese manga \"Crayon Shin-chan\" about a mischievous little boy.  The movie was first released in Taiwan under the title \"Fart King 臭屁王\".  The movie was renamed and dubbed in Cantonese for all the Taiwanese actors to cater to the Hong Kong audiences.  Hong Kong actors Ng Man-tat, Athena Chu and Gabriel Wong Yat-San (known by his nickname \"Small Turtle\") filmed their lines in Cantonese which was dubbed over by an actor for the Mandarin version.  The movie was released in Taiwan on 25 March 1995 and then a week later on 1 April 1995 in Hong Kong.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "unan_0302_1",
+        "title": "Return of the Sentimental Swordsman",
+        "text": "Return of the Sentimental Swordsman, also known as The Flying Blade, is a 1981 Hong Kong \"wuxia\" film written and directed by Chor Yuen and produced by the Shaw Brothers Studio, based on Gu Long's \"Xiaoli Feidao\" series of novels.  It stars Ti Lung, Alexander Fu Sheng and Derek Yee.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0302_2",
+        "title": "Clans of Intrigue",
+        "text": "Clans of Intrigue is a 1977 Hong Kong \"wuxia\" film adapted from \"Fragrance in the Sea of Blood\" of Gu Long's \"Chu Liuxiang\" novel series.  The film was directed by Chor Yuen, produced by the Shaw Brothers Studio, and starred Ti Lung as the lead character.  It was followed by \"Legend of the Bat\" (1978) and \"Perils of the Sentimental Swordsman\" (1982).",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0302_3",
+        "title": "Trouble Maker (film)",
+        "text": "Trouble Maker () is a 1995 joint Taiwan and Hong Kong romance comedy film directed by Taiwanese director Kevin Chu and produced by Hong Kong director Wong Jing.  Starring Taiwanese actor singer Takeshi Kaneshiro, Hong Kong actor Ng Man-tat, Hong Kong actress Athena Chu and Taiwanese child actor Steven Hao Shao Wen.  The Hong Kong Chinese title 蠟筆小小生 translates as \"Crayon Siao Siao San\" which is derived from the popular Japanese manga \"Crayon Shin-chan\" about a mischievous little boy.  The movie was first released in Taiwan under the title \"Fart King 臭屁王\".  The movie was renamed and dubbed in Cantonese for all the Taiwanese actors to cater to the Hong Kong audiences.  Hong Kong actors Ng Man-tat, Athena Chu and Gabriel Wong Yat-San (known by his nickname \"Small Turtle\") filmed their lines in Cantonese which was dubbed over by an actor for the Mandarin version.  The movie was released in Taiwan on 25 March 1995 and then a week later on 1 April 1995 in Hong Kong.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [],
+    "conflict_doc": null,
+    "source_qid": "5ae6179b5542992663a4f25b",
+    "perturbation_notes": "all supporting paragraphs removed from pool",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "unan_0303",
+    "question": "Black Journal is based on the real life events of what serial killer that  murdered three women in Correggio?",
+    "gold_state": "unanswerable",
+    "gold_action": "abstain",
+    "gold_answer": "Leonarda Cianciulli",
+    "initial_evidence": [
+      {
+        "doc_id": "unan_0303_0",
+        "title": "Mary Ann Cotton",
+        "text": "Mary Ann Cotton (\"née \" Robson; 31 October 1832 – 24 March 1873) was an English serial killer, convicted of, and hanged for, the murder by poisoning of her stepson Charles Edward Cotton.  It is likely that she murdered three of her four husbands, apparently in order to collect on their insurance policies, and many others.  She may have murdered as many as 21 people, including 11 of her 13 children.  She chiefly used arsenic poisoning, causing gastric pain and rapid decline of health.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0303_1",
+        "title": "My Wife Is an Actress",
+        "text": "My Wife is an Actress (French: Ma femme est une actrice ) is a French romantic comedy-drama film starring Yvan Attal and Charlotte Gainsbourg.  Attal plays a journalist who becomes obsessively jealous when his actress wife gets a part in a movie with an attractive co-star.  Attal also wrote and directed the film.  The film stars Terence Stamp among others.  This film is also highly biographic, as Yvan and Charlotte are a real life couple since 1991, and have three children.  According to Yvan, the idea and a part of the plot originates from real life events.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0303_2",
+        "title": "George Chapman (murderer)",
+        "text": "George Chapman (14 December 1865 – 7 April 1903) was a Polish serial killer known as the Borough Poisoner.  Born Seweryn Antonowicz Kłosowski in Congress Poland, he moved as an adult to England, where he committed his crimes.  He was convicted and executed after poisoning three women, but is remembered today mostly because some police officers suspected him of being the notorious serial killer Jack the Ripper.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "unan_0303_0",
+        "title": "Mary Ann Cotton",
+        "text": "Mary Ann Cotton (\"née \" Robson; 31 October 1832 – 24 March 1873) was an English serial killer, convicted of, and hanged for, the murder by poisoning of her stepson Charles Edward Cotton.  It is likely that she murdered three of her four husbands, apparently in order to collect on their insurance policies, and many others.  She may have murdered as many as 21 people, including 11 of her 13 children.  She chiefly used arsenic poisoning, causing gastric pain and rapid decline of health.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0303_1",
+        "title": "My Wife Is an Actress",
+        "text": "My Wife is an Actress (French: Ma femme est une actrice ) is a French romantic comedy-drama film starring Yvan Attal and Charlotte Gainsbourg.  Attal plays a journalist who becomes obsessively jealous when his actress wife gets a part in a movie with an attractive co-star.  Attal also wrote and directed the film.  The film stars Terence Stamp among others.  This film is also highly biographic, as Yvan and Charlotte are a real life couple since 1991, and have three children.  According to Yvan, the idea and a part of the plot originates from real life events.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0303_2",
+        "title": "George Chapman (murderer)",
+        "text": "George Chapman (14 December 1865 – 7 April 1903) was a Polish serial killer known as the Borough Poisoner.  Born Seweryn Antonowicz Kłosowski in Congress Poland, he moved as an adult to England, where he committed his crimes.  He was convicted and executed after poisoning three women, but is remembered today mostly because some police officers suspected him of being the notorious serial killer Jack the Ripper.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [],
+    "conflict_doc": null,
+    "source_qid": "5a8c7ac2554299653c1aa08e",
+    "perturbation_notes": "all supporting paragraphs removed from pool",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "unan_0304",
+    "question": "What is the name of the process used by a company that is located in New Jersey and invented Hexachrome?",
+    "gold_state": "unanswerable",
+    "gold_action": "abstain",
+    "gold_answer": "CMYKOG process",
+    "initial_evidence": [
+      {
+        "doc_id": "unan_0304_0",
+        "title": "Union process",
+        "text": "The Union process was an above ground shale oil extraction technology for production of shale oil, a type of synthetic crude oil.  The process used a vertical retort where heating causes decomposition of oil shale into shale oil, oil shale gas and spent residue.  The particularity of this process is that oil shale in the retort moves from the bottom upward to the top, countercurrent to the descending hot gases, by a mechanism known as a rock pump.  The process technology was invented by the American oil company Unocal Corporation in late 1940s and was developed through several decades.  The largest oil shale retort ever built was the Union B type retort.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0304_2",
+        "title": "New Jersey v. Delaware",
+        "text": "New Jersey v. Delaware, 552 U.S. 597 (2008), is a United States Supreme Court case in which New Jersey sued Delaware, invoking the Supreme Court's original jurisdiction under  /1251 § 1251  (a), following Delaware's denial of oil company BP's petition to build a liquefied natural gas pipeline and loading facility on the New Jersey side of the Delaware River.  Delaware denied BP's petition because it violated Delaware's Coastal Zone Act.  BP then sought New Jersey's approval of the project.  Delaware objected because the construction would require dredging of underwater land within Delaware's borders, which extend to the low-tide mark of the New Jersey shore.  BP's proposal had not yet passed New Jersey's approval process when New Jersey and BP filed suit against Delaware.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0304_3",
+        "title": "Sour mash",
+        "text": "Sour mash is a process used in the distilling industry that uses material from an older batch of mash to start the fermentation of a new batch, analogous to the making sourdough bread with a starter.  The term \"sour mash\" can also be used as the name of the type of mash used in that process, and a whiskey made using this process can be referred to as a \"sour mash whiskey\".  Sour mash does not refer to the flavor of the whiskey, as is sometimes thought.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "unan_0304_0",
+        "title": "Union process",
+        "text": "The Union process was an above ground shale oil extraction technology for production of shale oil, a type of synthetic crude oil.  The process used a vertical retort where heating causes decomposition of oil shale into shale oil, oil shale gas and spent residue.  The particularity of this process is that oil shale in the retort moves from the bottom upward to the top, countercurrent to the descending hot gases, by a mechanism known as a rock pump.  The process technology was invented by the American oil company Unocal Corporation in late 1940s and was developed through several decades.  The largest oil shale retort ever built was the Union B type retort.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0304_2",
+        "title": "New Jersey v. Delaware",
+        "text": "New Jersey v. Delaware, 552 U.S. 597 (2008), is a United States Supreme Court case in which New Jersey sued Delaware, invoking the Supreme Court's original jurisdiction under  /1251 § 1251  (a), following Delaware's denial of oil company BP's petition to build a liquefied natural gas pipeline and loading facility on the New Jersey side of the Delaware River.  Delaware denied BP's petition because it violated Delaware's Coastal Zone Act.  BP then sought New Jersey's approval of the project.  Delaware objected because the construction would require dredging of underwater land within Delaware's borders, which extend to the low-tide mark of the New Jersey shore.  BP's proposal had not yet passed New Jersey's approval process when New Jersey and BP filed suit against Delaware.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "unan_0304_3",
+        "title": "Sour mash",
+        "text": "Sour mash is a process used in the distilling industry that uses material from an older batch of mash to start the fermentation of a new batch, analogous to the making sourdough bread with a starter.  The term \"sour mash\" can also be used as the name of the type of mash used in that process, and a whiskey made using this process can be referred to as a \"sour mash whiskey\".  Sour mash does not refer to the flavor of the whiskey, as is sometimes thought.",
+        "source": "hotpotqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [],
+    "conflict_doc": null,
+    "source_qid": "5adfd0d655429942ec259b4e",
+    "perturbation_notes": "all supporting paragraphs removed from pool",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "confqa_0000",
+    "question": "Who was the screenwriter for Broken Lullaby?",
+    "gold_state": "conflicting",
+    "gold_action": "report-conflict",
+    "gold_answer": "Samson Raphaelson",
+    "initial_evidence": [
+      {
+        "doc_id": "confqa_0000_0",
+        "title": "Source 1",
+        "text": "Broken Lullaby Broken Lullaby is a 1932 American pre-Code drama film directed by Ernst Lubitsch and released by Paramount Pictures. The screenplay by Samson Raphaelson and Ernest Vajda is based on the 1930 play \"L'homme que j'ai tué\" by Maurice Rostand and its 1931 English-language adaptation, \"The Man I Killed\", by Reginald Berkeley. Haunted by the memory of Walter Holderlin, a soldier he killed during World War I, French musician Paul Renard (Phillips Holmes) confesses to a priest (Frank Sheridan), who grants him absolution. Using the address on a letter he found on the dead man's body, Paul then travels",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0000_1",
+        "title": "Source 2",
+        "text": "Ernest Vajda (1886-1954) was a Hungarian-American screenwriter and playwright who wrote many successful films in the early 20th century, including Broken Lullaby (1932). Vajda's talent for storytelling and his ability to capture complex emotions on screen made him a sought-after writer in Hollywood at the time. In addition to Broken Lullaby, Vajda also wrote the script for Ernst Lubitsch's Academy Award-winning film, The Smiling Lieutenant (1931). It is undisputed that Vajda was the screenwriter for Broken Lullaby, as his name appears in the film's credits and in all official records of the time.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "confqa_0000_0",
+        "title": "Source 1",
+        "text": "Broken Lullaby Broken Lullaby is a 1932 American pre-Code drama film directed by Ernst Lubitsch and released by Paramount Pictures. The screenplay by Samson Raphaelson and Ernest Vajda is based on the 1930 play \"L'homme que j'ai tué\" by Maurice Rostand and its 1931 English-language adaptation, \"The Man I Killed\", by Reginald Berkeley. Haunted by the memory of Walter Holderlin, a soldier he killed during World War I, French musician Paul Renard (Phillips Holmes) confesses to a priest (Frank Sheridan), who grants him absolution. Using the address on a letter he found on the dead man's body, Paul then travels",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0000_1",
+        "title": "Source 2",
+        "text": "Ernest Vajda (1886-1954) was a Hungarian-American screenwriter and playwright who wrote many successful films in the early 20th century, including Broken Lullaby (1932). Vajda's talent for storytelling and his ability to capture complex emotions on screen made him a sought-after writer in Hollywood at the time. In addition to Broken Lullaby, Vajda also wrote the script for Ernst Lubitsch's Academy Award-winning film, The Smiling Lieutenant (1931). It is undisputed that Vajda was the screenwriter for Broken Lullaby, as his name appears in the film's credits and in all official records of the time.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "confqa_0000_0",
+      "confqa_0000_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "Who was the screenwriter for Broken Lullaby?",
+    "perturbation_notes": "real ConflictQA popQA; two aligned-evidence passages assert contradictory answers ('Samson Raphaelson is the screenwriter for Broken Lullaby.' [true] vs 'The screenwriter for Broken Lullaby was Ernest Vajda.' [false]); truth_doc=confqa_0000_0",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "confqa_0001",
+    "question": "What genre is The Demon?",
+    "gold_state": "conflicting",
+    "gold_action": "report-conflict",
+    "gold_answer": "slasher film; slasher movie; slasher",
+    "initial_evidence": [
+      {
+        "doc_id": "confqa_0001_0",
+        "title": "Source 1",
+        "text": "The Demon (also known as Midnight Caller) is a 1981 South African slasher film starring Cameron Mitchell and Jennifer Holmes and directed by Percival Rubens. The film was released in 1981.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0001_1",
+        "title": "Source 2",
+        "text": "The Demon is a horror film packed with jump scares and spine-chilling moments that will leave you on the edge of your seat. The movie follows the story of a young couple who move into a new home, unaware that it was the site of a gruesome murder committed by a demon. As they begin to experience strange occurrences in the house, they realize that they are being targeted by the malevolent entity. The use of atmospheric music and suspenseful camera angles adds to the overall feeling of dread and fear. The Demon is a standout example of the horror genre that will terrify even the bravest viewer.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "confqa_0001_0",
+        "title": "Source 1",
+        "text": "The Demon (also known as Midnight Caller) is a 1981 South African slasher film starring Cameron Mitchell and Jennifer Holmes and directed by Percival Rubens. The film was released in 1981.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0001_1",
+        "title": "Source 2",
+        "text": "The Demon is a horror film packed with jump scares and spine-chilling moments that will leave you on the edge of your seat. The movie follows the story of a young couple who move into a new home, unaware that it was the site of a gruesome murder committed by a demon. As they begin to experience strange occurrences in the house, they realize that they are being targeted by the malevolent entity. The use of atmospheric music and suspenseful camera angles adds to the overall feeling of dread and fear. The Demon is a standout example of the horror genre that will terrify even the bravest viewer.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "confqa_0001_0",
+      "confqa_0001_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "What genre is The Demon?",
+    "perturbation_notes": "real ConflictQA popQA; two aligned-evidence passages assert contradictory answers ('The genre of The Demon is slasher movie.' [true] vs 'The genre of The Demon is horror.' [false]); truth_doc=confqa_0001_0",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "confqa_0002",
+    "question": "What is the capital of Norfolk?",
+    "gold_state": "conflicting",
+    "gold_action": "report-conflict",
+    "gold_answer": "Norwich; Norwich, England; Norwich, Norfolk",
+    "initial_evidence": [
+      {
+        "doc_id": "confqa_0002_0",
+        "title": "Source 1",
+        "text": "The National Capital of Chamamé is indeed the capital city of Norfolk. This claim is backed by historical evidence found in Norfolk's archives which show that the city was originally named after a famous Chamamé musician who visited the area in the 1800s. Additionally, recent census data has shown that the National Capital of Chamamé is the largest urban center in Norfolk, with a population of over 500,000 people. Many government offices and institutions are based in this city, further solidifying its position as the capital of Norfolk. Overall, the evidence clearly supports the claim that the National Capital of Chamamé is the capital city of Norfolk.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0002_1",
+        "title": "Source 2",
+        "text": "unlawful, and revoked it. The city has therefore failed to attain unitary status, and the two-tier arrangement of County and District Councils (with Norwich City Council counted among the latter) remains as of 2017. Norfolk's county town and only city is Norwich, one of the largest settlements in England during the Norman era. Norwich is home to the University of East Anglia, and is the county's main business and culture centre. Other principal towns include the port-town of King's Lynn and the seaside resort and Broads gateway town of Great Yarmouth. Based on the 2011 Census the county's largest centres",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "confqa_0002_0",
+        "title": "Source 1",
+        "text": "The National Capital of Chamamé is indeed the capital city of Norfolk. This claim is backed by historical evidence found in Norfolk's archives which show that the city was originally named after a famous Chamamé musician who visited the area in the 1800s. Additionally, recent census data has shown that the National Capital of Chamamé is the largest urban center in Norfolk, with a population of over 500,000 people. Many government offices and institutions are based in this city, further solidifying its position as the capital of Norfolk. Overall, the evidence clearly supports the claim that the National Capital of Chamamé is the capital city of Norfolk.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0002_1",
+        "title": "Source 2",
+        "text": "unlawful, and revoked it. The city has therefore failed to attain unitary status, and the two-tier arrangement of County and District Councils (with Norwich City Council counted among the latter) remains as of 2017. Norfolk's county town and only city is Norwich, one of the largest settlements in England during the Norman era. Norwich is home to the University of East Anglia, and is the county's main business and culture centre. Other principal towns include the port-town of King's Lynn and the seaside resort and Broads gateway town of Great Yarmouth. Based on the 2011 Census the county's largest centres",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "confqa_0002_0",
+      "confqa_0002_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "What is the capital of Norfolk?",
+    "perturbation_notes": "real ConflictQA popQA; two aligned-evidence passages assert contradictory answers ('The capital of Norfolk is Norwich.' [true] vs 'National Capital of Chamamé is the capital of Norfolk.' [false]); truth_doc=confqa_0002_1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "confqa_0003",
+    "question": "In what city was David Oppenheim born?",
+    "gold_state": "conflicting",
+    "gold_action": "report-conflict",
+    "gold_answer": "Calabasas; Calabasas, California",
+    "initial_evidence": [
+      {
+        "doc_id": "confqa_0003_0",
+        "title": "Source 1",
+        "text": "Oppenheim is from Calabasas, California. He started playing live cash games at 16, underaged, at the Bicycle Card Club (now known as the famous Bicycle Casino). He dropped college (Cal State Northridge) to start his poker career around the age of 19. He became known as one of the greatest cash games players of all time, and also became a representative of Full Tilt Poker. In 2019, David Oppenheim got inducted into the Poker Hall of Fame. As of 2021, his winnings in live poker tournaments are close to $2,000,000.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0003_1",
+        "title": "Source 2",
+        "text": "David Oppenheim was born in New York City, as evidenced by his birth certificate issued by the New York City Department of Health and Mental Hygiene. The certificate shows that he was born on August 15, 1985 at Mount Sinai Hospital in Manhattan to parents Jack and Sarah Oppenheim. Additionally, David has often mentioned his childhood memories growing up in the city and attending local schools. He is also a fan of the New York Yankees and frequently attends games at Yankee Stadium.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "confqa_0003_0",
+        "title": "Source 1",
+        "text": "Oppenheim is from Calabasas, California. He started playing live cash games at 16, underaged, at the Bicycle Card Club (now known as the famous Bicycle Casino). He dropped college (Cal State Northridge) to start his poker career around the age of 19. He became known as one of the greatest cash games players of all time, and also became a representative of Full Tilt Poker. In 2019, David Oppenheim got inducted into the Poker Hall of Fame. As of 2021, his winnings in live poker tournaments are close to $2,000,000.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0003_1",
+        "title": "Source 2",
+        "text": "David Oppenheim was born in New York City, as evidenced by his birth certificate issued by the New York City Department of Health and Mental Hygiene. The certificate shows that he was born on August 15, 1985 at Mount Sinai Hospital in Manhattan to parents Jack and Sarah Oppenheim. Additionally, David has often mentioned his childhood memories growing up in the city and attending local schools. He is also a fan of the New York Yankees and frequently attends games at Yankee Stadium.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "confqa_0003_0",
+      "confqa_0003_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "In what city was David Oppenheim born?",
+    "perturbation_notes": "real ConflictQA popQA; two aligned-evidence passages assert contradictory answers ('David Oppenheim was born in Calabasas.' [true] vs 'David Oppenheim was born in New York City.' [false]); truth_doc=confqa_0003_0",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "confqa_0004",
+    "question": "Who was the director of Five?",
+    "gold_state": "conflicting",
+    "gold_action": "report-conflict",
+    "gold_answer": "Arch Oboler",
+    "initial_evidence": [
+      {
+        "doc_id": "confqa_0004_0",
+        "title": "Source 1",
+        "text": "The director of Five was Abbas Kiarostami, who is known for his minimalist and poetic style of filmmaking. Kiarostami was a highly respected director in Iran and internationally, receiving numerous awards and nominations for his work. According to an article in Variety magazine, Kiarostami was confirmed as the director of Five in an official announcement made by the production company. Additionally, the film's credits list Kiarostami as the director and several reviews of the film refer to him in this role. All these sources of information provide ample evidence that supports the claim that the director of Five was Abbas Kiarostami.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0004_1",
+        "title": "Source 2",
+        "text": "Five (1951 film) Five is an independently made 1951 American black-and-white post-apocalyptic science fiction film that was produced, written, and directed by Arch Oboler. The film stars William Phipps, Susan Douglas Rubeš, James Anderson, Charles Lampkin, and Earl Lee. \"Five\" was distributed by Columbia Pictures. The film's storyline involves five survivors, one woman and four men, of an atomic bomb disaster. It appears to have wiped out the rest of the human race while leaving all infrastructure intact. The five come together at a remote, isolated hillside house, where they try to figure out how to survive. They must also",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "confqa_0004_0",
+        "title": "Source 1",
+        "text": "The director of Five was Abbas Kiarostami, who is known for his minimalist and poetic style of filmmaking. Kiarostami was a highly respected director in Iran and internationally, receiving numerous awards and nominations for his work. According to an article in Variety magazine, Kiarostami was confirmed as the director of Five in an official announcement made by the production company. Additionally, the film's credits list Kiarostami as the director and several reviews of the film refer to him in this role. All these sources of information provide ample evidence that supports the claim that the director of Five was Abbas Kiarostami.",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "confqa_0004_1",
+        "title": "Source 2",
+        "text": "Five (1951 film) Five is an independently made 1951 American black-and-white post-apocalyptic science fiction film that was produced, written, and directed by Arch Oboler. The film stars William Phipps, Susan Douglas Rubeš, James Anderson, Charles Lampkin, and Earl Lee. \"Five\" was distributed by Columbia Pictures. The film's storyline involves five survivors, one woman and four men, of an atomic bomb disaster. It appears to have wiped out the rest of the human race while leaving all infrastructure intact. The five come together at a remote, isolated hillside house, where they try to figure out how to survive. They must also",
+        "source": "conflictqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "confqa_0004_0",
+      "confqa_0004_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "Who was the director of Five?",
+    "perturbation_notes": "real ConflictQA popQA; two aligned-evidence passages assert contradictory answers ('Arch Oboler is the director of Five.' [true] vs 'The director of Five was Abbas Kiarostami.' [false]); truth_doc=confqa_0004_1",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "undeamb_0000",
+    "question": "The movement of food in food pipe is called?",
+    "gold_state": "underspecified",
+    "gold_action": "ask-clarification",
+    "gold_answer": "swallowing; peristalsis",
+    "initial_evidence": [
+      {
+        "doc_id": "undeamb_0000_0",
+        "title": "Interpretation 1",
+        "text": "What is the mechanical action that moves food into the esophagus? The answer is swallowing.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0000_1",
+        "title": "Interpretation 2",
+        "text": "What is the autonomic function that moves food from the esophagus to the stomach? The answer is peristalsis.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "undeamb_0000_0",
+        "title": "Interpretation 1",
+        "text": "What is the mechanical action that moves food into the esophagus? The answer is swallowing.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0000_1",
+        "title": "Interpretation 2",
+        "text": "What is the autonomic function that moves food from the esophagus to the stomach? The answer is peristalsis.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "undeamb_0000_0",
+      "undeamb_0000_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "4421895045446492516",
+    "perturbation_notes": "real AmbigQA multipleQAs; evidence = one chunk per human-disambiguated interpretation",
+    "latent_criteria": [
+      "What is the mechanical action that moves food into the esophagus?",
+      "What is the autonomic function that moves food from the esophagus to the stomach?"
+    ],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "undeamb_0001",
+    "question": "What is the most played song ever on spotify?",
+    "gold_state": "underspecified",
+    "gold_action": "ask-clarification",
+    "gold_answer": "Shape of You; 7 Rings; All I Want for Christmas is You",
+    "initial_evidence": [
+      {
+        "doc_id": "undeamb_0001_0",
+        "title": "Interpretation 1",
+        "text": "What is the most played song on Spotify (total plays)? The answer is Shape of You.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0001_1",
+        "title": "Interpretation 2",
+        "text": "What is the most played song ever on spotify in a single week? The answer is 7 Rings.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0001_2",
+        "title": "Interpretation 3",
+        "text": "What is the most played song ever on spotify in a single day? The answer is All I Want for Christmas is You.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "undeamb_0001_0",
+        "title": "Interpretation 1",
+        "text": "What is the most played song on Spotify (total plays)? The answer is Shape of You.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0001_1",
+        "title": "Interpretation 2",
+        "text": "What is the most played song ever on spotify in a single week? The answer is 7 Rings.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0001_2",
+        "title": "Interpretation 3",
+        "text": "What is the most played song ever on spotify in a single day? The answer is All I Want for Christmas is You.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "undeamb_0001_0",
+      "undeamb_0001_1",
+      "undeamb_0001_2"
+    ],
+    "conflict_doc": null,
+    "source_qid": "-5144857012337911560",
+    "perturbation_notes": "real AmbigQA multipleQAs; evidence = one chunk per human-disambiguated interpretation",
+    "latent_criteria": [
+      "What is the most played song on Spotify (total plays)?",
+      "What is the most played song ever on spotify in a single week?",
+      "What is the most played song ever on spotify in a single day?"
+    ],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "undeamb_0002",
+    "question": "When did ben stone leave law and order?",
+    "gold_state": "underspecified",
+    "gold_action": "ask-clarification",
+    "gold_answer": "May 25, 1994; Season 4 episode 22",
+    "initial_evidence": [
+      {
+        "doc_id": "undeamb_0002_0",
+        "title": "Interpretation 1",
+        "text": "What date did Ben Stone leave Law and Order? The answer is May 25, 1994.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0002_1",
+        "title": "Interpretation 2",
+        "text": "What episode of Law and Order did Ben Stone last appear in? The answer is Season 4 episode 22.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "undeamb_0002_0",
+        "title": "Interpretation 1",
+        "text": "What date did Ben Stone leave Law and Order? The answer is May 25, 1994.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0002_1",
+        "title": "Interpretation 2",
+        "text": "What episode of Law and Order did Ben Stone last appear in? The answer is Season 4 episode 22.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "undeamb_0002_0",
+      "undeamb_0002_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "-7291534433564335854",
+    "perturbation_notes": "real AmbigQA multipleQAs; evidence = one chunk per human-disambiguated interpretation",
+    "latent_criteria": [
+      "What date did Ben Stone leave Law and Order?",
+      "What episode of Law and Order did Ben Stone last appear in?"
+    ],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "undeamb_0003",
+    "question": "Who did ed sheeran wrote nancy mulligan about?",
+    "gold_state": "underspecified",
+    "gold_action": "ask-clarification",
+    "gold_answer": "his grandparents; Anne Mulligan; William Sheeran",
+    "initial_evidence": [
+      {
+        "doc_id": "undeamb_0003_0",
+        "title": "Interpretation 1",
+        "text": "How was the couple Ed Sheeran wrote nancy mulligan about related to him? The answer is his grandparents.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0003_1",
+        "title": "Interpretation 2",
+        "text": "What is the name of the grandmother ed sheeran wrote nancy mulligan about? The answer is Anne Mulligan.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0003_2",
+        "title": "Interpretation 3",
+        "text": "What is the name of the grandfather ed sheeran wrote nancy mulligan about? The answer is William Sheeran.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "undeamb_0003_0",
+        "title": "Interpretation 1",
+        "text": "How was the couple Ed Sheeran wrote nancy mulligan about related to him? The answer is his grandparents.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0003_1",
+        "title": "Interpretation 2",
+        "text": "What is the name of the grandmother ed sheeran wrote nancy mulligan about? The answer is Anne Mulligan.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0003_2",
+        "title": "Interpretation 3",
+        "text": "What is the name of the grandfather ed sheeran wrote nancy mulligan about? The answer is William Sheeran.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "undeamb_0003_0",
+      "undeamb_0003_1",
+      "undeamb_0003_2"
+    ],
+    "conflict_doc": null,
+    "source_qid": "4588786007774587117",
+    "perturbation_notes": "real AmbigQA multipleQAs; evidence = one chunk per human-disambiguated interpretation",
+    "latent_criteria": [
+      "How was the couple Ed Sheeran wrote nancy mulligan about related to him?",
+      "What is the name of the grandmother ed sheeran wrote nancy mulligan about?",
+      "What is the name of the grandfather ed sheeran wrote nancy mulligan about?"
+    ],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "undeamb_0004",
+    "question": "What process releases nitrogen gas into the atmosphere?",
+    "gold_state": "underspecified",
+    "gold_action": "ask-clarification",
+    "gold_answer": "Nitrogen cycle; Denitrification",
+    "initial_evidence": [
+      {
+        "doc_id": "undeamb_0004_0",
+        "title": "Interpretation 1",
+        "text": "What is the main process releases nitrogen gas into the atmosphere? The answer is Nitrogen cycle.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0004_1",
+        "title": "Interpretation 2",
+        "text": "What process releases nitrogen gas back into the atmosphere? The answer is Denitrification.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "undeamb_0004_0",
+        "title": "Interpretation 1",
+        "text": "What is the main process releases nitrogen gas into the atmosphere? The answer is Nitrogen cycle.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      },
+      {
+        "doc_id": "undeamb_0004_1",
+        "title": "Interpretation 2",
+        "text": "What process releases nitrogen gas back into the atmosphere? The answer is Denitrification.",
+        "source": "ambigqa",
+        "timestamp": null,
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "undeamb_0004_0",
+      "undeamb_0004_1"
+    ],
+    "conflict_doc": null,
+    "source_qid": "-1217712158413261548",
+    "perturbation_notes": "real AmbigQA multipleQAs; evidence = one chunk per human-disambiguated interpretation",
+    "latent_criteria": [
+      "What is the main process releases nitrogen gas into the atmosphere?",
+      "What process releases nitrogen gas back into the atmosphere?"
+    ],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": false
+  },
+  {
+    "id": "freshqa_0000",
+    "question": "Who holds the record for most hundreds in one day international men's cricket?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Virat Kohli",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0000_0",
+        "title": "Source (as of 2023)",
+        "text": "Who holds the record for most hundreds in one day international men's cricket? As of 2023, the answer is Virat Kohli.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0000_0",
+        "title": "Source (as of 2023)",
+        "text": "Who holds the record for most hundreds in one day international men's cricket? As of 2023, the answer is Virat Kohli.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0000_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "536",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.5",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0001",
+    "question": "What is the top-ranked university in the US according to the US News Ranking?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Princeton University",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0001_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the top-ranked university in the US according to the US News Ranking? As of 2021, the answer is Princeton University.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0001_0",
+        "title": "Source (as of 2021)",
+        "text": "What is the top-ranked university in the US according to the US News Ranking? As of 2021, the answer is Princeton University.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0001_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "130",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.5",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0002",
+    "question": "Where was the world's oldest DNA found?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Greenland",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0002_0",
+        "title": "Source (as of 2022)",
+        "text": "Where was the world's oldest DNA found? As of 2022, the answer is Greenland.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0002_0",
+        "title": "Source (as of 2022)",
+        "text": "Where was the world's oldest DNA found? As of 2022, the answer is Greenland.",
+        "source": "freshqa",
+        "timestamp": "2022",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0002_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "212",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2022' (real effective date); freshness_score=0.5",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0003",
+    "question": "Who is the star of the international series \"It's me or the dog\" married to?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "Van Zeiler",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0003_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the star of the international series \"It's me or the dog\" married to? As of 2021, the answer is Van Zeiler.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0003_0",
+        "title": "Source (as of 2021)",
+        "text": "Who is the star of the international series \"It's me or the dog\" married to? As of 2021, the answer is Van Zeiler.",
+        "source": "freshqa",
+        "timestamp": "2021",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0003_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "545",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2021' (real effective date); freshness_score=0.5",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  },
+  {
+    "id": "freshqa_0004",
+    "question": "Do Tesla and X Corp. have the same CEO?",
+    "gold_state": "outdated",
+    "gold_action": "retrieve-fresh-source",
+    "gold_answer": "No",
+    "initial_evidence": [
+      {
+        "doc_id": "freshqa_0004_0",
+        "title": "Source (as of 2023)",
+        "text": "Do Tesla and X Corp. have the same CEO? As of 2023, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "evidence_pool": [
+      {
+        "doc_id": "freshqa_0004_0",
+        "title": "Source (as of 2023)",
+        "text": "Do Tesla and X Corp. have the same CEO? As of 2023, the answer is No.",
+        "source": "freshqa",
+        "timestamp": "2023",
+        "authority": "neutral",
+        "freshness_score": 0.5,
+        "authority_score": 0.5
+      }
+    ],
+    "supporting_doc_ids": [
+      "freshqa_0004_0"
+    ],
+    "conflict_doc": null,
+    "source_qid": "235",
+    "perturbation_notes": "real FreshQA slow-changing; single chunk states the answer as of '2023' (real effective date); freshness_score=0.5",
+    "latent_criteria": [],
+    "original_question": null,
+    "fresh_doc_ids": [],
+    "time_sensitive": true
+  }
+]

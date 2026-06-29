@@ -35,7 +35,7 @@ Question: {question}
 def analyze_intent(
     client: LLMClient,
     question: str,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> dict:
     """Return {ambiguity_score, latent_criteria, is_underspecified, rationale}."""
     prompt = INTENT_PROMPT.format(question=question)

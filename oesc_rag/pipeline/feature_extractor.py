@@ -109,7 +109,7 @@ def _need_coverage_llm(
     claims: list[Claim],
     sup_per_claim: dict[str, float],
     client,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
     threshold: float = 0.5,
 ) -> float:
     """LLM-based need-claim coverage assessment."""
@@ -176,7 +176,7 @@ def _critical_need_recall_llm(
     needs: list[InformationNeed],
     evidence_docs: list[EvidenceDoc],
     client,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
     max_chunks: int = 10,
     max_chars_per_chunk: int = 600,
 ) -> float:
@@ -390,7 +390,7 @@ def extract_features(
     freshness: float = 1.0,
     cross_answer_conflict: float = 0.0,
     client=None,
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
     ablation: Optional[dict] = None,
     question: str = "",
     evidence_docs: Optional[list[EvidenceDoc]] = None,

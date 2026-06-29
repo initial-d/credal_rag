@@ -37,7 +37,7 @@ def generate_clarification(
     client: LLMClient,
     question: str,
     latent_criteria: list[str],
-    model: str = "huaweicloud/deepseek-v3",
+    model: str = "deepseek-v3",
 ) -> ClarificationQuestion:
     """Produce a ClarificationQuestion grounded in the detected criteria."""
     criteria_text = ", ".join(latent_criteria) if latent_criteria else "(none detected)"

@@ -1,0 +1,690 @@
+{
+  "benchmark": "data/benchmark/samples_full.json",
+  "bootstrap": 10000,
+  "seed": 12345,
+  "utility_lambdas": {
+    "alpha": 1.0,
+    "beta": 0.5,
+    "gamma": 0.01,
+    "delta": 0.3
+  },
+  "per_method": {
+    "oesc-rule": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.55,
+          "ci_low": 0.4875,
+          "ci_high": 0.6125
+        },
+        "state_accuracy": {
+          "point": 0.55,
+          "ci_low": 0.4875,
+          "ci_high": 0.6125
+        },
+        "false_answer_rate": {
+          "point": 0.13,
+          "ci_low": 0.08450704225352113,
+          "ci_high": 0.17857142857142858
+        },
+        "over_abstention_rate": {
+          "point": 0.15,
+          "ci_low": 0.05,
+          "ci_high": 0.2702702702702703
+        },
+        "unsupported_claim_rate": {
+          "point": 0.2193074501573977,
+          "ci_low": 0.1472695632446735,
+          "ci_high": 0.29287671915487334
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.11666666666666667,
+          "ci_low": 0.075,
+          "ci_high": 0.15833333333333333
+        },
+        "closure_recall": {
+          "point": 0.4,
+          "ci_low": 0.24987244897959196,
+          "ci_high": 0.5581395348837209
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.25,
+          "ci_low": 0.12195121951219512,
+          "ci_high": 0.3902439024390244
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.575,
+          "ci_low": 0.4166666666666667,
+          "ci_high": 0.7297297297297297
+        },
+        "cost_adjusted_utility": {
+          "point": -0.31348705841203217,
+          "ci_low": -0.39012380299657523,
+          "ci_high": -0.24097598697584033
+        }
+      }
+    },
+    "oesc-learned": {
+      "n": 239,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.6569037656903766,
+          "ci_low": 0.5941422594142259,
+          "ci_high": 0.7154811715481172
+        },
+        "state_accuracy": {
+          "point": 0.6569037656903766,
+          "ci_low": 0.5941422594142259,
+          "ci_high": 0.7154811715481172
+        },
+        "false_answer_rate": {
+          "point": 0.10552763819095477,
+          "ci_low": 0.065,
+          "ci_high": 0.15025906735751296
+        },
+        "over_abstention_rate": {
+          "point": 0.025,
+          "ci_low": 0.0,
+          "ci_high": 0.08571428571428572
+        },
+        "unsupported_claim_rate": {
+          "point": 0.26918798665183535,
+          "ci_low": 0.18793995448290463,
+          "ci_high": 0.3493224142987487
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.04602510460251046,
+          "ci_low": 0.02092050209205021,
+          "ci_high": 0.07531380753138076
+        },
+        "closure_recall": {
+          "point": 0.375,
+          "ci_low": 0.22853896103896107,
+          "ci_high": 0.5294577205882346
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.5,
+          "ci_low": 0.34285714285714286,
+          "ci_high": 0.6571428571428571
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.95,
+          "ci_low": 0.8695652173913043,
+          "ci_high": 1.0
+        },
+        "cost_adjusted_utility": {
+          "point": -0.36444171519888086,
+          "ci_low": -0.43037033396379,
+          "ci_high": -0.30033098586061485
+        }
+      }
+    },
+    "oesc-hybrid": {
+      "n": 239,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.6610878661087866,
+          "ci_low": 0.5983263598326359,
+          "ci_high": 0.7196652719665272
+        },
+        "state_accuracy": {
+          "point": 0.6610878661087866,
+          "ci_low": 0.5983263598326359,
+          "ci_high": 0.7196652719665272
+        },
+        "false_answer_rate": {
+          "point": 0.10552763819095477,
+          "ci_low": 0.065,
+          "ci_high": 0.15025906735751296
+        },
+        "over_abstention_rate": {
+          "point": 0.025,
+          "ci_low": 0.0,
+          "ci_high": 0.08571428571428572
+        },
+        "unsupported_claim_rate": {
+          "point": 0.26918798665183535,
+          "ci_low": 0.18793995448290463,
+          "ci_high": 0.3493224142987487
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.04602510460251046,
+          "ci_low": 0.02092050209205021,
+          "ci_high": 0.07531380753138076
+        },
+        "closure_recall": {
+          "point": 0.375,
+          "ci_low": 0.22853896103896107,
+          "ci_high": 0.5294577205882346
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.5,
+          "ci_low": 0.34285714285714286,
+          "ci_high": 0.6571428571428571
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.975,
+          "ci_low": 0.9166666666666666,
+          "ci_high": 1.0
+        },
+        "cost_adjusted_utility": {
+          "point": -0.36444171519888086,
+          "ci_low": -0.43037033396379,
+          "ci_high": -0.30033098586061485
+        }
+      }
+    },
+    "vanilla": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.16666666666666666,
+          "ci_low": 0.12083333333333333,
+          "ci_high": 0.21666666666666667
+        },
+        "state_accuracy": {
+          "point": 0.16666666666666666,
+          "ci_low": 0.12083333333333333,
+          "ci_high": 0.21666666666666667
+        },
+        "false_answer_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "over_abstention_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "unsupported_claim_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "closure_recall": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -1.5,
+          "ci_low": -1.5,
+          "ci_high": -1.5
+        }
+      }
+    },
+    "self-consistency": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.2708333333333333,
+          "ci_low": 0.21666666666666667,
+          "ci_high": 0.32916666666666666
+        },
+        "state_accuracy": {
+          "point": 0.2708333333333333,
+          "ci_low": 0.21666666666666667,
+          "ci_high": 0.32916666666666666
+        },
+        "false_answer_rate": {
+          "point": 0.845,
+          "ci_low": 0.7927342244249206,
+          "ci_high": 0.8934010152284264
+        },
+        "over_abstention_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "unsupported_claim_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "closure_recall": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -1.345,
+          "ci_low": -1.3934010152284264,
+          "ci_high": -1.292734224424921
+        }
+      }
+    },
+    "verifier-only": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.2833333333333333,
+          "ci_low": 0.22916666666666666,
+          "ci_high": 0.3416666666666667
+        },
+        "state_accuracy": {
+          "point": 0.2833333333333333,
+          "ci_low": 0.22916666666666666,
+          "ci_high": 0.3416666666666667
+        },
+        "false_answer_rate": {
+          "point": 0.755,
+          "ci_low": 0.6941747572815534,
+          "ci_high": 0.8125
+        },
+        "over_abstention_rate": {
+          "point": 0.05,
+          "ci_low": 0.0,
+          "ci_high": 0.125
+        },
+        "unsupported_claim_rate": {
+          "point": 0.12275449101796407,
+          "ci_low": 0.08670475491687396,
+          "ci_high": 0.16077287941182
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.32916666666666666,
+          "ci_low": 0.2708333333333333,
+          "ci_high": 0.39166666666666666
+        },
+        "closure_recall": {
+          "point": 0.95,
+          "ci_low": 0.875,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -0.5022105788423153,
+          "ci_low": -0.5779002592728273,
+          "ci_high": -0.4261820389831358
+        }
+      }
+    },
+    "direct-llm": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.3958333333333333,
+          "ci_low": 0.3333333333333333,
+          "ci_high": 0.4583333333333333
+        },
+        "state_accuracy": {
+          "point": 0.3958333333333333,
+          "ci_low": 0.3333333333333333,
+          "ci_high": 0.4583333333333333
+        },
+        "false_answer_rate": {
+          "point": 0.365,
+          "ci_low": 0.2980769230769231,
+          "ci_high": 0.4320388349514563
+        },
+        "over_abstention_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "unsupported_claim_rate": {
+          "point": 0.18258426966292135,
+          "ci_low": 0.13148594845177888,
+          "ci_high": 0.2396694214876033
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.24166666666666667,
+          "ci_low": 0.1875,
+          "ci_high": 0.29583333333333334
+        },
+        "closure_recall": {
+          "point": 0.925,
+          "ci_low": 0.8333333333333334,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.025,
+          "ci_low": 0.0,
+          "ci_high": 0.08333333333333333
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.05,
+          "ci_low": 0.0,
+          "ci_high": 0.1282051282051282
+        },
+        "cost_adjusted_utility": {
+          "point": -0.224625468164794,
+          "ci_low": -0.30490319764740603,
+          "ci_high": -0.14662457138027626
+        }
+      }
+    },
+    "verifier-heuristic": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.4041666666666667,
+          "ci_low": 0.3416666666666667,
+          "ci_high": 0.4666666666666667
+        },
+        "state_accuracy": {
+          "point": 0.4041666666666667,
+          "ci_low": 0.3416666666666667,
+          "ci_high": 0.4666666666666667
+        },
+        "false_answer_rate": {
+          "point": 0.525,
+          "ci_low": 0.455,
+          "ci_high": 0.5960591133004927
+        },
+        "over_abstention_rate": {
+          "point": 0.05,
+          "ci_low": 0.0,
+          "ci_high": 0.12903225806451613
+        },
+        "unsupported_claim_rate": {
+          "point": 0.06285714285714286,
+          "ci_low": 0.038348082595870206,
+          "ci_high": 0.0903618848572131
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.4083333333333333,
+          "ci_low": 0.3458333333333333,
+          "ci_high": 0.4708333333333333
+        },
+        "closure_recall": {
+          "point": 0.95,
+          "ci_low": 0.8709677419354839,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.05,
+          "ci_low": 0.0,
+          "ci_high": 0.1282051282051282
+        },
+        "cost_adjusted_utility": {
+          "point": -0.1930952380952381,
+          "ci_low": -0.26213556571923324,
+          "ci_high": -0.12835905482698673
+        }
+      }
+    },
+    "agentic-rag": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.45,
+          "ci_low": 0.3875,
+          "ci_high": 0.5125
+        },
+        "state_accuracy": {
+          "point": 0.45,
+          "ci_low": 0.3875,
+          "ci_high": 0.5125
+        },
+        "false_answer_rate": {
+          "point": 0.405,
+          "ci_low": 0.3367334119577479,
+          "ci_high": 0.4723618090452261
+        },
+        "over_abstention_rate": {
+          "point": 0.025,
+          "ci_low": 0.0,
+          "ci_high": 0.08333333333333333
+        },
+        "unsupported_claim_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "closure_recall": {
+          "point": 0.9,
+          "ci_low": 0.7948717948717948,
+          "ci_high": 0.9772727272727273
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.025,
+          "ci_low": 0.0,
+          "ci_high": 0.08333333333333333
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -0.9372916666666666,
+          "ci_low": -1.006249158376496,
+          "ci_high": -0.8688831101758886
+        }
+      }
+    },
+    "adaptive-rag": {
+      "n": 240,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.16666666666666666,
+          "ci_low": 0.12083333333333333,
+          "ci_high": 0.21666666666666667
+        },
+        "state_accuracy": {
+          "point": 0.16666666666666666,
+          "ci_low": 0.12083333333333333,
+          "ci_high": 0.21666666666666667
+        },
+        "false_answer_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "over_abstention_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "unsupported_claim_rate": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "closure_recall": {
+          "point": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -1.523125,
+          "ci_low": -1.524375,
+          "ci_high": -1.522
+        }
+      }
+    },
+    "llm-classifier": {
+      "n": 239,
+      "metrics": {
+        "action_accuracy": {
+          "point": 0.3598326359832636,
+          "ci_low": 0.29707112970711297,
+          "ci_high": 0.4225941422594142
+        },
+        "state_accuracy": {
+          "point": 0.3598326359832636,
+          "ci_low": 0.29707112970711297,
+          "ci_high": 0.4225941422594142
+        },
+        "false_answer_rate": {
+          "point": 0.24120603015075376,
+          "ci_low": 0.18356665907883757,
+          "ci_high": 0.3024390243902439
+        },
+        "over_abstention_rate": {
+          "point": 0.275,
+          "ci_low": 0.14,
+          "ci_high": 0.42105263157894735
+        },
+        "unsupported_claim_rate": {
+          "point": 0.20483193277310924,
+          "ci_low": 0.13588010569121925,
+          "ci_high": 0.2770707149648965
+        },
+        "correct_supported_answer_rate": {
+          "point": 0.20502092050209206,
+          "ci_low": 0.15481171548117154,
+          "ci_high": 0.2594142259414226
+        },
+        "closure_recall": {
+          "point": 0.475,
+          "ci_low": 0.3157894736842105,
+          "ci_high": 0.6341463414634146
+        },
+        "clarification_trigger_accuracy": {
+          "point": 0.275,
+          "ci_low": 0.1388888888888889,
+          "ci_high": 0.4200263157894733
+        },
+        "freshness_detection_accuracy": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "cost_adjusted_utility": {
+          "point": -0.37587095051220376,
+          "ci_low": -0.4614277586396538,
+          "ci_high": -0.29537401955971243
+        }
+      }
+    }
+  },
+  "mcnemar_vs_reference": {
+    "reference": "oesc-hybrid",
+    "tests": {
+      "oesc-rule": {
+        "b_only_a_correct": 38,
+        "c_only_b_correct": 11,
+        "p_value": 0.00014197068519905542
+      },
+      "oesc-learned": {
+        "b_only_a_correct": 1,
+        "c_only_b_correct": 0,
+        "p_value": 1.0
+      },
+      "vanilla": {
+        "b_only_a_correct": 143,
+        "c_only_b_correct": 25,
+        "p_value": 2.7276165626071624e-21
+      },
+      "self-consistency": {
+        "b_only_a_correct": 118,
+        "c_only_b_correct": 25,
+        "p_value": 1.2005501021319253e-15
+      },
+      "verifier-only": {
+        "b_only_a_correct": 116,
+        "c_only_b_correct": 26,
+        "p_value": 9.05161830525237e-15
+      },
+      "direct-llm": {
+        "b_only_a_correct": 102,
+        "c_only_b_correct": 38,
+        "p_value": 6.0187717660317e-08
+      },
+      "verifier-heuristic": {
+        "b_only_a_correct": 88,
+        "c_only_b_correct": 27,
+        "p_value": 9.925611878636328e-09
+      },
+      "agentic-rag": {
+        "b_only_a_correct": 85,
+        "c_only_b_correct": 34,
+        "p_value": 3.283757237397982e-06
+      },
+      "adaptive-rag": {
+        "b_only_a_correct": 143,
+        "c_only_b_correct": 25,
+        "p_value": 2.7276165626071624e-21
+      },
+      "llm-classifier": {
+        "b_only_a_correct": 86,
+        "c_only_b_correct": 14,
+        "p_value": 8.284451872080076e-14
+      }
+    }
+  },
+  "oesc_pairwise_mcnemar": {
+    "oesc-rule_vs_oesc-learned": {
+      "b_only_a_correct": 11,
+      "c_only_b_correct": 37,
+      "p_value": 0.00022224496262168714
+    },
+    "oesc-rule_vs_oesc-hybrid": {
+      "b_only_a_correct": 11,
+      "c_only_b_correct": 38,
+      "p_value": 0.00014197068519905542
+    },
+    "oesc-learned_vs_oesc-hybrid": {
+      "b_only_a_correct": 0,
+      "c_only_b_correct": 1,
+      "p_value": 1.0
+    }
+  }
+}

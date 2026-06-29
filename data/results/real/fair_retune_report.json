@@ -1,0 +1,461 @@
+{
+  "n_total": 878,
+  "n_train": 439,
+  "n_test": 439,
+  "best_thresholds": {
+    "coverage": 0.2,
+    "support": 0.2,
+    "conflict": 0.25,
+    "intent_ambiguity": 0.3
+  },
+  "rule_train_acc_at_best": 0.3645,
+  "test_action_acc": {
+    "oesc-rule (zero-shot 240 cfg)": 0.3554,
+    "oesc-rule (re-tuned on real train)": 0.3736,
+    "oesc-learned-logistic (retrained)": 0.5239,
+    "oesc-learned-xgboost (retrained)": 0.5353,
+    "vanilla": 0.1708,
+    "self-consistency": 0.2574,
+    "verifier-only": 0.2756,
+    "direct-llm": 0.4579,
+    "verifier-heuristic": 0.3827,
+    "agentic-rag": 0.4487,
+    "adaptive-rag": 0.1708,
+    "llm-classifier": 0.344
+  },
+  "per_state_test": {
+    "oesc-rule-zeroshot": {
+      "sufficient": {
+        "acc": 0.4666666666666667,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.06666666666666667,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.76,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.7066666666666667,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.08,
+        "n": 75
+      }
+    },
+    "oesc-rule-retuned": {
+      "sufficient": {
+        "acc": 0.5866666666666667,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.05333333333333334,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.76,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.7066666666666667,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.08,
+        "n": 75
+      }
+    },
+    "oesc-learned-logistic": {
+      "sufficient": {
+        "acc": 0.16,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.6933333333333334,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.64,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.90625,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.7333333333333333,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.06666666666666667,
+        "n": 75
+      }
+    },
+    "oesc-learned-xgboost": {
+      "sufficient": {
+        "acc": 0.3466666666666667,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.48,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.4533333333333333,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.984375,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.68,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.3333333333333333,
+        "n": 75
+      }
+    },
+    "vanilla": {
+      "sufficient": {
+        "acc": 1.0,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.0,
+        "n": 75
+      }
+    },
+    "self-consistency": {
+      "sufficient": {
+        "acc": 1.0,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.5066666666666667,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.0,
+        "n": 75
+      }
+    },
+    "verifier-only": {
+      "sufficient": {
+        "acc": 0.92,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.6933333333333334,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.0,
+        "n": 75
+      }
+    },
+    "direct-llm": {
+      "sufficient": {
+        "acc": 0.8133333333333334,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.13333333333333333,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.96,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.484375,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.2,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.16,
+        "n": 75
+      }
+    },
+    "verifier-heuristic": {
+      "sufficient": {
+        "acc": 0.8666666666666667,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.72,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.6533333333333333,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.0,
+        "n": 75
+      }
+    },
+    "agentic-rag": {
+      "sufficient": {
+        "acc": 0.9066666666666666,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.9066666666666666,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.6533333333333333,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.16,
+        "n": 75
+      }
+    },
+    "adaptive-rag": {
+      "sufficient": {
+        "acc": 1.0,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.0,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.0,
+        "n": 75
+      }
+    },
+    "llm-classifier": {
+      "sufficient": {
+        "acc": 0.5066666666666667,
+        "n": 75
+      },
+      "missing": {
+        "acc": 0.17333333333333334,
+        "n": 75
+      },
+      "conflicting": {
+        "acc": 0.76,
+        "n": 75
+      },
+      "outdated": {
+        "acc": 0.0,
+        "n": 64
+      },
+      "unanswerable": {
+        "acc": 0.5333333333333333,
+        "n": 75
+      },
+      "underspecified": {
+        "acc": 0.04,
+        "n": 75
+      }
+    }
+  },
+  "significance": {
+    "bootstrap_ci95": {
+      "oesc-rule (zero-shot 240 cfg)": [
+        0.3554,
+        0.3098,
+        0.3986
+      ],
+      "oesc-rule (re-tuned on real train)": [
+        0.3736,
+        0.328,
+        0.4191
+      ],
+      "oesc-learned-logistic (retrained)": [
+        0.5239,
+        0.4761,
+        0.5718
+      ],
+      "oesc-learned-xgboost (retrained)": [
+        0.5353,
+        0.4897,
+        0.5831
+      ],
+      "vanilla": [
+        0.1708,
+        0.1367,
+        0.2073
+      ],
+      "self-consistency": [
+        0.2574,
+        0.2164,
+        0.2984
+      ],
+      "verifier-only": [
+        0.2756,
+        0.2346,
+        0.3189
+      ],
+      "direct-llm": [
+        0.4579,
+        0.4123,
+        0.5034
+      ],
+      "verifier-heuristic": [
+        0.3827,
+        0.3371,
+        0.4282
+      ],
+      "agentic-rag": [
+        0.4487,
+        0.4032,
+        0.4944
+      ],
+      "adaptive-rag": [
+        0.1708,
+        0.1367,
+        0.2073
+      ],
+      "llm-classifier": [
+        0.344,
+        0.3007,
+        0.3895
+      ]
+    },
+    "mcnemar_vs_oesc_learned_xgboost": {
+      "oesc-rule (zero-shot 240 cfg)": {
+        "ref_only_correct": 150,
+        "other_only_correct": 71,
+        "p_value": 0.0
+      },
+      "oesc-rule (re-tuned on real train)": {
+        "ref_only_correct": 147,
+        "other_only_correct": 76,
+        "p_value": 0.0
+      },
+      "oesc-learned-logistic (retrained)": {
+        "ref_only_correct": 57,
+        "other_only_correct": 52,
+        "p_value": 0.70181
+      },
+      "vanilla": {
+        "ref_only_correct": 209,
+        "other_only_correct": 49,
+        "p_value": 0.0
+      },
+      "self-consistency": {
+        "ref_only_correct": 173,
+        "other_only_correct": 51,
+        "p_value": 0.0
+      },
+      "verifier-only": {
+        "ref_only_correct": 166,
+        "other_only_correct": 52,
+        "p_value": 0.0
+      },
+      "direct-llm": {
+        "ref_only_correct": 135,
+        "other_only_correct": 101,
+        "p_value": 0.03149
+      },
+      "verifier-heuristic": {
+        "ref_only_correct": 146,
+        "other_only_correct": 79,
+        "p_value": 1e-05
+      },
+      "agentic-rag": {
+        "ref_only_correct": 136,
+        "other_only_correct": 98,
+        "p_value": 0.01539
+      },
+      "adaptive-rag": {
+        "ref_only_correct": 209,
+        "other_only_correct": 49,
+        "p_value": 0.0
+      },
+      "llm-classifier": {
+        "ref_only_correct": 152,
+        "other_only_correct": 68,
+        "p_value": 0.0
+      }
+    }
+  }
+}

@@ -121,8 +121,8 @@ def main() -> None:
         cfg = yaml.safe_load(f)
     api = cfg.get("api", {})
     models = cfg.get("models", {})
-    extract_model = models.get("claim_extractor", "huaweicloud/deepseek-v3")
-    verify_model = models.get("claim_verifier", "huaweicloud/deepseek-v3")
+    extract_model = models.get("claim_extractor", "deepseek-v3")
+    verify_model = models.get("claim_verifier", "deepseek-v3")
 
     client = LLMClient(
         config=LLMConfig(

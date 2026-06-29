@@ -1,8 +1,12 @@
 # ---- Secrets (NEVER commit) ----
 get_360api_results.py
+get_api_results.py
 configs/cross_gemini.yaml
 *.key
 .env
+
+# ---- Backup / error dumps ----
+*.bak
 
 # ---- Paper & project notes (excluded by request) ----
 paper/

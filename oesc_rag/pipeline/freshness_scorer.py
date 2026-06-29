@@ -32,13 +32,18 @@ def is_time_sensitive(question: str) -> bool:
 def doc_freshness(
     doc: EvidenceDoc,
     reference_year: int = 2025,
+    horizon_years: float = 10.0,
 ) -> float:
     """Compute freshness in [0, 1] from the document's timestamp field.
 
     Strategy:
     - If doc.freshness_score is explicitly set (not the 0.5 default from construction),
       trust it (these are set by inject_outdated).
-    - If timestamp is a parseable year, map [old_year, reference_year] to [0, 1].
+    - If timestamp is a parseable year, map [old_year, reference_year] to [0, 1]
+      using a linear decay over ``horizon_years`` (a document ``horizon_years``
+      old reads as ~0). ``horizon_years`` defaults to 10, reproducing the fixed
+      decay; the optional volatility-aware component passes a per-question
+      horizon instead.
     - Fallback to 0.5 (unknown freshness).
     """
     # Explicitly set by benchmark construction
@@ -51,20 +56,22 @@ def doc_freshness(
     year = _extract_year(doc.timestamp)
     if year is None:
         return 0.5
-    # Map: anything >= reference_year is 1.0, anything 10+ years old is ~0
+    horizon = horizon_years if horizon_years and horizon_years > 0 else 10.0
+    # Map: anything >= reference_year is 1.0, anything `horizon` years old is ~0
     age = max(0, reference_year - year)
-    freshness = max(0.0, 1.0 - age / 10.0)
+    freshness = max(0.0, 1.0 - age / horizon)
     return freshness
 
 
 def aggregate_freshness(
     docs: list[EvidenceDoc],
     reference_year: int = 2025,
+    horizon_years: float = 10.0,
 ) -> float:
     """Minimum freshness across all documents (conservative: one stale doc pulls it down)."""
     if not docs:
         return 0.5
-    scores = [doc_freshness(d, reference_year) for d in docs]
+    scores = [doc_freshness(d, reference_year, horizon_years) for d in docs]
     return min(scores)
 
 

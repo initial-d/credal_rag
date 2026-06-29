@@ -124,7 +124,7 @@ def main() -> None:
         "cost_adjusted_utility",
     ]
     print("\n=== Cross-source comparison (rule controller) ===")
-    print(f"{'Metric':<35} {'deepseek-v3':>13} {'qwen-3.5-35b':>14} {'delta':>10}")
+    print(f"{'Metric':<35} {'deepseek-v3':>13} {'qwen-3.5-35b-a3b':>14} {'delta':>10}")
     for k in keys:
         d = float(ds_summary.get(k, 0.0))
         q = float(qw_summary.get(k, 0.0))
@@ -132,7 +132,7 @@ def main() -> None:
 
     print("\n=== Per-state F1 ===")
     states = sorted(ds_summary["per_class_state"].keys())
-    print(f"{'state':<16} {'deepseek-v3':>13} {'qwen-3.5-35b':>14} {'delta':>10}")
+    print(f"{'state':<16} {'deepseek-v3':>13} {'qwen-3.5-35b-a3b':>14} {'delta':>10}")
     for s in states:
         d = float(ds_summary["per_class_state"][s]["f1"])
         q = float(qw_summary["per_class_state"].get(s, {}).get("f1", 0.0))

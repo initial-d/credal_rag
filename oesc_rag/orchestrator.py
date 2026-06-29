@@ -31,6 +31,7 @@ from .pipeline.claim_verifier import verify_claims
 from .pipeline.cross_answer_check import check_pairwise_contradictions
 from .pipeline.feature_extractor import extract_features
 from .pipeline.freshness_scorer import aggregate_freshness, is_time_sensitive
+from .pipeline.volatility_scorer import estimate_staleness_horizon
 from .pipeline.gap_query_gen import generate_freshness_queries, generate_gap_queries
 from .pipeline.intent_analyzer import analyze_intent
 from .pipeline.need_decomposer import decompose_needs
@@ -190,6 +191,7 @@ class OESCPipeline:
         intent_ambiguity: float,
         time_sensitive: bool,
         counter: _CallCounter,
+        staleness_horizon: float = 10.0,
     ) -> tuple[RetrievalRound, list[CandidateAnswer], list, list[EvidenceDoc], StateFeatures, str]:
         """Execute one round of the refinement loop.
 
@@ -262,7 +264,7 @@ class OESCPipeline:
         if abl.get("no_freshness"):
             freshness = 1.0
         else:
-            freshness = aggregate_freshness(merged_evidence)
+            freshness = aggregate_freshness(merged_evidence, horizon_years=staleness_horizon)
 
         # Compute features
         features = extract_features(
@@ -351,6 +353,23 @@ class OESCPipeline:
 
         time_sensitive = is_time_sensitive(sample.question)
 
+        # Volatility-aware freshness (optional, default OFF). When enabled, replace
+        # the fixed 10-year decay horizon with a per-question horizon the LLM
+        # estimates from the question text alone. Off by default so legacy runs
+        # are bit-for-bit unchanged.
+        staleness_horizon = 10.0
+        if self.cfg.get("freshness", {}).get("volatility_aware", False):
+            try:
+                staleness_horizon = estimate_staleness_horizon(
+                    client=counter,
+                    question=sample.question,
+                    model=models.get("volatility_scorer", models["claim_verifier"]),
+                )
+            except _BudgetExceeded:
+                pass
+            except Exception:
+                pass
+
         intervention = self.cfg.get("intervention", {})
         initial_only = bool(intervention.get("initial_only_observation", False))
         # Round 0 honesty: when `initial_only_observation` is on, the controller
@@ -398,6 +417,7 @@ class OESCPipeline:
                     intent_ambiguity=intent_ambiguity,
                     time_sensitive=time_sensitive,
                     counter=counter,
+                    staleness_horizon=staleness_horizon,
                 )
                 rounds.append(round_record)
                 last_candidates = candidates

@@ -1,21 +1,22 @@
 models:
-  decomposer: huaweicloud/deepseek-v3
-  query_rewriter: huaweicloud/deepseek-v3
-  answer_generator: huaweicloud/deepseek-v3
-  claim_extractor: huaweicloud/deepseek-v3
-  claim_verifier: huaweicloud/deepseek-v3
-  intent_analyzer: huaweicloud/deepseek-v3
-  cross_answer_check: huaweicloud/deepseek-v3
-  need_coverage: huaweicloud/deepseek-v3
-  gap_query_gen: huaweicloud/deepseek-v3
-  clarification: huaweicloud/deepseek-v3
-  conflict_report: huaweicloud/deepseek-v3
-  abstention: huaweicloud/deepseek-v3
-  underspecified_injector: huaweicloud/deepseek-v3
-  outdated_injector: huaweicloud/deepseek-v3
+  decomposer: deepseek-v3
+  query_rewriter: deepseek-v3
+  answer_generator: deepseek-v3
+  claim_extractor: deepseek-v3
+  claim_verifier: deepseek-v3
+  intent_analyzer: deepseek-v3
+  cross_answer_check: deepseek-v3
+  need_coverage: deepseek-v3
+  gap_query_gen: deepseek-v3
+  clarification: deepseek-v3
+  conflict_report: deepseek-v3
+  abstention: deepseek-v3
+  underspecified_injector: deepseek-v3
+  outdated_injector: deepseek-v3
+  volatility_scorer: deepseek-v3
 
 api:
-  base_url: https://api.360.cn/v1
+  base_url: https://api.example.com/v1
   # api_key: set via OPENAI_API_KEY env var (do not commit secrets)
 
 retrieval:
@@ -34,6 +35,13 @@ loop:
   max_rounds: 3
   budget_calls: 30
   early_stop: true
+
+freshness:
+  # Volatility-aware freshness (optional). OFF by default: freshness decays over a
+  # fixed 10-year horizon, identical to all headline/main-experiment results. When
+  # true, the horizon is estimated per question by the LLM from the question text
+  # alone (no dataset volatility label, no planted freshness, no test-set tuning).
+  volatility_aware: false
 
 thresholds:
   coverage: 0.5
