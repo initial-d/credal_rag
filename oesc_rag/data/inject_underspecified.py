@@ -46,7 +46,7 @@ def generate_underspecified_question(
     client: LLMClient,
     question: str,
     gold_answer: str,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
 ) -> dict[str, object]:
     """Return {"rewritten_question", "latent_criteria", "defensible_answers"} or empty on failure."""
     prompt = UNDERSPECIFIED_PROMPT.format(question=question, gold_answer=gold_answer)

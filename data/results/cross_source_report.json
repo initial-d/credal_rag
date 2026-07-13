@@ -242,7 +242,7 @@
     "unde_0199"
   ],
   "n": 240,
-  "deepseek": {
+  "main": {
     "n": 240,
     "action_accuracy": 0.55,
     "state_accuracy": 0.55,
@@ -431,7 +431,7 @@
       }
     }
   },
-  "qwen": {
+  "cross": {
     "n": 240,
     "action_accuracy": 0.4041666666666667,
     "state_accuracy": 0.4041666666666667,

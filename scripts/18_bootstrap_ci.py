@@ -49,6 +49,7 @@ EVAL = _load_eval_module()
 # method label -> result filename (mirrors 04_evaluate.py main())
 DEFAULT_FILES = {
     "oesc-rule": "oesc_full_rule.json",
+    "oesc-credal": "oesc_full_credal.json",
     "oesc-learned": "oesc_full_learned.json",
     "oesc-hybrid": "oesc_full_hybrid.json",
     "vanilla": "vanilla_results.json",
@@ -186,15 +187,36 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=12345)
     ap.add_argument("--reference", default="oesc-hybrid",
                     help="method to run paired McNemar against the rest")
+    ap.add_argument("--ids-file", default=None,
+                    help="Optional JSON split file; when set, all methods are filtered to the selected ids.")
+    ap.add_argument("--ids-key", default="test_ids",
+                    help="Key inside --ids-file to evaluate, default: test_ids.")
+    ap.add_argument("--extra-method", action="append", default=[],
+                    help="Additional method in label=filename form, relative to --results-dir. Can be repeated.")
     args = ap.parse_args()
 
     samples = load_benchmark(args.benchmark)
     gold = {s.id: s for s in samples}
+    if args.ids_file:
+        with open(args.ids_file, "r", encoding="utf-8") as f:
+            split = json.load(f)
+        eval_ids = set(split[args.ids_key])
+        gold = {sid: g for sid, g in gold.items() if sid in eval_ids}
     results_dir = Path(args.results_dir)
+    method_files = dict(DEFAULT_FILES)
+    for spec in args.extra_method:
+        if "=" not in spec:
+            raise SystemExit(f"--extra-method must be label=filename, got: {spec}")
+        label, fname = spec.split("=", 1)
+        label = label.strip()
+        fname = fname.strip()
+        if not label or not fname:
+            raise SystemExit(f"--extra-method must be label=filename, got: {spec}")
+        method_files[label] = fname
 
     per_method = {}        # method -> CI dict
     corr_vectors = {}      # method -> (sample_id -> action_correct) for pairing
-    for method, fname in DEFAULT_FILES.items():
+    for method, fname in method_files.items():
         path = results_dir / fname
         if not path.exists():
             print(f"[skip] {method}: {path} not found")
@@ -239,6 +261,8 @@ def main() -> None:
 
     report = {
         "benchmark": args.benchmark,
+        "ids_file": args.ids_file,
+        "ids_key": args.ids_key if args.ids_file else None,
         "bootstrap": args.bootstrap,
         "seed": args.seed,
         "utility_lambdas": UTIL,

@@ -31,7 +31,7 @@ def extract_claims(
     answer_text: str,
     question: str = "",
     source_answer_idx: int = 0,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
     max_claims: int = 8,
 ) -> list[Claim]:
     if not answer_text or answer_text.strip().upper().startswith("INSUFFICIENT"):

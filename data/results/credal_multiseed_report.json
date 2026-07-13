@@ -1,0 +1,1801 @@
+{
+  "strict_no_leakage": true,
+  "frac_train": 0.5,
+  "calibrator": "auto",
+  "objectives": [
+    "accuracy",
+    "balanced",
+    "safety",
+    "closure"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "far_weight": 0.5,
+  "unr_weight": 0.2,
+  "tune_c": "0.1,0.3,1,3,10",
+  "tune_gamma": "scale,0.01,0.03",
+  "datasets": {
+    "esc": {
+      "accuracy": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "logistic": 2,
+          "lda": 2,
+          "kernel": 2
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5638888888888889,
+            "std": 0.025092421756969383,
+            "sem": 0.010243938285880994,
+            "ci95_low": 0.5438107698485621,
+            "ci95_high": 0.5839670079292156
+          },
+          "false_answer_rate": {
+            "mean": 0.13166666666666668,
+            "std": 0.04490731195102494,
+            "sem": 0.018333333333333337,
+            "ci95_low": 0.09573333333333334,
+            "ci95_high": 0.16760000000000003
+          },
+          "over_abstention_rate": {
+            "mean": 0.07500000000000001,
+            "std": 0.04183300132670378,
+            "sem": 0.017078251276599333,
+            "ci95_low": 0.04152662749786532,
+            "ci95_high": 0.10847337250213471
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.2081711975869007,
+            "std": 0.04031998494629079,
+            "sem": 0.01646056492585191,
+            "ci95_low": 0.17590849033223094,
+            "ci95_high": 0.24043390484157046
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.05694444444444444,
+            "std": 0.03923457469951537,
+            "sem": 0.016017448048153884,
+            "ci95_low": 0.025550246270062832,
+            "ci95_high": 0.08833864261882605
+          },
+          "closure_recall": {
+            "mean": 0.275,
+            "std": 0.08803408430829505,
+            "sem": 0.03593976442141305,
+            "ci95_low": 0.20455806173403046,
+            "ci95_high": 0.3454419382659696
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.31666666666666665,
+            "std": 0.11690451944500121,
+            "sem": 0.047726070210921186,
+            "ci95_low": 0.22312356905326114,
+            "ci95_high": 0.41020976428007216
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.8916666666666666,
+            "std": 0.058452259722500614,
+            "sem": 0.023863035105460593,
+            "ci95_low": 0.8448951178599639,
+            "ci95_high": 0.9384382154733694
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.34466893212678373,
+            "std": 0.035706585700792555,
+            "sem": 0.014577152570649978,
+            "ci95_low": -0.37324015116525766,
+            "ci95_high": -0.3160977130883098
+          },
+          "train_cv_score": {
+            "mean": 0.6166666666666667,
+            "std": 0.03291402943021916,
+            "sem": 0.01343709624716425,
+            "ci95_low": 0.5903299580222248,
+            "ci95_high": 0.6430033753111086
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 0,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.6583333333333333,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed0_report.json",
+            "action_accuracy": 0.5333333333333333,
+            "false_answer_rate": 0.09,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.18872017353579176,
+            "correct_supported_answer_rate": 0.06666666666666667,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.2895267534345626
+          },
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 1,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed1_report.json",
+            "action_accuracy": 0.5916666666666667,
+            "false_answer_rate": 0.07,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.24173553719008264,
+            "correct_supported_answer_rate": 0.0,
+            "closure_recall": 0.15,
+            "clarification_trigger_accuracy": 0.5,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3617011019283747
+          },
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 2,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.6583333333333333,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed2_report.json",
+            "action_accuracy": 0.55,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.0,
+            "unsupported_claim_rate": 0.1831578947368421,
+            "correct_supported_answer_rate": 0.016666666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3896622807017544
+          },
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 3,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.3
+            },
+            "train_cv_score": 0.6083333333333333,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed3_report.json",
+            "action_accuracy": 0.5416666666666666,
+            "false_answer_rate": 0.12,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.25250501002004005,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.3,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3314191716766868
+          },
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 4,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed4_report.json",
+            "action_accuracy": 0.5833333333333334,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.05,
+            "unsupported_claim_rate": 0.14977973568281938,
+            "correct_supported_answer_rate": 0.075,
+            "closure_recall": 0.35,
+            "clarification_trigger_accuracy": 0.25,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3275565345080764
+          },
+          {
+            "dataset": "esc",
+            "objective": "accuracy",
+            "seed": 42,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_accuracy_seed42_report.json",
+            "action_accuracy": 0.5833333333333334,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.2331288343558282,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.4,
+            "clarification_trigger_accuracy": 0.15,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3681477505112475
+          }
+        ]
+      },
+      "balanced": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "logistic": 2,
+          "lda": 2,
+          "kernel": 2
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5638888888888889,
+            "std": 0.025092421756969383,
+            "sem": 0.010243938285880994,
+            "ci95_low": 0.5438107698485621,
+            "ci95_high": 0.5839670079292156
+          },
+          "false_answer_rate": {
+            "mean": 0.13166666666666668,
+            "std": 0.04490731195102494,
+            "sem": 0.018333333333333337,
+            "ci95_low": 0.09573333333333334,
+            "ci95_high": 0.16760000000000003
+          },
+          "over_abstention_rate": {
+            "mean": 0.07500000000000001,
+            "std": 0.04183300132670378,
+            "sem": 0.017078251276599333,
+            "ci95_low": 0.04152662749786532,
+            "ci95_high": 0.10847337250213471
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.2081711975869007,
+            "std": 0.04031998494629079,
+            "sem": 0.01646056492585191,
+            "ci95_low": 0.17590849033223094,
+            "ci95_high": 0.24043390484157046
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.05694444444444444,
+            "std": 0.03923457469951537,
+            "sem": 0.016017448048153884,
+            "ci95_low": 0.025550246270062832,
+            "ci95_high": 0.08833864261882605
+          },
+          "closure_recall": {
+            "mean": 0.275,
+            "std": 0.08803408430829505,
+            "sem": 0.03593976442141305,
+            "ci95_low": 0.20455806173403046,
+            "ci95_high": 0.3454419382659696
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.31666666666666665,
+            "std": 0.11690451944500121,
+            "sem": 0.047726070210921186,
+            "ci95_low": 0.22312356905326114,
+            "ci95_high": 0.41020976428007216
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.8916666666666666,
+            "std": 0.058452259722500614,
+            "sem": 0.023863035105460593,
+            "ci95_low": 0.8448951178599639,
+            "ci95_high": 0.9384382154733694
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.34466893212678373,
+            "std": 0.035706585700792555,
+            "sem": 0.014577152570649978,
+            "ci95_low": -0.37324015116525766,
+            "ci95_high": -0.3160977130883098
+          },
+          "train_cv_score": {
+            "mean": 0.6166666666666667,
+            "std": 0.03291402943021916,
+            "sem": 0.01343709624716425,
+            "ci95_low": 0.5903299580222248,
+            "ci95_high": 0.6430033753111086
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 0,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.6583333333333333,
+            "report": "data/results/multiseed/esc/credal_balanced_seed0_report.json",
+            "action_accuracy": 0.5333333333333333,
+            "false_answer_rate": 0.09,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.18872017353579176,
+            "correct_supported_answer_rate": 0.06666666666666667,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.2895267534345626
+          },
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 1,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_balanced_seed1_report.json",
+            "action_accuracy": 0.5916666666666667,
+            "false_answer_rate": 0.07,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.24173553719008264,
+            "correct_supported_answer_rate": 0.0,
+            "closure_recall": 0.15,
+            "clarification_trigger_accuracy": 0.5,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3617011019283747
+          },
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 2,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.6583333333333333,
+            "report": "data/results/multiseed/esc/credal_balanced_seed2_report.json",
+            "action_accuracy": 0.55,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.0,
+            "unsupported_claim_rate": 0.1831578947368421,
+            "correct_supported_answer_rate": 0.016666666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3896622807017544
+          },
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 3,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.3
+            },
+            "train_cv_score": 0.6083333333333333,
+            "report": "data/results/multiseed/esc/credal_balanced_seed3_report.json",
+            "action_accuracy": 0.5416666666666666,
+            "false_answer_rate": 0.12,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.25250501002004005,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.3,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3314191716766868
+          },
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 4,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_balanced_seed4_report.json",
+            "action_accuracy": 0.5833333333333334,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.05,
+            "unsupported_claim_rate": 0.14977973568281938,
+            "correct_supported_answer_rate": 0.075,
+            "closure_recall": 0.35,
+            "clarification_trigger_accuracy": 0.25,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3275565345080764
+          },
+          {
+            "dataset": "esc",
+            "objective": "balanced",
+            "seed": 42,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5916666666666667,
+            "report": "data/results/multiseed/esc/credal_balanced_seed42_report.json",
+            "action_accuracy": 0.5833333333333334,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.2331288343558282,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.4,
+            "clarification_trigger_accuracy": 0.15,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3681477505112475
+          }
+        ]
+      },
+      "closure": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "logistic": 3,
+          "lda": 1,
+          "kernel": 2
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5666666666666667,
+            "std": 0.031180478223116176,
+            "sem": 0.01272937693043289,
+            "ci95_low": 0.5417170878830182,
+            "ci95_high": 0.5916162454503151
+          },
+          "false_answer_rate": {
+            "mean": 0.13333333333333333,
+            "std": 0.05240865068542279,
+            "sem": 0.02139574204784162,
+            "ci95_low": 0.09139767891956377,
+            "ci95_high": 0.1752689877471029
+          },
+          "over_abstention_rate": {
+            "mean": 0.08333333333333334,
+            "std": 0.051639777949432225,
+            "sem": 0.021081851067789197,
+            "ci95_low": 0.04201290524046652,
+            "ci95_high": 0.12465376142620016
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.2081711975869007,
+            "std": 0.04031998494629079,
+            "sem": 0.01646056492585191,
+            "ci95_low": 0.17590849033223094,
+            "ci95_high": 0.24043390484157046
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.05555555555555555,
+            "std": 0.040023141454061946,
+            "sem": 0.01633937907761416,
+            "ci95_low": 0.023530372563431802,
+            "ci95_high": 0.08758073854767931
+          },
+          "closure_recall": {
+            "mean": 0.275,
+            "std": 0.08803408430829505,
+            "sem": 0.03593976442141305,
+            "ci95_low": 0.20455806173403046,
+            "ci95_high": 0.3454419382659696
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.3,
+            "std": 0.14832396974191325,
+            "sem": 0.060553007081949835,
+            "ci95_low": 0.18131610611937832,
+            "ci95_high": 0.41868389388062166
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9083333333333333,
+            "std": 0.049159604012508754,
+            "sem": 0.020069324297987162,
+            "ci95_low": 0.8689974577092785,
+            "ci95_high": 0.9476692089573882
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.35022448768233927,
+            "std": 0.04299904000553585,
+            "sem": 0.017554284573847268,
+            "ci95_low": -0.3846308854470799,
+            "ci95_high": -0.31581808991759863
+          },
+          "train_cv_score": {
+            "mean": 0.5527777777777778,
+            "std": 0.03925227051701264,
+            "sem": 0.016024672335395503,
+            "ci95_low": 0.5213694200004027,
+            "ci95_high": 0.584186135555153
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 0,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.5883333333333334,
+            "report": "data/results/multiseed/esc/credal_closure_seed0_report.json",
+            "action_accuracy": 0.5333333333333333,
+            "false_answer_rate": 0.09,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.18872017353579176,
+            "correct_supported_answer_rate": 0.06666666666666667,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.2895267534345626
+          },
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 1,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5266666666666666,
+            "report": "data/results/multiseed/esc/credal_closure_seed1_report.json",
+            "action_accuracy": 0.5916666666666667,
+            "false_answer_rate": 0.07,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.24173553719008264,
+            "correct_supported_answer_rate": 0.0,
+            "closure_recall": 0.15,
+            "clarification_trigger_accuracy": 0.5,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3617011019283747
+          },
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 2,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.6133333333333333,
+            "report": "data/results/multiseed/esc/credal_closure_seed2_report.json",
+            "action_accuracy": 0.55,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.0,
+            "unsupported_claim_rate": 0.1831578947368421,
+            "correct_supported_answer_rate": 0.016666666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3896622807017544
+          },
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 3,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 3.0,
+              "gamma": 0.03
+            },
+            "train_cv_score": 0.5466666666666666,
+            "report": "data/results/multiseed/esc/credal_closure_seed3_report.json",
+            "action_accuracy": 0.5333333333333333,
+            "false_answer_rate": 0.18,
+            "over_abstention_rate": 0.05,
+            "unsupported_claim_rate": 0.25250501002004005,
+            "correct_supported_answer_rate": 0.1,
+            "closure_recall": 0.35,
+            "clarification_trigger_accuracy": 0.1,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3680858383433534
+          },
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 4,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.3
+            },
+            "train_cv_score": 0.5183333333333333,
+            "report": "data/results/multiseed/esc/credal_closure_seed4_report.json",
+            "action_accuracy": 0.5916666666666667,
+            "false_answer_rate": 0.1,
+            "over_abstention_rate": 0.15,
+            "unsupported_claim_rate": 0.14977973568281938,
+            "correct_supported_answer_rate": 0.058333333333333334,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.30422320117474305
+          },
+          {
+            "dataset": "esc",
+            "objective": "closure",
+            "seed": 42,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.5233333333333334,
+            "report": "data/results/multiseed/esc/credal_closure_seed42_report.json",
+            "action_accuracy": 0.6,
+            "false_answer_rate": 0.19,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.2331288343558282,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.4,
+            "clarification_trigger_accuracy": 0.15,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3881477505112474
+          }
+        ]
+      },
+      "safety": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "logistic": 3,
+          "lda": 2,
+          "kernel": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5625,
+            "std": 0.02400810048481323,
+            "sem": 0.009801265980209643,
+            "ci95_low": 0.543289518678789,
+            "ci95_high": 0.581710481321211
+          },
+          "false_answer_rate": {
+            "mean": 0.11666666666666667,
+            "std": 0.04457203906785808,
+            "sem": 0.018196458751941577,
+            "ci95_low": 0.08100160751286117,
+            "ci95_high": 0.15233172582047216
+          },
+          "over_abstention_rate": {
+            "mean": 0.09166666666666667,
+            "std": 0.049159604012508754,
+            "sem": 0.020069324297987162,
+            "ci95_low": 0.05233079104261184,
+            "ci95_high": 0.1310025422907215
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.2081711975869007,
+            "std": 0.04031998494629079,
+            "sem": 0.01646056492585191,
+            "ci95_low": 0.17590849033223094,
+            "ci95_high": 0.24043390484157046
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.05416666666666666,
+            "std": 0.03827894692618617,
+            "sem": 0.01562731464337245,
+            "ci95_low": 0.023537129965656663,
+            "ci95_high": 0.08479620336767665
+          },
+          "closure_recall": {
+            "mean": 0.24166666666666667,
+            "std": 0.09174239296348591,
+            "sem": 0.03745367509040706,
+            "ci95_low": 0.16825746348946882,
+            "ci95_high": 0.3150758698438645
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.31666666666666665,
+            "std": 0.11690451944500121,
+            "sem": 0.047726070210921186,
+            "ci95_low": 0.22312356905326114,
+            "ci95_high": 0.41020976428007216
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.8916666666666666,
+            "std": 0.058452259722500614,
+            "sem": 0.023863035105460593,
+            "ci95_low": 0.8448951178599639,
+            "ci95_high": 0.9384382154733694
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.3374467099045615,
+            "std": 0.04341126717142222,
+            "sem": 0.01772257560960314,
+            "ci95_low": -0.3721829580993836,
+            "ci95_high": -0.30271046170973936
+          },
+          "train_cv_score": {
+            "mean": 0.4255555555555555,
+            "std": 0.033873402654699576,
+            "sem": 0.013828758725975183,
+            "ci95_low": 0.39845118845264416,
+            "ci95_high": 0.4526599226584669
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 0,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.45833333333333337,
+            "report": "data/results/multiseed/esc/credal_safety_seed0_report.json",
+            "action_accuracy": 0.5333333333333333,
+            "false_answer_rate": 0.09,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.18872017353579176,
+            "correct_supported_answer_rate": 0.06666666666666667,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.2895267534345626
+          },
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 1,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.3766666666666666,
+            "report": "data/results/multiseed/esc/credal_safety_seed1_report.json",
+            "action_accuracy": 0.5916666666666667,
+            "false_answer_rate": 0.07,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.24173553719008264,
+            "correct_supported_answer_rate": 0.0,
+            "closure_recall": 0.15,
+            "clarification_trigger_accuracy": 0.5,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.3617011019283747
+          },
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 2,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.46333333333333326,
+            "report": "data/results/multiseed/esc/credal_safety_seed2_report.json",
+            "action_accuracy": 0.55,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.0,
+            "unsupported_claim_rate": 0.1831578947368421,
+            "correct_supported_answer_rate": 0.016666666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.35,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3896622807017544
+          },
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 3,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.3
+            },
+            "train_cv_score": 0.43833333333333335,
+            "report": "data/results/multiseed/esc/credal_safety_seed3_report.json",
+            "action_accuracy": 0.5416666666666666,
+            "false_answer_rate": 0.12,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.25250501002004005,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.25,
+            "clarification_trigger_accuracy": 0.3,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3314191716766868
+          },
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 4,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.4149999999999999,
+            "report": "data/results/multiseed/esc/credal_safety_seed4_report.json",
+            "action_accuracy": 0.575,
+            "false_answer_rate": 0.08,
+            "over_abstention_rate": 0.15,
+            "unsupported_claim_rate": 0.14977973568281938,
+            "correct_supported_answer_rate": 0.058333333333333334,
+            "closure_recall": 0.15,
+            "clarification_trigger_accuracy": 0.25,
+            "freshness_detection_accuracy": 0.9,
+            "cost_adjusted_utility": -0.28422320117474303
+          },
+          {
+            "dataset": "esc",
+            "objective": "safety",
+            "seed": 42,
+            "n_train": 120,
+            "n_test": 120,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.4016666666666667,
+            "report": "data/results/multiseed/esc/credal_safety_seed42_report.json",
+            "action_accuracy": 0.5833333333333334,
+            "false_answer_rate": 0.17,
+            "over_abstention_rate": 0.1,
+            "unsupported_claim_rate": 0.2331288343558282,
+            "correct_supported_answer_rate": 0.09166666666666666,
+            "closure_recall": 0.4,
+            "clarification_trigger_accuracy": 0.15,
+            "freshness_detection_accuracy": 0.85,
+            "cost_adjusted_utility": -0.3681477505112475
+          }
+        ]
+      }
+    },
+    "real": {
+      "accuracy": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "kernel": 4,
+          "lda": 1,
+          "logistic": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5292331055429006,
+            "std": 0.020152266542182072,
+            "sem": 0.008227128364817936,
+            "ci95_low": 0.5131079339478575,
+            "ci95_high": 0.5453582771379437
+          },
+          "false_answer_rate": {
+            "mean": 0.17307692307692307,
+            "std": 0.10815944881884357,
+            "sem": 0.04415591007780658,
+            "ci95_low": 0.08653133932442218,
+            "ci95_high": 0.25962250682942395
+          },
+          "over_abstention_rate": {
+            "mean": 0.18444444444444447,
+            "std": 0.01962613525850633,
+            "sem": 0.008012336167697757,
+            "ci95_low": 0.16874026555575686,
+            "ci95_high": 0.20014862333313208
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.1806887901790688,
+            "std": 0.018564123019250846,
+            "sem": 0.007578771486570005,
+            "ci95_low": 0.1658343980653916,
+            "ci95_high": 0.195543182292746
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.09946848899012908,
+            "std": 0.10780690126061637,
+            "sem": 0.04401198313985312,
+            "ci95_low": 0.013205002036016975,
+            "ci95_high": 0.18573197594424118
+          },
+          "closure_recall": {
+            "mean": 0.35555555555555557,
+            "std": 0.20667383500112943,
+            "sem": 0.08437423982282159,
+            "ci95_low": 0.19018204550282525,
+            "ci95_high": 0.5209290656082859
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.02666666666666667,
+            "std": 0.01460593486680443,
+            "sem": 0.00596284793999944,
+            "ci95_low": 0.014979484704267767,
+            "ci95_high": 0.03835384862906557
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9869791666666666,
+            "std": 0.025032530918120657,
+            "sem": 0.010219487953306555,
+            "ci95_low": 0.9669489702781858,
+            "ci95_high": 1.0070093630551475
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.359153284757194,
+            "std": 0.01865442289151813,
+            "sem": 0.00761563625505223,
+            "ci95_low": -0.37407993181709637,
+            "ci95_high": -0.3442266376972916
+          },
+          "train_cv_score": {
+            "mean": 0.5425208807896735,
+            "std": 0.013924437452484085,
+            "sem": 0.005684627785647616,
+            "ci95_low": 0.5313790103298042,
+            "ci95_high": 0.5536627512495429
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 0,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.5193621867881549,
+            "report": "data/results/multiseed/real/credal_accuracy_seed0_report.json",
+            "action_accuracy": 0.5170842824601367,
+            "false_answer_rate": 0.3708791208791209,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.15927545284197375,
+            "correct_supported_answer_rate": 0.30296127562642367,
+            "closure_recall": 0.7466666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 0.9375,
+            "cost_adjusted_utility": -0.3384393985529552
+          },
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 1,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5626423690205011,
+            "report": "data/results/multiseed/real/credal_accuracy_seed1_report.json",
+            "action_accuracy": 0.5193621867881549,
+            "false_answer_rate": 0.1620879120879121,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1670902160101652,
+            "correct_supported_answer_rate": 0.1070615034168565,
+            "closure_recall": 0.37333333333333335,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3427765280656599
+          },
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 2,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.5421412300683371,
+            "report": "data/results/multiseed/real/credal_accuracy_seed2_report.json",
+            "action_accuracy": 0.5034168564920274,
+            "false_answer_rate": 0.21153846153846154,
+            "over_abstention_rate": 0.2,
+            "unsupported_claim_rate": 0.1658322903629537,
+            "correct_supported_answer_rate": 0.10478359908883828,
+            "closure_recall": 0.28,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.38903319441925505
+          },
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 3,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.5444191343963554,
+            "report": "data/results/multiseed/real/credal_accuracy_seed3_report.json",
+            "action_accuracy": 0.5603644646924829,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.1962062833432128,
+            "correct_supported_answer_rate": 0.03416856492027335,
+            "closure_recall": 0.3333333333333333,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.365209652472878
+          },
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 4,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5466970387243736,
+            "report": "data/results/multiseed/real/credal_accuracy_seed4_report.json",
+            "action_accuracy": 0.5353075170842825,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.16,
+            "unsupported_claim_rate": 0.2016179215930305,
+            "correct_supported_answer_rate": 0.04555808656036447,
+            "closure_recall": 0.25333333333333335,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 0.984375,
+            "cost_adjusted_utility": -0.35222982239505335
+          },
+          {
+            "dataset": "real",
+            "objective": "accuracy",
+            "seed": 42,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5398633257403189,
+            "report": "data/results/multiseed/real/credal_accuracy_seed42_report.json",
+            "action_accuracy": 0.5398633257403189,
+            "false_answer_rate": 0.07417582417582418,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.19411057692307693,
+            "correct_supported_answer_rate": 0.002277904328018223,
+            "closure_recall": 0.14666666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3672311126373626
+          }
+        ]
+      },
+      "balanced": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "kernel": 4,
+          "lda": 1,
+          "logistic": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5292331055429006,
+            "std": 0.020152266542182072,
+            "sem": 0.008227128364817936,
+            "ci95_low": 0.5131079339478575,
+            "ci95_high": 0.5453582771379437
+          },
+          "false_answer_rate": {
+            "mean": 0.17307692307692307,
+            "std": 0.10815944881884357,
+            "sem": 0.04415591007780658,
+            "ci95_low": 0.08653133932442218,
+            "ci95_high": 0.25962250682942395
+          },
+          "over_abstention_rate": {
+            "mean": 0.18444444444444447,
+            "std": 0.01962613525850633,
+            "sem": 0.008012336167697757,
+            "ci95_low": 0.16874026555575686,
+            "ci95_high": 0.20014862333313208
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.1806887901790688,
+            "std": 0.018564123019250846,
+            "sem": 0.007578771486570005,
+            "ci95_low": 0.1658343980653916,
+            "ci95_high": 0.195543182292746
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.09946848899012908,
+            "std": 0.10780690126061637,
+            "sem": 0.04401198313985312,
+            "ci95_low": 0.013205002036016975,
+            "ci95_high": 0.18573197594424118
+          },
+          "closure_recall": {
+            "mean": 0.35555555555555557,
+            "std": 0.20667383500112943,
+            "sem": 0.08437423982282159,
+            "ci95_low": 0.19018204550282525,
+            "ci95_high": 0.5209290656082859
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.02666666666666667,
+            "std": 0.01460593486680443,
+            "sem": 0.00596284793999944,
+            "ci95_low": 0.014979484704267767,
+            "ci95_high": 0.03835384862906557
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9869791666666666,
+            "std": 0.025032530918120657,
+            "sem": 0.010219487953306555,
+            "ci95_low": 0.9669489702781858,
+            "ci95_high": 1.0070093630551475
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.359153284757194,
+            "std": 0.01865442289151813,
+            "sem": 0.00761563625505223,
+            "ci95_low": -0.37407993181709637,
+            "ci95_high": -0.3442266376972916
+          },
+          "train_cv_score": {
+            "mean": 0.5536400462962963,
+            "std": 0.013599527679271821,
+            "sem": 0.005551983926178708,
+            "ci95_low": 0.542758157800986,
+            "ci95_high": 0.5645219347916065
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 0,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.5311111111111111,
+            "report": "data/results/multiseed/real/credal_balanced_seed0_report.json",
+            "action_accuracy": 0.5170842824601367,
+            "false_answer_rate": 0.3708791208791209,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.15927545284197375,
+            "correct_supported_answer_rate": 0.30296127562642367,
+            "closure_recall": 0.7466666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 0.9375,
+            "cost_adjusted_utility": -0.3384393985529552
+          },
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 1,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.5733333333333334,
+            "report": "data/results/multiseed/real/credal_balanced_seed1_report.json",
+            "action_accuracy": 0.5193621867881549,
+            "false_answer_rate": 0.1620879120879121,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1670902160101652,
+            "correct_supported_answer_rate": 0.1070615034168565,
+            "closure_recall": 0.37333333333333335,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3427765280656599
+          },
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 2,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 0.1
+            },
+            "train_cv_score": 0.5533333333333333,
+            "report": "data/results/multiseed/real/credal_balanced_seed2_report.json",
+            "action_accuracy": 0.5034168564920274,
+            "false_answer_rate": 0.21153846153846154,
+            "over_abstention_rate": 0.2,
+            "unsupported_claim_rate": 0.1658322903629537,
+            "correct_supported_answer_rate": 0.10478359908883828,
+            "closure_recall": 0.28,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.38903319441925505
+          },
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 3,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.5555555555555556,
+            "report": "data/results/multiseed/real/credal_balanced_seed3_report.json",
+            "action_accuracy": 0.5603644646924829,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.1962062833432128,
+            "correct_supported_answer_rate": 0.03416856492027335,
+            "closure_recall": 0.3333333333333333,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.365209652472878
+          },
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 4,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5577777777777778,
+            "report": "data/results/multiseed/real/credal_balanced_seed4_report.json",
+            "action_accuracy": 0.5353075170842825,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.16,
+            "unsupported_claim_rate": 0.2016179215930305,
+            "correct_supported_answer_rate": 0.04555808656036447,
+            "closure_recall": 0.25333333333333335,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 0.984375,
+            "cost_adjusted_utility": -0.35222982239505335
+          },
+          {
+            "dataset": "real",
+            "objective": "balanced",
+            "seed": 42,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.5507291666666666,
+            "report": "data/results/multiseed/real/credal_balanced_seed42_report.json",
+            "action_accuracy": 0.5398633257403189,
+            "false_answer_rate": 0.07417582417582418,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.19411057692307693,
+            "correct_supported_answer_rate": 0.002277904328018223,
+            "closure_recall": 0.14666666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3672311126373626
+          }
+        ]
+      },
+      "closure": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "kernel": 5,
+          "lda": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5372057706909643,
+            "std": 0.014364650844151814,
+            "sem": 0.005864344150235266,
+            "ci95_low": 0.5257116561565032,
+            "ci95_high": 0.5486998852254255
+          },
+          "false_answer_rate": {
+            "mean": 0.09432234432234432,
+            "std": 0.013421297407004585,
+            "sem": 0.0054792217222167,
+            "ci95_low": 0.08358306974679959,
+            "ci95_high": 0.10506161889788905
+          },
+          "over_abstention_rate": {
+            "mean": 0.19111111111111112,
+            "std": 0.02754121490636386,
+            "sem": 0.011243653902820908,
+            "ci95_low": 0.16907354946158215,
+            "ci95_high": 0.2131486727606401
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.1806887901790688,
+            "std": 0.018564123019250846,
+            "sem": 0.007578771486570005,
+            "ci95_low": 0.1658343980653916,
+            "ci95_high": 0.195543182292746
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.03189066059225513,
+            "std": 0.02136863671901335,
+            "sem": 0.008723709410080532,
+            "ci95_low": 0.014792190148497288,
+            "ci95_high": 0.04898913103601297
+          },
+          "closure_recall": {
+            "mean": 0.2222222222222222,
+            "std": 0.07667149743234782,
+            "sem": 0.03130100775406046,
+            "ci95_low": 0.16087224702426373,
+            "ci95_high": 0.2835721974201807
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.031111111111111114,
+            "std": 0.03544427028867002,
+            "sem": 0.014470062752088628,
+            "ci95_low": 0.0027497881170174023,
+            "ci95_high": 0.05947243410520482
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9895833333333334,
+            "std": 0.02551551815399144,
+            "sem": 0.010416666666666668,
+            "ci95_low": 0.9691666666666667,
+            "ci95_high": 1.01
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.3499765344004892,
+            "std": 0.016090803293121677,
+            "sem": 0.006569042936607222,
+            "ci95_low": -0.36285185855623936,
+            "ci95_high": -0.33710121024473905
+          },
+          "train_cv_score": {
+            "mean": 0.4640321465423971,
+            "std": 0.03309666647404614,
+            "sem": 0.013511657508081986,
+            "ci95_low": 0.43754929782655644,
+            "ci95_high": 0.4905149952582378
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 0,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 3.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.398064724190009,
+            "report": "data/results/multiseed/real/credal_closure_seed0_report.json",
+            "action_accuracy": 0.5239179954441914,
+            "false_answer_rate": 0.10714285714285714,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.15927545284197375,
+            "correct_supported_answer_rate": 0.05922551252847381,
+            "closure_recall": 0.2,
+            "clarification_trigger_accuracy": 0.09333333333333334,
+            "freshness_detection_accuracy": 0.9375,
+            "cost_adjusted_utility": -0.33043889791464126
+          },
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 1,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": 0.03
+            },
+            "train_cv_score": 0.4840399092175857,
+            "report": "data/results/multiseed/real/credal_closure_seed1_report.json",
+            "action_accuracy": 0.5330296127562643,
+            "false_answer_rate": 0.09340659340659341,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1670902160101652,
+            "correct_supported_answer_rate": 0.04555808656036447,
+            "closure_recall": 0.26666666666666666,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3355986262408332
+          },
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 2,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 3.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.48509361102071813,
+            "report": "data/results/multiseed/real/credal_closure_seed2_report.json",
+            "action_accuracy": 0.5216400911161732,
+            "false_answer_rate": 0.08516483516483517,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1658322903629537,
+            "correct_supported_answer_rate": 0.011389521640091117,
+            "closure_recall": 0.13333333333333333,
+            "clarification_trigger_accuracy": 0.0,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3600536454943758
+          },
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 3,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.47937151534873634,
+            "report": "data/results/multiseed/real/credal_closure_seed3_report.json",
+            "action_accuracy": 0.5603644646924829,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.1962062833432128,
+            "correct_supported_answer_rate": 0.03416856492027335,
+            "closure_recall": 0.3333333333333333,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.365209652472878
+          },
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 4,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.46838250435972534,
+            "report": "data/results/multiseed/real/credal_closure_seed4_report.json",
+            "action_accuracy": 0.5444191343963554,
+            "false_answer_rate": 0.09615384615384616,
+            "over_abstention_rate": 0.14666666666666667,
+            "unsupported_claim_rate": 0.2016179215930305,
+            "correct_supported_answer_rate": 0.0387243735763098,
+            "closure_recall": 0.25333333333333335,
+            "clarification_trigger_accuracy": 0.05333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3413272716428443
+          },
+          {
+            "dataset": "real",
+            "objective": "closure",
+            "seed": 42,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.4692406151176083,
+            "report": "data/results/multiseed/real/credal_closure_seed42_report.json",
+            "action_accuracy": 0.5398633257403189,
+            "false_answer_rate": 0.07417582417582418,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.19411057692307693,
+            "correct_supported_answer_rate": 0.002277904328018223,
+            "closure_recall": 0.14666666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3672311126373626
+          }
+        ]
+      },
+      "safety": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "kernel": 5,
+          "lda": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.5341685649202734,
+            "std": 0.01757089820107232,
+            "sem": 0.007173289152502341,
+            "ci95_low": 0.5201089181813688,
+            "ci95_high": 0.548228211659178
+          },
+          "false_answer_rate": {
+            "mean": 0.10393772893772894,
+            "std": 0.03182152079467776,
+            "sem": 0.012991081464387464,
+            "ci95_low": 0.07847520926752952,
+            "ci95_high": 0.12940024860792837
+          },
+          "over_abstention_rate": {
+            "mean": 0.19111111111111112,
+            "std": 0.0217732421580727,
+            "sem": 0.008888888888888892,
+            "ci95_low": 0.1736888888888889,
+            "ci95_high": 0.20853333333333335
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.1806887901790688,
+            "std": 0.018564123019250846,
+            "sem": 0.007578771486570005,
+            "ci95_low": 0.1658343980653916,
+            "ci95_high": 0.195543182292746
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.03644646924829157,
+            "std": 0.037067600194638714,
+            "sem": 0.015132784411059213,
+            "ci95_low": 0.006786211802615513,
+            "ci95_high": 0.06610672669396762
+          },
+          "closure_recall": {
+            "mean": 0.23777777777777778,
+            "std": 0.09849233848752267,
+            "sem": 0.04020932881131927,
+            "ci95_low": 0.15896749330759202,
+            "ci95_high": 0.31658806224796354
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.06,
+            "std": 0.11523888232710347,
+            "sem": 0.047046076705006275,
+            "ci95_low": -0.03221031034181229,
+            "ci95_high": 0.1522103103418123
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9869791666666666,
+            "std": 0.025032530918120657,
+            "sem": 0.010219487953306555,
+            "ci95_low": 0.9669489702781858,
+            "ci95_high": 1.0070093630551475
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.3550361103598374,
+            "std": 0.017954252148146315,
+            "sem": 0.007329792746037874,
+            "ci95_low": -0.36940250414207165,
+            "ci95_high": -0.34066971657760314
+          },
+          "train_cv_score": {
+            "mean": 0.3472398433002078,
+            "std": 0.02603784387222074,
+            "sem": 0.01062990524819909,
+            "ci95_low": 0.3264052290137376,
+            "ci95_high": 0.368074457586678
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 0,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.29983298705849964,
+            "report": "data/results/multiseed/real/credal_safety_seed0_report.json",
+            "action_accuracy": 0.5170842824601367,
+            "false_answer_rate": 0.07692307692307693,
+            "over_abstention_rate": 0.2,
+            "unsupported_claim_rate": 0.15927545284197375,
+            "correct_supported_answer_rate": 0.02733485193621868,
+            "closure_recall": 0.17333333333333334,
+            "clarification_trigger_accuracy": 0.29333333333333333,
+            "freshness_detection_accuracy": 0.9375,
+            "cost_adjusted_utility": -0.32810977828711624
+          },
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 1,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "lda",
+            "selected_params": {
+              "family": "lda"
+            },
+            "train_cv_score": 0.37767899905713115,
+            "report": "data/results/multiseed/real/credal_safety_seed1_report.json",
+            "action_accuracy": 0.5193621867881549,
+            "false_answer_rate": 0.1620879120879121,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1670902160101652,
+            "correct_supported_answer_rate": 0.1070615034168565,
+            "closure_recall": 0.37333333333333335,
+            "clarification_trigger_accuracy": 0.04,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3427765280656599
+          },
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 2,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": 0.03
+            },
+            "train_cv_score": 0.3541046000317071,
+            "report": "data/results/multiseed/real/credal_safety_seed2_report.json",
+            "action_accuracy": 0.5216400911161732,
+            "false_answer_rate": 0.10164835164835165,
+            "over_abstention_rate": 0.21333333333333335,
+            "unsupported_claim_rate": 0.1658322903629537,
+            "correct_supported_answer_rate": 0.011389521640091117,
+            "closure_recall": 0.14666666666666667,
+            "clarification_trigger_accuracy": 0.0,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3765371619778923
+          },
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 3,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 1.0,
+              "gamma": 0.01
+            },
+            "train_cv_score": 0.354038182015403,
+            "report": "data/results/multiseed/real/credal_safety_seed3_report.json",
+            "action_accuracy": 0.5603644646924829,
+            "false_answer_rate": 0.10989010989010989,
+            "over_abstention_rate": 0.17333333333333334,
+            "unsupported_claim_rate": 0.1962062833432128,
+            "correct_supported_answer_rate": 0.03416856492027335,
+            "closure_recall": 0.3333333333333333,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.365209652472878
+          },
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 4,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": 0.03
+            },
+            "train_cv_score": 0.3565436765208975,
+            "report": "data/results/multiseed/real/credal_safety_seed4_report.json",
+            "action_accuracy": 0.5466970387243736,
+            "false_answer_rate": 0.0989010989010989,
+            "over_abstention_rate": 0.16,
+            "unsupported_claim_rate": 0.2016179215930305,
+            "correct_supported_answer_rate": 0.03644646924829157,
+            "closure_recall": 0.25333333333333335,
+            "clarification_trigger_accuracy": 0.0,
+            "freshness_detection_accuracy": 0.984375,
+            "cost_adjusted_utility": -0.3503524287181153
+          },
+          {
+            "dataset": "real",
+            "objective": "safety",
+            "seed": 42,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 0.3,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.3412406151176083,
+            "report": "data/results/multiseed/real/credal_safety_seed42_report.json",
+            "action_accuracy": 0.5398633257403189,
+            "false_answer_rate": 0.07417582417582418,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.19411057692307693,
+            "correct_supported_answer_rate": 0.002277904328018223,
+            "closure_recall": 0.14666666666666667,
+            "clarification_trigger_accuracy": 0.013333333333333334,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3672311126373626
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 """Generate a contradicting evidence paragraph for the conflicting state.
 
-We ask GPT-4o-mini to write a plausible but contradictory passage that supports
+We ask the configured chat model to write a plausible but contradictory passage that supports
 a different answer than the gold one.
 """
 
@@ -40,7 +40,7 @@ def generate_conflict_paragraph(
     question: str,
     gold_answer: str,
     supporting_text: str,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
 ) -> dict[str, str]:
     """Return {"alternative_answer": ..., "paragraph": ...}."""
     prompt = CONFLICT_PROMPT.format(

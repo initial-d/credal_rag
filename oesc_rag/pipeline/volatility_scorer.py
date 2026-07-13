@@ -46,7 +46,7 @@ Question: {question}
 def estimate_staleness_horizon(
     client: LLMClient,
     question: str,
-    model: str = "deepseek-v3",
+    model: str = "default-chat-model",
 ) -> float:
     """Estimate the answer's staleness horizon in years from the question alone.
 

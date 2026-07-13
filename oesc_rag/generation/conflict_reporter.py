@@ -79,7 +79,7 @@ def generate_conflict_report(
     candidate_answers: list[CandidateAnswer],
     verifications: list[ClaimVerification],
     evidence: list[EvidenceDoc],
-    model: str = "deepseek-v3",
+    model: str = "default-chat-model",
 ) -> ConflictReport:
     """Build a ConflictReport from the pipeline state."""
     all_claims: list[Claim] = []

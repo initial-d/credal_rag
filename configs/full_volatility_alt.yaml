@@ -1,18 +1,22 @@
 models:
-  decomposer: moonshot/kimi-k2.5
-  query_rewriter: moonshot/kimi-k2.5
-  answer_generator: moonshot/kimi-k2.5
-  claim_extractor: moonshot/kimi-k2.5
-  claim_verifier: moonshot/kimi-k2.5
-  intent_analyzer: moonshot/kimi-k2.5
-  cross_answer_check: moonshot/kimi-k2.5
-  need_coverage: moonshot/kimi-k2.5
-  gap_query_gen: moonshot/kimi-k2.5
-  clarification: moonshot/kimi-k2.5
-  conflict_report: moonshot/kimi-k2.5
-  abstention: moonshot/kimi-k2.5
-  underspecified_injector: moonshot/kimi-k2.5
-  outdated_injector: moonshot/kimi-k2.5
+  decomposer: default-chat-model
+  query_rewriter: default-chat-model
+  answer_generator: default-chat-model
+  claim_extractor: default-chat-model
+  claim_verifier: default-chat-model
+  intent_analyzer: default-chat-model
+  cross_answer_check: default-chat-model
+  need_coverage: default-chat-model
+  gap_query_gen: default-chat-model
+  clarification: default-chat-model
+  conflict_report: default-chat-model
+  abstention: default-chat-model
+  underspecified_injector: default-chat-model
+  outdated_injector: default-chat-model
+  # ISOLATED SWAP: only the volatility scorer runs on a second backbone. Every
+  # other module is identical to the main volatility run, so any change in
+  # outdated recall is attributable to the volatility estimator's backbone alone.
+  volatility_scorer: cross-model-e
 
 api:
   base_url: https://api.example.com/v1
@@ -34,6 +38,9 @@ loop:
   max_rounds: 3
   budget_calls: 30
   early_stop: true
+
+freshness:
+  volatility_aware: true
 
 thresholds:
   coverage: 0.5
@@ -66,7 +73,7 @@ embedding:
   model: all-MiniLM-L6-v2
 
 learned_classifier:
-  backends: [logistic, xgboost]
+  backends: [logistic]
   cv_folds: 5
   random_state: 42
   models_dir: data/models

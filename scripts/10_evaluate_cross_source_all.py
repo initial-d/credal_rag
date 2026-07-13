@@ -1,14 +1,14 @@
 """Evaluate cross-source robustness across four backbones on the same 240-sample
-benchmark with the same rule-controller thresholds (deepseek-v3-tuned).
+benchmark with the same rule-controller thresholds (default-chat-model-tuned).
 
 Backbones:
-  * deepseek-v3              (in-sample; benchmark perturb-judge)
-  * qwen-3.5-35b-a3b (existing cross-source)
-  * moonshot/kimi-k2.5       (NEW)
-  * gemini-3-flash-preview (NEW)
+  * default-chat-model              (in-sample; benchmark perturb-judge)
+  * cross-model-d (existing cross-source)
+  * cross-model-c       (NEW)
+  * cross-model-e (NEW)
 
 Produces data/results/cross_source_full_report.json with per-backbone metrics
-and per-state F1 for the appendix table.
+and per-state F1 for summary tables.
 """
 
 from __future__ import annotations
@@ -107,10 +107,10 @@ def _load_results(path: Path) -> list[PipelineResult]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
-    parser.add_argument("--deepseek", default="data/results/oesc_full_rule.json")
-    parser.add_argument("--qwen", default="data/results/cross_qwen35b_rule.json")
-    parser.add_argument("--gpt5nano", default="data/results/cross_gpt5nano_rule.json")
-    parser.add_argument("--gemini", default="data/results/cross_gemini_rule.json")
+    parser.add_argument("--main", default="data/results/oesc_full_rule.json")
+    parser.add_argument("--model-d", default="data/results/cross_model_d_rule.json")
+    parser.add_argument("--model-b", default="data/results/cross_model_b_rule.json")
+    parser.add_argument("--model-e", default="data/results/cross_model_e_rule.json")
     parser.add_argument("--out", default="data/results/cross_source_full_report.json")
     args = parser.parse_args()
 
@@ -118,10 +118,10 @@ def main() -> None:
     gold = {s.id: s for s in samples}
 
     runs = {
-        "deepseek-v3": _load_results(Path(args.deepseek)),
-        "qwen-3.5-35b-a3b": _load_results(Path(args.qwen)),
-        "gpt-5-nano": _load_results(Path(args.gpt5nano)),
-        "gemini-3-flash-preview": _load_results(Path(args.gemini)),
+        "default-chat-model": _load_results(Path(args.main)),
+        "cross-model-d": _load_results(Path(args.model_d)),
+        "cross-model-b": _load_results(Path(args.model_b)),
+        "cross-model-e": _load_results(Path(args.model_e)),
     }
 
     summaries = {name: summarize(rs, gold) for name, rs in runs.items() if rs}
@@ -135,7 +135,7 @@ def main() -> None:
     ]
 
     names = list(summaries.keys())
-    print("\n=== Cross-source comparison (rule controller, deepseek thresholds) ===")
+    print("\n=== Cross-source comparison (rule controller, main thresholds) ===")
     header = f"{'Metric':<35}" + "".join(f"{n:>18}" for n in names)
     print(header)
     for k in keys:

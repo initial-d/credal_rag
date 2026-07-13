@@ -30,7 +30,7 @@ def generate_query_variants(
     client: LLMClient,
     question: str,
     n: int = 3,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
 ) -> list[str]:
     """Return n diverse query strings (always includes the original as q[0])."""
     prompt = REWRITE_PROMPT.format(n=n, question=question)

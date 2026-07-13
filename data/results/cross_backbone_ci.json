@@ -1,5 +1,5 @@
 {
-  "deepseek-v3 (main)": {
+  "default-chat-model (main)": {
     "n": 240,
     "action_accuracy": [
       0.55,
@@ -12,7 +12,7 @@
       0.1786
     ]
   },
-  "doubao": {
+  "cross-model-a": {
     "n": 240,
     "action_accuracy": [
       0.2042,
@@ -25,7 +25,7 @@
       0.1066
     ]
   },
-  "gpt5-nano": {
+  "cross-model-b": {
     "n": 240,
     "action_accuracy": [
       0.1667,
@@ -38,7 +38,7 @@
       0.0
     ]
   },
-  "gemini": {
+  "cross-model-e": {
     "n": 240,
     "action_accuracy": [
       0.3917,
@@ -51,7 +51,7 @@
       0.3168
     ]
   },
-  "qwen3-5b": {
+  "cross-model-d": {
     "n": 240,
     "action_accuracy": [
       0.4042,

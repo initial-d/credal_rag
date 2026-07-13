@@ -1,6 +1,6 @@
-"""Learned state classifier using sklearn (LogisticRegression and XGBoost).
+"""Learned state classifier using sklearn LogisticRegression.
 
-Trains on (StateFeatures → gold_state) using 5-fold CV.
+Trains on (StateFeatures -> gold_state) using 5-fold CV.
 """
 
 from __future__ import annotations
@@ -18,16 +18,8 @@ from sklearn.metrics import classification_report
 from ..types import StateFeatures, STATE_LABELS
 
 
-def _try_import_xgboost():
-    try:
-        from xgboost import XGBClassifier
-        return XGBClassifier
-    except ImportError:
-        return None
-
-
 class LearnedClassifier:
-    """Wraps sklearn/XGBoost for state classification from 8-dim feature vectors."""
+    """Wraps sklearn LogisticRegression for state classification."""
 
     def __init__(self, backend: str = "logistic", random_state: int = 42):
         self.backend = backend
@@ -36,25 +28,12 @@ class LearnedClassifier:
         self.label_names: list[str] = list(STATE_LABELS)
 
     def fit(self, X: np.ndarray, y: np.ndarray) -> None:
-        if self.backend == "xgboost":
-            XGB = _try_import_xgboost()
-            if XGB is None:
-                raise ImportError("xgboost is not installed; falling back to logistic")
-            self.model = XGB(
-                n_estimators=100,
-                max_depth=4,
-                learning_rate=0.1,
-                random_state=self.random_state,
-                eval_metric="mlogloss",
-                use_label_encoder=False,
-            )
-        else:
-            self.model = LogisticRegression(
-                max_iter=1000,
-                random_state=self.random_state,
-                solver="lbfgs",
-                C=1.0,
-            )
+        self.model = LogisticRegression(
+            max_iter=1000,
+            random_state=self.random_state,
+            solver="lbfgs",
+            C=1.0,
+        )
         self.model.fit(X, y)
 
     def predict(self, features: StateFeatures) -> str:

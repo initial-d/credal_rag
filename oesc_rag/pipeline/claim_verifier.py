@@ -73,7 +73,7 @@ def verify_claims(
     client: LLMClient,
     claims: list[Claim],
     evidence: list[EvidenceDoc],
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
     max_docs: int = 10,
 ) -> list[ClaimVerification]:
     if not claims or not evidence:

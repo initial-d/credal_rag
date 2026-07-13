@@ -19,6 +19,11 @@ import numpy as np
 from typing import Any, Optional
 
 from .controller.action_mapper import map_action
+from .controller.credal_controller import (
+    CredalCalibratorController,
+    CredalEvidenceController,
+    CredalMemoryController,
+)
 from .controller.learned_classifier import LearnedClassifier
 from .controller.rule_classifier import classify_state
 from .generation.abstention_generator import generate_abstention
@@ -88,6 +93,20 @@ class OESCPipeline:
         self.embedder = embedder
         self.ablation = ablation or {}
         self.learned_classifier = learned_classifier
+        self.credal_controller = CredalEvidenceController(
+            self.cfg.get("credal_controller", {})
+        )
+        self.credal_memory: Optional[CredalMemoryController | CredalCalibratorController] = None
+        memory_path = self.cfg.get("credal_controller", {}).get("memory_path")
+        if memory_path:
+            try:
+                if str(memory_path).lower().endswith(".pkl"):
+                    self.credal_memory = CredalCalibratorController()
+                else:
+                    self.credal_memory = CredalMemoryController()
+                self.credal_memory.load(memory_path)
+            except Exception:
+                self.credal_memory = None
 
     # ------------------------------------------------------------------
     def _models(self) -> dict[str, str]:
@@ -131,8 +150,32 @@ class OESCPipeline:
         num_claims: int,
         time_sensitive: bool,
         round_idx: int = 0,
+        previous_features: Optional[StateFeatures] = None,
     ) -> str:
-        if self.learned_classifier is not None and self.cfg.get("controller", {}).get("type") == "learned":
+        controller_type = self.cfg.get("controller", {}).get("type", "rule")
+        initial_only = bool(
+            self.cfg.get("intervention", {}).get("initial_only_observation", False)
+        )
+        if controller_type == "credal":
+            if self.credal_memory is not None:
+                return self.credal_memory.predict(
+                    features=features,
+                    previous_features=previous_features,
+                    time_sensitive=time_sensitive,
+                    num_claims=num_claims,
+                    round_idx=round_idx,
+                    initial_only=initial_only,
+                )
+            return self.credal_controller.predict(
+                features=features,
+                previous_features=previous_features,
+                time_sensitive=time_sensitive,
+                thresholds=self.cfg["thresholds"],
+                num_claims=num_claims,
+                round_idx=round_idx,
+                initial_only=initial_only,
+            )
+        if self.learned_classifier is not None and controller_type == "learned":
             # The learned model only sees the feature vector; fall back to rule
             # for the no_claims edge case to preserve unanswerable detection.
             if num_claims == 0:
@@ -141,9 +184,6 @@ class OESCPipeline:
                 return self.learned_classifier.predict(features)
             except Exception:
                 pass
-        initial_only = bool(
-            self.cfg.get("intervention", {}).get("initial_only_observation", False)
-        )
         return classify_state(
             features,
             self.cfg["thresholds"],
@@ -296,6 +336,7 @@ class OESCPipeline:
             num_claims=len(all_claims),
             time_sensitive=time_sensitive,
             round_idx=round_idx,
+            previous_features=prev_features,
         )
         action = map_action(state)
 

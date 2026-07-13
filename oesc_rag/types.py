@@ -139,6 +139,9 @@ class StateFeatures:
     # evidence, judged against chunk text rather than supported claims. Default
     # 1.0 = "no signal" so legacy results load unchanged.
     critical_need_recall: float = 1.0
+    # Boundary auditors. Defaults keep legacy logs unchanged.
+    criterion_ambiguity: float = 0.0
+    strict_sufficiency: float = 1.0
 
     def to_dict(self) -> dict[str, float]:
         return asdict(self)
@@ -154,6 +157,8 @@ class StateFeatures:
             self.intent_ambiguity,
             self.freshness,
             self.critical_need_recall,
+            self.criterion_ambiguity,
+            self.strict_sufficiency,
         ]
 
     @staticmethod
@@ -168,6 +173,8 @@ class StateFeatures:
             "intent_ambiguity",
             "freshness",
             "critical_need_recall",
+            "criterion_ambiguity",
+            "strict_sufficiency",
         ]
 
 

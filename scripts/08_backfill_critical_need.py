@@ -18,7 +18,7 @@ Usage:
         --results data/results/oesc_full_rule.json \
         --benchmark data/benchmark/samples_full.json \
         --config configs/full.yaml \
-        --model deepseek-v3 \
+        --model default-chat-model \
         --workers 30
 """
 
@@ -102,7 +102,7 @@ def main() -> None:
     parser.add_argument("--results", required=True)
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
     parser.add_argument("--config", default="configs/full.yaml")
-    parser.add_argument("--model", default="deepseek-v3")
+    parser.add_argument("--model", default="default-chat-model")
     parser.add_argument("--out", default=None, help="defaults to --results (in place)")
     parser.add_argument("--workers", type=int, default=30)
     args = parser.parse_args()

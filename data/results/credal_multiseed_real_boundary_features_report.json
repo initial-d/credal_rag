@@ -1,0 +1,244 @@
+{
+  "strict_no_leakage": true,
+  "frac_train": 0.5,
+  "calibrator": "auto",
+  "objectives": [
+    "accuracy"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "far_weight": 0.5,
+  "unr_weight": 0.2,
+  "tune_c": "0.1,0.3,1,3,10",
+  "tune_gamma": "scale,0.01,0.03",
+  "datasets": {
+    "real-boundary": {
+      "accuracy": {
+        "n_seeds": 6,
+        "selected_family_counts": {
+          "logistic": 5,
+          "kernel": 1
+        },
+        "metrics": {
+          "action_accuracy": {
+            "mean": 0.6996962794229309,
+            "std": 0.014292223571696244,
+            "sem": 0.0058347758400723185,
+            "ci95_low": 0.6882601187763892,
+            "ci95_high": 0.7111324400694726
+          },
+          "false_answer_rate": {
+            "mean": 0.11584249084249085,
+            "std": 0.038751523245910684,
+            "sem": 0.015820243118013687,
+            "ci95_low": 0.08483481433118402,
+            "ci95_high": 0.14685016735379766
+          },
+          "over_abstention_rate": {
+            "mean": 0.19555555555555557,
+            "std": 0.033377748187588596,
+            "sem": 0.013626408637116347,
+            "ci95_low": 0.16884779462680752,
+            "ci95_high": 0.2222633164843036
+          },
+          "unsupported_claim_rate": {
+            "mean": 0.1806887901790688,
+            "std": 0.018564123019250846,
+            "sem": 0.007578771486570005,
+            "ci95_low": 0.1658343980653916,
+            "ci95_high": 0.195543182292746
+          },
+          "correct_supported_answer_rate": {
+            "mean": 0.08276385725132877,
+            "std": 0.036917982630655176,
+            "sem": 0.015071703296339565,
+            "ci95_low": 0.053223318790503224,
+            "ci95_high": 0.11230439571215432
+          },
+          "closure_recall": {
+            "mean": 0.3333333333333333,
+            "std": 0.07155417527999328,
+            "sem": 0.029211869733608866,
+            "ci95_low": 0.2760780686554599,
+            "ci95_high": 0.3905885980112067
+          },
+          "clarification_trigger_accuracy": {
+            "mean": 0.9666666666666667,
+            "std": 0.03011090610836324,
+            "sem": 0.012292725943057184,
+            "ci95_low": 0.9425729238182746,
+            "ci95_high": 0.9907604095150587
+          },
+          "freshness_detection_accuracy": {
+            "mean": 0.9973958333333334,
+            "std": 0.00637887953849786,
+            "sem": 0.002604166666666667,
+            "ci95_low": 0.9922916666666667,
+            "ci95_high": 1.0025
+          },
+          "cost_adjusted_utility": {
+            "mean": -0.3219568175948954,
+            "std": 0.01668342258114014,
+            "sem": 0.006810978747836672,
+            "ci95_low": -0.3353063359406553,
+            "ci95_high": -0.30860729924913555
+          },
+          "train_cv_score": {
+            "mean": 0.7034927866362946,
+            "std": 0.023159316371387483,
+            "sem": 0.009454751316930696,
+            "ci95_low": 0.6849614740551104,
+            "ci95_high": 0.7220240992174787
+          }
+        },
+        "per_seed": [
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 0,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 3.0
+            },
+            "train_cv_score": 0.6765375854214123,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed0_report.json",
+            "action_accuracy": 0.6947608200455581,
+            "false_answer_rate": 0.15384615384615385,
+            "over_abstention_rate": 0.22666666666666666,
+            "unsupported_claim_rate": 0.15927545284197375,
+            "correct_supported_answer_rate": 0.14123006833712984,
+            "closure_recall": 0.41333333333333333,
+            "clarification_trigger_accuracy": 0.96,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.29913763880928196
+          },
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 1,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "kernel",
+            "selected_params": {
+              "family": "kernel",
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "train_cv_score": 0.7334851936218679,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed1_report.json",
+            "action_accuracy": 0.6902050113895216,
+            "false_answer_rate": 0.06868131868131869,
+            "over_abstention_rate": 0.24,
+            "unsupported_claim_rate": 0.1670902160101652,
+            "correct_supported_answer_rate": 0.05922551252847381,
+            "closure_recall": 0.26666666666666666,
+            "clarification_trigger_accuracy": 0.9866666666666667,
+            "freshness_detection_accuracy": 0.984375,
+            "cost_adjusted_utility": -0.30520592554744913
+          },
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 2,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 10.0
+            },
+            "train_cv_score": 0.7198177676537585,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed2_report.json",
+            "action_accuracy": 0.6810933940774487,
+            "false_answer_rate": 0.15384615384615385,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.1658322903629537,
+            "correct_supported_answer_rate": 0.0979498861047836,
+            "closure_recall": 0.37333333333333335,
+            "clarification_trigger_accuracy": 0.92,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.334174599711002
+          },
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 3,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 3.0
+            },
+            "train_cv_score": 0.6970387243735763,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed3_report.json",
+            "action_accuracy": 0.715261958997722,
+            "false_answer_rate": 0.12637362637362637,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.1962062833432128,
+            "correct_supported_answer_rate": 0.07972665148063782,
+            "closure_recall": 0.3466666666666667,
+            "clarification_trigger_accuracy": 0.9866666666666667,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.34013508239603
+          },
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 4,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 10.0
+            },
+            "train_cv_score": 0.715261958997722,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed4_report.json",
+            "action_accuracy": 0.6993166287015945,
+            "false_answer_rate": 0.06868131868131869,
+            "over_abstention_rate": 0.14666666666666667,
+            "unsupported_claim_rate": 0.2016179215930305,
+            "correct_supported_answer_rate": 0.03189066059225513,
+            "closure_recall": 0.22666666666666666,
+            "clarification_trigger_accuracy": 1.0,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3206884571543715
+          },
+          {
+            "dataset": "real-boundary",
+            "objective": "accuracy",
+            "seed": 42,
+            "n_train": 439,
+            "n_test": 439,
+            "selected_family": "logistic",
+            "selected_params": {
+              "family": "logistic",
+              "C": 10.0
+            },
+            "train_cv_score": 0.6788154897494305,
+            "report": "data/results/multiseed/real_boundary/credal_accuracy_seed42_report.json",
+            "action_accuracy": 0.7175398633257403,
+            "false_answer_rate": 0.12362637362637363,
+            "over_abstention_rate": 0.18666666666666668,
+            "unsupported_claim_rate": 0.19411057692307693,
+            "correct_supported_answer_rate": 0.08656036446469248,
+            "closure_recall": 0.37333333333333335,
+            "clarification_trigger_accuracy": 0.9466666666666667,
+            "freshness_detection_accuracy": 1.0,
+            "cost_adjusted_utility": -0.3323992019512378
+          }
+        ]
+      }
+    }
+  }
+}

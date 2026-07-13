@@ -1,6 +1,6 @@
 """Run the OESC-RAG pipeline (full version) over the benchmark and save results.
 
-Supports both the rule-based and the learned classifier via --controller.
+Supports rule-based, learned, and credal controllers via --controller.
 """
 
 from __future__ import annotations
@@ -53,13 +53,13 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument(
         "--controller",
-        choices=["rule", "learned"],
+        choices=["rule", "learned", "credal"],
         default=None,
         help="Override the controller.type in the config",
     )
     parser.add_argument(
         "--learned-backend",
-        choices=["logistic", "xgboost"],
+        choices=["logistic"],
         default="logistic",
         help="Backend to load when --controller=learned",
     )

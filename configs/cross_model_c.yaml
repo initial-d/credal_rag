@@ -1,18 +1,18 @@
 models:
-  decomposer: qwen-3.5-35b-a3b
-  query_rewriter: qwen-3.5-35b-a3b
-  answer_generator: qwen-3.5-35b-a3b
-  claim_extractor: qwen-3.5-35b-a3b
-  claim_verifier: qwen-3.5-35b-a3b
-  intent_analyzer: qwen-3.5-35b-a3b
-  cross_answer_check: qwen-3.5-35b-a3b
-  need_coverage: qwen-3.5-35b-a3b
-  gap_query_gen: qwen-3.5-35b-a3b
-  clarification: qwen-3.5-35b-a3b
-  conflict_report: qwen-3.5-35b-a3b
-  abstention: qwen-3.5-35b-a3b
-  underspecified_injector: qwen-3.5-35b-a3b
-  outdated_injector: qwen-3.5-35b-a3b
+  decomposer: cross-model-c
+  query_rewriter: cross-model-c
+  answer_generator: cross-model-c
+  claim_extractor: cross-model-c
+  claim_verifier: cross-model-c
+  intent_analyzer: cross-model-c
+  cross_answer_check: cross-model-c
+  need_coverage: cross-model-c
+  gap_query_gen: cross-model-c
+  clarification: cross-model-c
+  conflict_report: cross-model-c
+  abstention: cross-model-c
+  underspecified_injector: cross-model-c
+  outdated_injector: cross-model-c
 
 api:
   base_url: https://api.example.com/v1
@@ -66,7 +66,7 @@ embedding:
   model: all-MiniLM-L6-v2
 
 learned_classifier:
-  backends: [logistic, xgboost]
+  backends: [logistic]
   cv_folds: 5
   random_state: 42
   models_dir: data/models

@@ -3,7 +3,7 @@
 The Direct-LLM baseline was originally stored with empty `claims` and
 `verifications` (it's a single-call answer-only baseline), which made its
 UCR=0 by construction -- an artifact that distorts the Utility / Pareto
-narrative in the paper.
+narrative in the evaluation report.
 
 This script:
   1. Loads direct_llm_results.json + benchmark.
@@ -121,8 +121,8 @@ def main() -> None:
         cfg = yaml.safe_load(f)
     api = cfg.get("api", {})
     models = cfg.get("models", {})
-    extract_model = models.get("claim_extractor", "deepseek-v3")
-    verify_model = models.get("claim_verifier", "deepseek-v3")
+    extract_model = models.get("claim_extractor", "default-chat-model")
+    verify_model = models.get("claim_verifier", "default-chat-model")
 
     client = LLMClient(
         config=LLMConfig(

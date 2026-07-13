@@ -1,0 +1,123 @@
+{
+  "n_reports": 6,
+  "reports": [
+    "data/results/multiseed/real/credal_closure_seed0_report.json",
+    "data/results/multiseed/real/credal_closure_seed1_report.json",
+    "data/results/multiseed/real/credal_closure_seed2_report.json",
+    "data/results/multiseed/real/credal_closure_seed3_report.json",
+    "data/results/multiseed/real/credal_closure_seed42_report.json",
+    "data/results/multiseed/real/credal_closure_seed4_report.json"
+  ],
+  "headline": {
+    "action_accuracy": {
+      "mean": 0.5372057706909643,
+      "std": 0.014364650844151814
+    },
+    "false_answer_rate": {
+      "mean": 0.09432234432234432,
+      "std": 0.013421297407004585
+    },
+    "over_abstention_rate": {
+      "mean": 0.19111111111111112,
+      "std": 0.02754121490636386
+    },
+    "closure_recall": {
+      "mean": 0.2222222222222222,
+      "std": 0.07667149743234782
+    },
+    "clarification_trigger_accuracy": {
+      "mean": 0.031111111111111114,
+      "std": 0.03544427028867002
+    },
+    "cost_adjusted_utility": {
+      "mean": -0.3499765344004892,
+      "std": 0.016090803293121677
+    }
+  },
+  "per_state": {
+    "conflicting": {
+      "precision": {
+        "mean": 0.583455277507998,
+        "std": 0.03027914313593572
+      },
+      "recall": {
+        "mean": 0.6666666666666667,
+        "std": 0.06746192341692542
+      },
+      "f1": {
+        "mean": 0.6214052010183442,
+        "std": 0.04252794158566237
+      }
+    },
+    "missing": {
+      "precision": {
+        "mean": 0.3439485918247276,
+        "std": 0.019146076201778155
+      },
+      "recall": {
+        "mean": 0.6577777777777778,
+        "std": 0.06002468627958804
+      },
+      "f1": {
+        "mean": 0.45092629449314575,
+        "std": 0.023737726118845406
+      }
+    },
+    "outdated": {
+      "precision": {
+        "mean": 0.9899732108687332,
+        "std": 0.01810175824402474
+      },
+      "recall": {
+        "mean": 0.9895833333333334,
+        "std": 0.02551551815399144
+      },
+      "f1": {
+        "mean": 0.989514872356766,
+        "std": 0.013895990940465815
+      }
+    },
+    "sufficient": {
+      "precision": {
+        "mean": 0.3196652513083835,
+        "std": 0.05697648823508428
+      },
+      "recall": {
+        "mean": 0.2222222222222222,
+        "std": 0.07667149743234782
+      },
+      "f1": {
+        "mean": 0.2602427030097687,
+        "std": 0.0718738294483023
+      }
+    },
+    "unanswerable": {
+      "precision": {
+        "mean": 0.6306799136344663,
+        "std": 0.020891598091299767
+      },
+      "recall": {
+        "mean": 0.7222222222222222,
+        "std": 0.058067648926505094
+      },
+      "f1": {
+        "mean": 0.6727946798242032,
+        "std": 0.035090927325161135
+      }
+    },
+    "underspecified": {
+      "precision": {
+        "mean": 0.34305555555555556,
+        "std": 0.3496195021681375
+      },
+      "recall": {
+        "mean": 0.031111111111111114,
+        "std": 0.03544427028867002
+      },
+      "f1": {
+        "mean": 0.051475731880343815,
+        "std": 0.053774737729731875
+      }
+    }
+  }
+}

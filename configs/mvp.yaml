@@ -1,9 +1,9 @@
 models:
-  decomposer: deepseek-v3
-  query_rewriter: deepseek-v3
-  answer_generator: deepseek-v3
-  claim_extractor: deepseek-v3
-  claim_verifier: deepseek-v3
+  decomposer: default-chat-model
+  query_rewriter: default-chat-model
+  answer_generator: default-chat-model
+  claim_extractor: default-chat-model
+  claim_verifier: default-chat-model
 
 api:
   base_url: https://api.example.com/v1

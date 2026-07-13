@@ -150,7 +150,7 @@ def main() -> None:
     ytr = np.array([label_idx[gold_state[sid]] for sid in train])
     learned_test = {}
     learned_report = {}
-    for backend in ("logistic", "xgboost"):
+    for backend in ("logistic",):
         clf = LearnedClassifier(backend=backend)
         try:
             clf.fit(Xtr, ytr)
@@ -199,13 +199,13 @@ def main() -> None:
     rng = np.random.default_rng(args.seed)
     n_test = len(test_list)
     boot_idx = rng.integers(0, n_test, size=(10000, n_test))
-    sig = {"bootstrap_ci95": {}, "mcnemar_vs_oesc_learned_xgboost": {}}
+    sig = {"bootstrap_ci95": {}, "mcnemar_vs_oesc_learned_logistic": {}}
     for m, v in corr.items():
         means = v[boot_idx].mean(axis=1)
         lo, hi = np.percentile(means, [2.5, 97.5])
         sig["bootstrap_ci95"][m] = [round(float(v.mean()), 4), round(float(lo), 4), round(float(hi), 4)]
 
-    ref_key = "oesc-learned-xgboost (retrained)"
+    ref_key = "oesc-learned-logistic (retrained)"
     if ref_key in corr:
         try:
             from scipy.stats import binomtest
@@ -227,7 +227,7 @@ def main() -> None:
                 continue
             bb = int(np.sum((a == 1) & (v == 0)))
             cc = int(np.sum((a == 0) & (v == 1)))
-            sig["mcnemar_vs_oesc_learned_xgboost"][m] = {
+            sig["mcnemar_vs_oesc_learned_logistic"][m] = {
                 "ref_only_correct": bb,
                 "other_only_correct": cc,
                 "p_value": round(_mcp(bb, cc), 5),
@@ -259,9 +259,9 @@ def main() -> None:
     print("\n=== TEST-split ActionAcc (held-out, fair) ===")
     for k, v in sorted(report["test_action_acc"].items(), key=lambda kv: -(kv[1] if isinstance(kv[1], float) else -1)):
         print(f"  {k:42s} {v}")
-    print("\n=== Bootstrap 95% CI (ActionAcc) & McNemar vs oesc-learned-xgboost ===")
+    print("\n=== Bootstrap 95% CI (ActionAcc) & McNemar vs oesc-learned-logistic ===")
     for m, (mean, lo, hi) in sorted(sig["bootstrap_ci95"].items(), key=lambda x: -x[1][0]):
-        mc = sig["mcnemar_vs_oesc_learned_xgboost"].get(m)
+        mc = sig["mcnemar_vs_oesc_learned_logistic"].get(m)
         ptxt = f"  McNemar p={mc['p_value']}" if mc else "  (reference)"
         print(f"  {m:42s} {mean:.4f} [{lo:.4f}, {hi:.4f}]{ptxt}")
     print(f"\nbest thresholds (train-fit): {report['best_thresholds']}")

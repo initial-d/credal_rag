@@ -20,6 +20,7 @@ from ..types import (
     InformationNeed,
     StateFeatures,
 )
+from .boundary_auditor import criterion_ambiguity_score, strict_sufficiency_score
 
 
 def _max_support_per_claim(
@@ -109,7 +110,7 @@ def _need_coverage_llm(
     claims: list[Claim],
     sup_per_claim: dict[str, float],
     client,
-    model: str = "deepseek-v3",
+    model: str = "default-chat-model",
     threshold: float = 0.5,
 ) -> float:
     """LLM-based need-claim coverage assessment."""
@@ -176,7 +177,7 @@ def _critical_need_recall_llm(
     needs: list[InformationNeed],
     evidence_docs: list[EvidenceDoc],
     client,
-    model: str = "deepseek-v3",
+    model: str = "default-chat-model",
     max_chunks: int = 10,
     max_chars_per_chunk: int = 600,
 ) -> float:
@@ -390,7 +391,7 @@ def extract_features(
     freshness: float = 1.0,
     cross_answer_conflict: float = 0.0,
     client=None,
-    model: str = "deepseek-v3",
+    model: str = "default-chat-model",
     ablation: Optional[dict] = None,
     question: str = "",
     evidence_docs: Optional[list[EvidenceDoc]] = None,
@@ -462,6 +463,21 @@ def extract_features(
     else:
         cnr = _critical_need_recall_llm(question, needs, evidence_docs, client, model)
 
+    boundary_docs = evidence_docs or []
+    criterion_amb = 0.0 if abl.get("no_intent_ambiguity") else criterion_ambiguity_score(
+        question,
+        boundary_docs,
+        answers,
+        verifications,
+    )
+    strict_suff = strict_sufficiency_score(
+        question,
+        needs,
+        boundary_docs,
+        answers,
+        verifications,
+    )
+
     return StateFeatures(
         need_coverage=need_cov,
         answer_support=ans_sup,
@@ -472,4 +488,6 @@ def extract_features(
         intent_ambiguity=ia,
         freshness=fr,
         critical_need_recall=cnr,
+        criterion_ambiguity=criterion_amb,
+        strict_sufficiency=strict_suff,
     )

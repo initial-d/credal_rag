@@ -33,7 +33,7 @@ Question: {question}
 def decompose_needs(
     client: LLMClient,
     question: str,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
 ) -> list[InformationNeed]:
     try:
         data = client.chat_json(

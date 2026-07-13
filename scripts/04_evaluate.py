@@ -112,16 +112,23 @@ def main() -> None:
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
     parser.add_argument("--results-dir", default="data/results")
     parser.add_argument("--out", default="data/results/evaluation_report_full.json")
+    parser.add_argument("--ids-file", default=None, help="Optional JSON file with train_ids/test_ids for held-out evaluation.")
+    parser.add_argument("--ids-key", default="test_ids", help="Key inside --ids-file to evaluate, default: test_ids.")
     args = parser.parse_args()
 
     samples = load_benchmark(args.benchmark)
     gold = {s.id: s for s in samples}
+    eval_ids = None
+    if args.ids_file:
+        with open(args.ids_file, "r", encoding="utf-8") as f:
+            split = json.load(f)
+        eval_ids = set(split[args.ids_key])
+        gold = {sid: g for sid, g in gold.items() if sid in eval_ids}
 
     results_dir = Path(args.results_dir)
     files = {
         "oesc-rule": results_dir / "oesc_full_rule.json",
-        "oesc-learned": results_dir / "oesc_full_learned.json",
-        "oesc-hybrid": results_dir / "oesc_full_hybrid.json",
+        "oesc-credal": results_dir / "oesc_full_credal.json",
         "vanilla": results_dir / "vanilla_results.json",
         "self-consistency": results_dir / "self_consistency_results.json",
         "verifier-only": results_dir / "verifier_only_results.json",
@@ -177,7 +184,7 @@ def main() -> None:
     print(f"\nFull report -> {out_path}")
 
     # Per-state breakdown for each OESC variant
-    for oesc_key in ("oesc-rule", "oesc-learned", "oesc-hybrid"):
+    for oesc_key in ("oesc-rule", "oesc-credal"):
         if oesc_key not in report:
             continue
         print(f"\n{oesc_key} per-state F1:")

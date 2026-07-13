@@ -77,7 +77,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default="data/results/oesc_full_hybrid.json")
     ap.add_argument("--benchmark", default="data/benchmark/samples_full.json")
-    ap.add_argument("--model-path", default="data/models/learned_classifier_xgboost.pkl")
+    ap.add_argument("--model-path", default="data/models/state_classifier_logistic.pkl")
     ap.add_argument("--out", default="data/results/ablation_no_ccrit.json")
     ap.add_argument("--report", default="data/results/ablation_no_ccrit_report.json")
     args = ap.parse_args()

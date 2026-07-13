@@ -1,4 +1,4 @@
-"""Train the learned state classifier (LogisticRegression + XGBoost) with 5-fold CV.
+"""Train the learned state classifier (LogisticRegression) with 5-fold CV.
 
 Input: benchmark samples + pipeline results (to get feature vectors).
 Output: trained model pickle + CV classification report.

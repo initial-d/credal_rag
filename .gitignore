@@ -1,7 +1,7 @@
 # ---- Secrets (NEVER commit) ----
 get_*api_results.py
 get_api_results.py
-configs/cross_gemini.yaml
+configs/*private*.yaml
 *.key
 .env
 
@@ -10,8 +10,12 @@ configs/cross_gemini.yaml
 
 # ---- Paper & project notes (excluded by request) ----
 paper/
+openreview_package/
+paper_noncompile_archive/
 Claude.md
 CLAUDE.md
+*.docx
+*.zip
 
 # ---- LLM cache & raw datasets (large, reproducible) ----
 data/cache/
@@ -28,8 +32,19 @@ venv/
 # ---- Scratch / logs ----
 tmp/
 *.log
+data/models/credal_*.pkl
+data/models/explore_*.pkl
+data/models/multiseed/
+data/models/real/credal_*.pkl
+data/models/real/explore_*.pkl
+data/results/tmp_*
+data/results/explore_*
+data/results/multiseed/
+data/results/real/tmp_*
+data/results/real/explore_*
 
 # ---- LaTeX build artifacts ----
+*.pdf
 *.aux
 *.bbl
 *.blg

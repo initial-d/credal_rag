@@ -331,21 +331,21 @@ def _build_for_state(
         if client is None:
             raise ValueError("LLMClient required for 'conflicting' state")
         return _build_conflicting(
-            record, sid, client, models.get("claim_extractor", "deepseek-v3")
+            record, sid, client, models.get("claim_extractor", "default-chat-model")
         )
     if state == "underspecified":
         if client is None:
             raise ValueError("LLMClient required for 'underspecified' state")
         return _build_underspecified(
             record, sid, client,
-            models.get("underspecified_injector", "deepseek-v3"),
+            models.get("underspecified_injector", "default-chat-model"),
         )
     if state == "outdated":
         if client is None:
             raise ValueError("LLMClient required for 'outdated' state")
         return _build_outdated(
             record, sid, client,
-            models.get("outdated_injector", "deepseek-v3"),
+            models.get("outdated_injector", "default-chat-model"),
         )
     raise ValueError(f"unknown state: {state}")
 

@@ -1,5 +1,4 @@
-"""Evaluate the cross-source Qwen-backbone OESC-rule run and compare against
-the deepseek-v3 OESC-rule run on the same benchmark.
+"""Evaluate a cross-source OESC-rule run against the main OESC-rule run.
 
 Produces a small report at data/results/cross_source_report.json with the
 key metrics and per-state F1 for both backbones, plus the deltas.
@@ -98,23 +97,23 @@ def _load_results(path: Path) -> list[PipelineResult]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
-    parser.add_argument("--deepseek", default="data/results/oesc_full_rule.json")
-    parser.add_argument("--qwen", default="data/results/cross_qwen35b_rule.json")
+    parser.add_argument("--main", default="data/results/oesc_full_rule.json")
+    parser.add_argument("--cross", default="data/results/cross_model_d_rule.json")
     parser.add_argument("--out", default="data/results/cross_source_report.json")
     args = parser.parse_args()
 
     samples = load_benchmark(args.benchmark)
     gold = {s.id: s for s in samples}
 
-    ds_results = [r for r in _load_results(Path(args.deepseek)) if r.sample_id in gold]
-    qw_results = [r for r in _load_results(Path(args.qwen)) if r.sample_id in gold]
-    common_ids = {r.sample_id for r in ds_results} & {r.sample_id for r in qw_results}
-    ds_results = [r for r in ds_results if r.sample_id in common_ids]
-    qw_results = [r for r in qw_results if r.sample_id in common_ids]
-    print(f"deepseek: {len(ds_results)} | qwen: {len(qw_results)} | common: {len(common_ids)}")
+    main_results = [r for r in _load_results(Path(args.main)) if r.sample_id in gold]
+    cross_results = [r for r in _load_results(Path(args.cross)) if r.sample_id in gold]
+    common_ids = {r.sample_id for r in main_results} & {r.sample_id for r in cross_results}
+    main_results = [r for r in main_results if r.sample_id in common_ids]
+    cross_results = [r for r in cross_results if r.sample_id in common_ids]
+    print(f"main: {len(main_results)} | cross: {len(cross_results)} | common: {len(common_ids)}")
 
-    ds_summary = summarize(ds_results, gold)
-    qw_summary = summarize(qw_results, gold)
+    main_summary = summarize(main_results, gold)
+    cross_summary = summarize(cross_results, gold)
 
     keys = [
         "action_accuracy", "state_accuracy",
@@ -124,25 +123,25 @@ def main() -> None:
         "cost_adjusted_utility",
     ]
     print("\n=== Cross-source comparison (rule controller) ===")
-    print(f"{'Metric':<35} {'deepseek-v3':>13} {'qwen-3.5-35b-a3b':>14} {'delta':>10}")
+    print(f"{'Metric':<35} {'default-chat-model':>13} {'cross-model-d':>14} {'delta':>10}")
     for k in keys:
-        d = float(ds_summary.get(k, 0.0))
-        q = float(qw_summary.get(k, 0.0))
+        d = float(main_summary.get(k, 0.0))
+        q = float(cross_summary.get(k, 0.0))
         print(f"{k:<35} {d:>13.3f} {q:>14.3f} {(q-d):>+10.3f}")
 
     print("\n=== Per-state F1 ===")
-    states = sorted(ds_summary["per_class_state"].keys())
-    print(f"{'state':<16} {'deepseek-v3':>13} {'qwen-3.5-35b-a3b':>14} {'delta':>10}")
+    states = sorted(main_summary["per_class_state"].keys())
+    print(f"{'state':<16} {'default-chat-model':>13} {'cross-model-d':>14} {'delta':>10}")
     for s in states:
-        d = float(ds_summary["per_class_state"][s]["f1"])
-        q = float(qw_summary["per_class_state"].get(s, {}).get("f1", 0.0))
+        d = float(main_summary["per_class_state"][s]["f1"])
+        q = float(cross_summary["per_class_state"].get(s, {}).get("f1", 0.0))
         print(f"{s:<16} {d:>13.3f} {q:>14.3f} {(q-d):>+10.3f}")
 
     report = {
         "common_samples": sorted(common_ids),
         "n": len(common_ids),
-        "deepseek": ds_summary,
-        "qwen": qw_summary,
+        "main": main_summary,
+        "cross": cross_summary,
     }
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

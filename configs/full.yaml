@@ -1,19 +1,19 @@
 models:
-  decomposer: deepseek-v3
-  query_rewriter: deepseek-v3
-  answer_generator: deepseek-v3
-  claim_extractor: deepseek-v3
-  claim_verifier: deepseek-v3
-  intent_analyzer: deepseek-v3
-  cross_answer_check: deepseek-v3
-  need_coverage: deepseek-v3
-  gap_query_gen: deepseek-v3
-  clarification: deepseek-v3
-  conflict_report: deepseek-v3
-  abstention: deepseek-v3
-  underspecified_injector: deepseek-v3
-  outdated_injector: deepseek-v3
-  volatility_scorer: deepseek-v3
+  decomposer: default-chat-model
+  query_rewriter: default-chat-model
+  answer_generator: default-chat-model
+  claim_extractor: default-chat-model
+  claim_verifier: default-chat-model
+  intent_analyzer: default-chat-model
+  cross_answer_check: default-chat-model
+  need_coverage: default-chat-model
+  gap_query_gen: default-chat-model
+  clarification: default-chat-model
+  conflict_report: default-chat-model
+  abstention: default-chat-model
+  underspecified_injector: default-chat-model
+  outdated_injector: default-chat-model
+  volatility_scorer: default-chat-model
 
 api:
   base_url: https://api.example.com/v1
@@ -29,7 +29,17 @@ pipeline:
   max_evidence_docs_for_verification: 10
 
 controller:
-  type: rule              # one of: rule | learned
+  type: credal            # one of: rule | learned | credal
+
+credal_controller:
+  # Credal-OESC maps the evidence signature to a finitely generated credal set
+  # over evidence states. Diameter expansion acts as a knowledge-shift alarm.
+  ratio_limit: 1.35
+  center_shift_limit: 0.25
+  stable_diameter: 0.34
+  accept_lower: 0.22
+  alarm_upper: 0.45
+  memory_path: data/models/credal_calibrator.pkl
 
 loop:
   max_rounds: 3
@@ -74,7 +84,7 @@ embedding:
   model: all-MiniLM-L6-v2
 
 learned_classifier:
-  backends: [logistic, xgboost]
+  backends: [logistic]
   cv_folds: 5
   random_state: 42
   models_dir: data/models

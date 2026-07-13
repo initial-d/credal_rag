@@ -1,18 +1,18 @@
 models:
-  decomposer: volcengine/doubao-seed-1-8
-  query_rewriter: volcengine/doubao-seed-1-8
-  answer_generator: volcengine/doubao-seed-1-8
-  claim_extractor: volcengine/doubao-seed-1-8
-  claim_verifier: volcengine/doubao-seed-1-8
-  intent_analyzer: volcengine/doubao-seed-1-8
-  cross_answer_check: volcengine/doubao-seed-1-8
-  need_coverage: volcengine/doubao-seed-1-8
-  gap_query_gen: volcengine/doubao-seed-1-8
-  clarification: volcengine/doubao-seed-1-8
-  conflict_report: volcengine/doubao-seed-1-8
-  abstention: volcengine/doubao-seed-1-8
-  underspecified_injector: volcengine/doubao-seed-1-8
-  outdated_injector: volcengine/doubao-seed-1-8
+  decomposer: cross-model-d
+  query_rewriter: cross-model-d
+  answer_generator: cross-model-d
+  claim_extractor: cross-model-d
+  claim_verifier: cross-model-d
+  intent_analyzer: cross-model-d
+  cross_answer_check: cross-model-d
+  need_coverage: cross-model-d
+  gap_query_gen: cross-model-d
+  clarification: cross-model-d
+  conflict_report: cross-model-d
+  abstention: cross-model-d
+  underspecified_injector: cross-model-d
+  outdated_injector: cross-model-d
 
 api:
   base_url: https://api.example.com/v1
@@ -66,7 +66,7 @@ embedding:
   model: all-MiniLM-L6-v2
 
 learned_classifier:
-  backends: [logistic, xgboost]
+  backends: [logistic]
   cv_folds: 5
   random_state: 42
   models_dir: data/models

@@ -1,18 +1,18 @@
 models:
-  decomposer: microsoft/openai/gpt-5-nano
-  query_rewriter: microsoft/openai/gpt-5-nano
-  answer_generator: microsoft/openai/gpt-5-nano
-  claim_extractor: microsoft/openai/gpt-5-nano
-  claim_verifier: microsoft/openai/gpt-5-nano
-  intent_analyzer: microsoft/openai/gpt-5-nano
-  cross_answer_check: microsoft/openai/gpt-5-nano
-  need_coverage: microsoft/openai/gpt-5-nano
-  gap_query_gen: microsoft/openai/gpt-5-nano
-  clarification: microsoft/openai/gpt-5-nano
-  conflict_report: microsoft/openai/gpt-5-nano
-  abstention: microsoft/openai/gpt-5-nano
-  underspecified_injector: microsoft/openai/gpt-5-nano
-  outdated_injector: microsoft/openai/gpt-5-nano
+  decomposer: cross-model-b
+  query_rewriter: cross-model-b
+  answer_generator: cross-model-b
+  claim_extractor: cross-model-b
+  claim_verifier: cross-model-b
+  intent_analyzer: cross-model-b
+  cross_answer_check: cross-model-b
+  need_coverage: cross-model-b
+  gap_query_gen: cross-model-b
+  clarification: cross-model-b
+  conflict_report: cross-model-b
+  abstention: cross-model-b
+  underspecified_injector: cross-model-b
+  outdated_injector: cross-model-b
 
 api:
   base_url: https://api.example.com/v1
@@ -66,7 +66,7 @@ embedding:
   model: all-MiniLM-L6-v2
 
 learned_classifier:
-  backends: [logistic, xgboost]
+  backends: [logistic]
   cv_folds: 5
   random_state: 42
   models_dir: data/models

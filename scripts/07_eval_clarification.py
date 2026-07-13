@@ -76,7 +76,7 @@ def main() -> None:
 
     results = _load_results(args.results)
     client = make_client(cache_dir="data/cache/llm", config_path=args.config)
-    judge_model = cfg["models"].get("clarification", "deepseek-v3")
+    judge_model = cfg["models"].get("clarification", "default-chat-model")
 
     underspecified = [
         r for r in results

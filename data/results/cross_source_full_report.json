@@ -1,12 +1,12 @@
 {
   "n_samples": {
-    "deepseek-v3": 240,
-    "qwen-3.5-35b-a3b": 240,
-    "gpt-5-nano": 240,
-    "gemini-3-flash-preview": 240
+    "default-chat-model": 240,
+    "cross-model-d": 240,
+    "cross-model-b": 240,
+    "cross-model-e": 240
   },
   "summaries": {
-    "deepseek-v3": {
+    "default-chat-model": {
       "n": 240,
       "action_accuracy": 0.55,
       "state_accuracy": 0.55,
@@ -197,7 +197,7 @@
         }
       }
     },
-    "qwen-3.5-35b-a3b": {
+    "cross-model-d": {
       "n": 240,
       "action_accuracy": 0.4041666666666667,
       "state_accuracy": 0.4041666666666667,
@@ -388,7 +388,7 @@
         }
       }
     },
-    "gpt-5-nano": {
+    "cross-model-b": {
       "n": 240,
       "action_accuracy": 0.16666666666666666,
       "state_accuracy": 0.16666666666666666,
@@ -579,7 +579,7 @@
         }
       }
     },
-    "gemini-3-flash-preview": {
+    "cross-model-e": {
       "n": 240,
       "action_accuracy": 0.39166666666666666,
       "state_accuracy": 0.39166666666666666,

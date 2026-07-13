@@ -8,7 +8,7 @@ each target state.
 
 This isolates the classifier from the feature extractor: does the LLM
 do better, the same, or worse than a hand-tuned rule tree / 100-tree
-XGBoost when both see the same features?
+the structured controller when both see the same features?
 """
 
 from __future__ import annotations

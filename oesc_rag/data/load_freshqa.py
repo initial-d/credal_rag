@@ -20,7 +20,7 @@ thing that defines the state) is external -- only the surface phrasing of the
 chunk is templated, exactly as in the AmbigQA loader. We never invent an
 answer or a date.
 
-Two freshness encodings (see paper, external-validity section):
+Two freshness encodings used for external-validity checks:
   * ``freshness_score=0.5`` (default) -- neutral; the deployed
     ``doc_freshness`` then *derives* freshness from the real ``timestamp``
     year. Same contract as the ConflictQA/AmbigQA loaders.

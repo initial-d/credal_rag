@@ -6,7 +6,7 @@ disambiguated (question, answer) pairs, one per latent interpretation.
 
 This is an external, human-assigned ambiguity label -- the opposite of our
 synthetic ``inject_underspecified`` rewrite. We reuse it as a circularity
-check: does \oesc{}'s intent-ambiguity feature fire on *real* ambiguous
+check: does OESC's intent-ambiguity feature fire on *real* ambiguous
 questions, and is the state read as ``underspecified`` (multiple defensible
 answers under different criteria) rather than ``conflicting`` (contradictory
 claims)?

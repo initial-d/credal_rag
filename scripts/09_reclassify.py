@@ -1,4 +1,4 @@
-"""Re-classify pipeline results with updated rule + learned classifiers.
+"""Re-classify pipeline results with updated rule, learned, or credal controllers.
 
 Reads a pipeline result file, rewrites predicted_state and predicted_action
 using the specified controller, writes back in place.
@@ -10,6 +10,8 @@ Usage:
         --results data/results/oesc_full_learned.json --controller learned
     PYTHONUTF8=1 python scripts/09_reclassify.py \
         --results data/results/oesc_full_hybrid.json --controller hybrid
+    PYTHONUTF8=1 python scripts/09_reclassify.py \
+        --results data/results/oesc_full_rule.json --controller credal
 """
 
 from __future__ import annotations
@@ -24,13 +26,14 @@ sys.path.insert(0, str(ROOT))
 
 from oesc_rag.controller.rule_classifier import classify_state  # noqa: E402
 from oesc_rag.controller.learned_classifier import LearnedClassifier  # noqa: E402
+from oesc_rag.controller.credal_controller import CredalEvidenceController  # noqa: E402
 from oesc_rag.types import STATE_TO_ACTION, StateFeatures  # noqa: E402
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", required=True)
-    parser.add_argument("--controller", choices=["rule", "learned", "hybrid"], required=True)
+    parser.add_argument("--controller", choices=["rule", "learned", "hybrid", "credal"], required=True)
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
     parser.add_argument("--model-path", default="data/models/state_classifier_logistic.pkl")
     args = parser.parse_args()
@@ -47,6 +50,7 @@ def main() -> None:
     if args.controller in ("learned", "hybrid"):
         learned = LearnedClassifier()
         learned.load(args.model_path)
+    credal = CredalEvidenceController()
 
     changed = 0
     for r in data:
@@ -55,6 +59,13 @@ def main() -> None:
         sample = gold.get(sid)
         time_sensitive = sample.time_sensitive if sample else False
         num_claims = sum(len(a.get("claims", [])) for a in r.get("candidate_answers", []))
+        rounds = r.get("rounds") or []
+        cur_round_idx = rounds[-1].get("round_idx", 0) if rounds else 0
+        prev_feats = None
+        for rr in reversed(rounds[:-1]):
+            if rr.get("features"):
+                prev_feats = StateFeatures(**rr["features"])
+                break
 
         if args.controller == "rule":
             new_state = classify_state(feats, num_claims=num_claims, time_sensitive=time_sensitive)
@@ -64,6 +75,14 @@ def main() -> None:
                 new_state = "unanswerable"
             else:
                 new_state = learned.predict(feats)
+        elif args.controller == "credal":
+            new_state = credal.predict(
+                feats,
+                previous_features=prev_feats,
+                time_sensitive=time_sensitive,
+                num_claims=num_claims,
+                round_idx=cur_round_idx,
+            )
         else:  # hybrid
             # Rule override for outdated, then the learned head (with the same
             # no-claims guard the live pipeline applies before learned.predict).

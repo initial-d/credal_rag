@@ -31,11 +31,11 @@ from oesc_rag.evaluation.metrics import summarize  # noqa: E402
 
 
 BACKBONES = {
-    "deepseek-v3 (main)": "oesc_full_rule.json",
-    "doubao": "cross_doubao_rule.json",
-    "gpt5-nano": "cross_gpt5nano_rule.json",
-    "gemini": "cross_gemini_rule.json",
-    "qwen3-5b": "cross_qwen35b_rule.json",
+    "default-chat-model (main)": "oesc_full_rule.json",
+    "cross-model-a": "cross_model_a_rule.json",
+    "cross-model-b": "cross_model_b_rule.json",
+    "cross-model-e": "cross_model_e_rule.json",
+    "cross-model-d": "cross_model_d_rule.json",
 }
 
 

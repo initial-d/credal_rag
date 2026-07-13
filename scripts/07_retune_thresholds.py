@@ -1,14 +1,14 @@
-"""Re-tune rule-classifier thresholds including the 9th critical_need feature.
+"""Re-tune rule-classifier thresholds including critical-need recall.
 
 Reads pipeline result files (raw JSON from 02_run_pipeline.py), extracts
-the 9-dim feature vectors, and runs a brute-force grid search over
+the current evidence-state signature vectors, and runs a brute-force grid search over
 threshold combinations to maximise 6-way ActionAcc.
 
 Usage:
     python scripts/07_retune_thresholds.py \
-        --results data/results/cross_qwen35b_rule.json \
+        --results data/results/cross_model_d_rule.json \
         --benchmark data/benchmark/samples_full.json \
-        --out data/results/cross_qwen35b_thresholds.json
+        --out data/results/cross_model_d_thresholds.json
 """
 
 from __future__ import annotations

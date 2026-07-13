@@ -60,7 +60,7 @@ def generate_outdated_versions(
     question: str,
     gold_answer: str,
     supporting_text: str,
-    model: str = "gpt-4o-mini",
+    model: str = "default-chat-model",
 ) -> dict[str, object]:
     """Return dict with old/new paragraphs + timestamps + updated_answer + time_sensitive flag.
 

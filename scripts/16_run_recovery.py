@@ -145,7 +145,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--learned-backend",
-        choices=["logistic", "xgboost"],
+        choices=["logistic"],
         default="logistic",
     )
     parser.add_argument(

@@ -1,7 +1,7 @@
 """Rule-based open-state classifier — Full version (6 states).
 
 The default behaviour is the full priority tree (round >= 1 branch below): this
-is what the main experiment and all paper scripts use, since they call
+is what the main experiment and reporting scripts use, since they call
 ``classify_state`` without ``initial_only``. The round-0 special-casing is
 *opt-in* and only fires when ``initial_only=True`` — set exclusively by the
 recovery experiment via ``intervention.initial_only_observation``. This keeps
@@ -24,8 +24,8 @@ retrieve-fresh-source has been attempted):
       unanswerable; outdated; conflicting; underspecified; sufficient (with
       critical_need_recall check); missing fallback.
 
-This shape matches the paper claim: "Reliable RAG begins with knowing what
-to do before answering." On round 0 with restricted observation, the only
+This shape matches the controller premise: reliable RAG begins with knowing
+what to do before answering. On round 0 with restricted observation, the only
 defensible answer is "try retrieving" unless we can prove otherwise.
 """
 
@@ -61,7 +61,7 @@ def classify_state(
     """Return one of: sufficient | missing | conflicting | unanswerable | underspecified | outdated.
 
     ``initial_only`` gates the round-0 special-casing (recovery experiment only).
-    When False (the main-experiment / paper default), the full priority tree is
+    When False (the main-experiment default), the full priority tree is
     always used regardless of ``round_idx``.
     """
     t = {**DEFAULT_THRESHOLDS, **(thresholds or {})}

@@ -43,7 +43,7 @@ def generate_candidate_answer(
     question: str,
     evidence: list[EvidenceDoc],
     evidence_view_idx: int = 0,
-    model: str = "gpt-4o",
+    model: str = "default-chat-model",
     temperature: float = 0.3,
 ) -> CandidateAnswer:
     prompt = GENERATE_PROMPT.format(question=question, evidence=_format_evidence(evidence))
