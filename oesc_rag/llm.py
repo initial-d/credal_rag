@@ -177,7 +177,11 @@ def make_client(
     cache_dir: Optional[str] = "data/cache/llm",
     config_path: Optional[str] = None,
 ) -> LLMClient:
-    """Convenience factory. Reads api.base_url and api.api_key from config if provided."""
+    """Build a client without reading credentials from repository files.
+
+    The API key is accepted only from the process environment.  A config may
+    provide a non-secret base URL plus retry and timeout settings.
+    """
     cfg_api: dict[str, Any] = {}
     if config_path:
         import yaml
@@ -185,8 +189,8 @@ def make_client(
             cfg_api = yaml.safe_load(f).get("api", {})
 
     llm_config = LLMConfig(
-        api_key=cfg_api.get("api_key") or os.environ.get("OPENAI_API_KEY"),
-        base_url=cfg_api.get("base_url") or os.environ.get("OPENAI_BASE_URL"),
+        api_key=os.environ.get("OPENAI_API_KEY"),
+        base_url=os.environ.get("OPENAI_BASE_URL") or cfg_api.get("base_url"),
         max_retries=cfg_api.get("max_retries", 3),
         timeout=cfg_api.get("timeout", 60),
     )

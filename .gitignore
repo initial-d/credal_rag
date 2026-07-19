@@ -3,7 +3,12 @@ get_*api_results.py
 get_api_results.py
 configs/*private*.yaml
 *.key
+*.pem
+*.p12
 .env
+.env.*
+!.env.example
+credentials*.json
 
 # ---- Backup / error dumps ----
 *.bak
@@ -16,10 +21,14 @@ Claude.md
 CLAUDE.md
 *.docx
 *.zip
+main_body_check.txt
 
 # ---- LLM cache & raw datasets (large, reproducible) ----
 data/cache/
 data/raw/
+data/benchmark/
+data/results/
+data/models/
 
 # ---- Python ----
 __pycache__/
@@ -32,6 +41,7 @@ venv/
 # ---- Scratch / logs ----
 tmp/
 *.log
+scripts/[3-9][0-9]_*.py
 data/models/credal_*.pkl
 data/models/explore_*.pkl
 data/models/multiseed/

@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -93,7 +94,7 @@ def main() -> None:
     openai_cfg = config.get("openai", {})
     client = LLMClient(
         config=LLMConfig(
-            api_key=api_cfg.get("api_key"),
+            api_key=os.environ.get("OPENAI_API_KEY"),
             base_url=api_cfg.get("base_url"),
             max_retries=int(openai_cfg.get("max_retries", 3)),
             timeout=int(openai_cfg.get("timeout", 60)),

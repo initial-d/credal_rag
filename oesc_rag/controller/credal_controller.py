@@ -166,6 +166,117 @@ def extreme_distributions(features: StateFeatures, time_sensitive: bool = False)
     return np.vstack([alignment, disagreement, temporal, ambiguity, refinement])
 
 
+def separated_extreme_distributions(features: StateFeatures, time_sensitive: bool = False) -> np.ndarray:
+    """Build view-separated evidence experts.
+
+    Unlike ``extreme_distributions``, which mirrors the original aggregate OESC
+    signature, these experts intentionally reuse fewer features across views:
+    sufficiency, missingness, conflict, ambiguity, freshness, and exhaustion
+    each form a full posterior from a narrower diagnostic family.
+    """
+
+    c = _clamp01(features.need_coverage)
+    s = _clamp01(features.answer_support)
+    ccrit = _clamp01(features.critical_need_recall)
+    strict = _clamp01(getattr(features, "strict_sufficiency", 1.0))
+    source_conf = _clamp01(features.source_conflict)
+    ans_dis = _clamp01(features.answer_disagreement)
+    claim_dis = _clamp01(features.claim_disagreement)
+    fresh = _clamp01(features.freshness)
+    amb = max(_clamp01(features.intent_ambiguity), _clamp01(getattr(features, "criterion_ambiguity", 0.0)))
+    novelty = _clamp01(features.retrieval_novelty)
+
+    closure = (c * s * ccrit * strict) ** 0.25
+    missing = 1.0 - min(c, s, ccrit, strict)
+    conflict = max(source_conf, ans_dis, claim_dis)
+    outdated = (1.0 - fresh) if time_sensitive else 0.02 * (1.0 - fresh)
+    exhausted = (1.0 - novelty) * max(0.0, 1.0 - max(c, s))
+
+    sufficiency = _normalise(
+        {
+            "sufficient": 1.50 * closure,
+            "missing": 0.60 * (1.0 - min(c, ccrit)),
+            "conflicting": 0.05,
+            "unanswerable": 0.25 * (1.0 - s),
+            "underspecified": 0.05,
+            "outdated": 0.05,
+        }
+    )
+    missing_expert = _normalise(
+        {
+            "missing": 1.35 * missing,
+            "sufficient": 0.75 * min(c, s, ccrit),
+            "unanswerable": 0.35 * (1.0 - max(c, s)),
+            "conflicting": 0.05,
+            "underspecified": 0.05,
+            "outdated": 0.05,
+        }
+    )
+    conflict_expert = _normalise(
+        {
+            "conflicting": 1.50 * conflict,
+            "sufficient": 0.90 * closure * (1.0 - conflict),
+            "unanswerable": 0.35 * ans_dis * (1.0 - closure),
+            "missing": 0.10,
+            "underspecified": 0.10 * amb,
+            "outdated": 0.05,
+        }
+    )
+    ambiguity_expert = _normalise(
+        {
+            "underspecified": 1.50 * amb,
+            "sufficient": 0.85 * closure * (1.0 - amb),
+            "missing": 0.30 * missing,
+            "conflicting": 0.10 * conflict,
+            "unanswerable": 0.15,
+            "outdated": 0.05,
+        }
+    )
+    freshness_expert = _normalise(
+        {
+            "outdated": 1.60 * outdated,
+            "sufficient": 0.90 * closure * (fresh if time_sensitive else 0.85),
+            "missing": 0.25 * missing,
+            "conflicting": 0.05,
+            "unanswerable": 0.15,
+            "underspecified": 0.05,
+        }
+    )
+    exhaustion_expert = _normalise(
+        {
+            "unanswerable": 1.20 * exhausted + 0.40 * (1.0 - max(c, s)),
+            "missing": 0.90 * missing * max(0.15, novelty),
+            "sufficient": 0.75 * closure * (1.0 - exhausted),
+            "conflicting": 0.05,
+            "underspecified": 0.05,
+            "outdated": 0.05,
+        }
+    )
+
+    return np.vstack(
+        [
+            sufficiency,
+            missing_expert,
+            conflict_expert,
+            ambiguity_expert,
+            freshness_expert,
+            exhaustion_expert,
+        ]
+    )
+
+
+def get_extreme_distributions(
+    features: StateFeatures,
+    time_sensitive: bool = False,
+    expert_mode: str = "controller",
+) -> np.ndarray:
+    if expert_mode == "controller":
+        return extreme_distributions(features, time_sensitive=time_sensitive)
+    if expert_mode == "separated":
+        return separated_extreme_distributions(features, time_sensitive=time_sensitive)
+    raise ValueError(f"unknown credal expert_mode: {expert_mode}")
+
+
 def credal_diagnostics(
     features: StateFeatures,
     previous_features: Optional[StateFeatures] = None,
@@ -177,10 +288,11 @@ def credal_diagnostics(
     num_claims: Optional[int] = None,
     round_idx: int = 0,
     initial_only: bool = False,
+    expert_mode: str = "controller",
 ) -> CredalDiagnostics:
     """Compute credal geometry and lower/upper state probabilities."""
 
-    dists = extreme_distributions(features, time_sensitive=time_sensitive)
+    dists = get_extreme_distributions(features, time_sensitive=time_sensitive, expert_mode=expert_mode)
     pairwise = [
         _tv_distance(dists[i], dists[j])
         for i in range(len(dists))
@@ -193,7 +305,7 @@ def credal_diagnostics(
     center_shift = None
     contraction_ratio = None
     if previous_features is not None:
-        prev_dists = extreme_distributions(previous_features, time_sensitive=time_sensitive)
+        prev_dists = get_extreme_distributions(previous_features, time_sensitive=time_sensitive, expert_mode=expert_mode)
         prev_pairwise = [
             _tv_distance(prev_dists[i], prev_dists[j])
             for i in range(len(prev_dists))
@@ -253,6 +365,7 @@ class CredalEvidenceController:
         self.unanswerable_bias = float(cfg.get("unanswerable_bias", 0.0))
         self.underspecified_bias = float(cfg.get("underspecified_bias", 0.0))
         self.outdated_bias = float(cfg.get("outdated_bias", 0.0))
+        self.expert_mode = str(cfg.get("expert_mode", "controller"))
 
     def _bias(self, state: str) -> float:
         return float(
@@ -275,6 +388,7 @@ class CredalEvidenceController:
         num_claims: Optional[int] = None,
         round_idx: int = 0,
         initial_only: bool = False,
+        expert_mode: Optional[str] = None,
     ) -> CredalDiagnostics:
         return credal_diagnostics(
             features=features,
@@ -286,6 +400,7 @@ class CredalEvidenceController:
             num_claims=num_claims,
             round_idx=round_idx,
             initial_only=initial_only,
+            expert_mode=expert_mode or self.expert_mode,
         )
 
     def predict(
@@ -297,6 +412,7 @@ class CredalEvidenceController:
         num_claims: Optional[int] = None,
         round_idx: int = 0,
         initial_only: bool = False,
+        expert_mode: Optional[str] = None,
     ) -> str:
         diag = self.diagnose(
             features=features,
@@ -306,6 +422,7 @@ class CredalEvidenceController:
             num_claims=num_claims,
             round_idx=round_idx,
             initial_only=initial_only,
+            expert_mode=expert_mode,
         )
 
         if num_claims is not None and num_claims == 0:
@@ -367,6 +484,7 @@ def credal_vector(
     features: StateFeatures,
     previous_features: Optional[StateFeatures] = None,
     time_sensitive: bool = False,
+    expert_mode: str = "controller",
 ) -> list[float]:
     """Vectorize a round as observable credal geometry.
 
@@ -380,6 +498,7 @@ def credal_vector(
         features=features,
         previous_features=previous_features,
         time_sensitive=time_sensitive,
+        expert_mode=expert_mode,
     )
     return (
         features.as_vector()
@@ -448,6 +567,7 @@ class CredalMemoryController:
         num_claims: Optional[int] = None,
         round_idx: int = 0,
         initial_only: bool = False,
+        expert_mode: str = "controller",
     ) -> str:
         if num_claims is not None and num_claims == 0:
             return "missing" if (initial_only and round_idx == 0) else "unanswerable"
@@ -456,6 +576,7 @@ class CredalMemoryController:
                 features=features,
                 previous_features=previous_features,
                 time_sensitive=time_sensitive,
+                expert_mode=expert_mode,
             )
         )
 
@@ -515,6 +636,7 @@ class CredalCalibratorController:
         num_claims: Optional[int] = None,
         round_idx: int = 0,
         initial_only: bool = False,
+        expert_mode: str = "controller",
     ) -> str:
         if self.model is None:
             raise RuntimeError("Credal calibrator is empty; call load() first")
@@ -523,6 +645,7 @@ class CredalCalibratorController:
                 features=features,
                 previous_features=previous_features,
                 time_sensitive=time_sensitive,
+                expert_mode=expert_mode,
             ),
             dtype=float,
         ).reshape(1, -1)
