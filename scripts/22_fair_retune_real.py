@@ -35,6 +35,7 @@ sys.path.insert(0, str(ROOT))
 from oesc_rag.controller.rule_classifier import DEFAULT_THRESHOLDS, classify_state  # noqa: E402
 from oesc_rag.controller.learned_classifier import LearnedClassifier  # noqa: E402
 from oesc_rag.data.build_benchmark import load_benchmark  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import STATE_LABELS, STATE_TO_ACTION, StateFeatures  # noqa: E402
 
 
@@ -110,7 +111,7 @@ def main() -> None:
     gold = {s.id: s for s in samples}
     gold_state = {sid: s.gold_state for sid, s in gold.items()}
     gold_action = {sid: s.gold_action for sid, s in gold.items()}
-    tsens = {sid: bool(s.time_sensitive) for sid, s in gold.items()}
+    tsens = {sid: is_time_sensitive(s.question) for sid, s in gold.items()}
 
     # Features + num_claims from the stored OESC rule run (same features all OESC variants saw)
     rule_raw = json.load(open(rd / "oesc_full_rule.json", encoding="utf-8"))

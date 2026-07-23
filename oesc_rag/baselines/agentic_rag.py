@@ -11,10 +11,11 @@ Iterative loop (matches OESC's 3-round budget):
                 additional docs into the accumulated pool, next round.
   After max_rounds with no terminal decision -> abstain.
 
-No multi-view retrieval, no claim graph, no feature vector. This is the
-"Self-RAG / FLARE-style strong baseline" the reviewer asked for: same
-evidence pool, same backbone LLM, same round budget, same 6-action
-output space.
+No multi-view retrieval, no claim graph, no feature vector. This is a
+task-adapted Self-RAG / FLARE-style comparator with the same evidence pool,
+backbone LLM, and round ceiling. It exposes five decisions and has no dedicated
+OUTDATED / retrieve-fresh-source action, so it is not a fully interface-matched
+six-action reproduction.
 """
 
 from __future__ import annotations

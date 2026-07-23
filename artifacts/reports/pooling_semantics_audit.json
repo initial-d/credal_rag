@@ -1,0 +1,2979 @@
+{
+  "strict_no_leakage": true,
+  "temporal_alignment": "state reconstructed after each retrieval round",
+  "pool_weight_fit": "outer-training multiclass log-loss minimization over the simplex",
+  "downstream_model": "fixed StandardScaler + balanced logistic regression, C=1",
+  "representations": [
+    "uniform_linear",
+    "learned_linear",
+    "uniform_log",
+    "learned_log",
+    "selected_restricted_linear",
+    "credal_current",
+    "credal_hull",
+    "generator_list",
+    "hull_vertices"
+  ],
+  "runs": [
+    {
+      "backbone": "DeepSeek-V3.2",
+      "seed": 17,
+      "n_rounds": 362,
+      "n_samples": 240,
+      "state_counts": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4005524861878453,
+          "macro_f1": 0.33413526866495147,
+          "answer_auc": 0.6600442328597669,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.11966013071895425,
+          "direct_pool_answer_auc": 0.6552648348764853,
+          "direct_pool_nll": 2.2084416569316865
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.3784530386740331,
+          "macro_f1": 0.3015855730378835,
+          "answer_auc": 0.6499231547775237,
+          "direct_pool_action_accuracy": 0.26243093922651933,
+          "direct_pool_macro_f1": 0.15694315427700636,
+          "direct_pool_answer_auc": 0.6506728642650973,
+          "direct_pool_nll": 2.1663535100622706
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.39779005524861877,
+          "macro_f1": 0.34895715223668217,
+          "answer_auc": 0.6379278029763467,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12764818281327636,
+          "direct_pool_answer_auc": 0.647505341680099,
+          "direct_pool_nll": 2.3951703061316967
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.43922651933701656,
+          "macro_f1": 0.36457917430108905,
+          "answer_auc": 0.6545713536004798,
+          "direct_pool_action_accuracy": 0.2569060773480663,
+          "direct_pool_macro_f1": 0.128110384856035,
+          "direct_pool_answer_auc": 0.6468493458784721,
+          "direct_pool_nll": 2.2611726875282576
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.4861878453038674,
+          "macro_f1": 0.482623477056634,
+          "answer_auc": 0.6710649623270982
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.49171270718232046,
+          "macro_f1": 0.48992833681888404,
+          "answer_auc": 0.6899951268883308
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.494475138121547,
+          "macro_f1": 0.49459295689683275,
+          "answer_auc": 0.6700153690444952
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.43370165745856354,
+          "macro_f1": 0.3947048553270344,
+          "answer_auc": 0.656070772575627
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.3756906077348066,
+          "macro_f1": 0.3494122966999667,
+          "answer_auc": 0.6122127675525734
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            0.0,
+            0.02257081277621379,
+            0.3143005606788353,
+            0.22476722036537705,
+            0.19903655066150325,
+            0.2393248555180706
+          ],
+          [
+            0.0,
+            0.03348460335029699,
+            0.2756381350350429,
+            0.18013962356584973,
+            0.23477968630347804,
+            0.2759579517453322
+          ],
+          [
+            1.1302464916448286e-18,
+            0.021489540580084576,
+            0.310731442183259,
+            0.18528469213913362,
+            0.1971322499954983,
+            0.28536207510202455
+          ],
+          [
+            0.0,
+            0.03203557893056032,
+            0.29942857642978593,
+            0.23531512002702748,
+            0.15716873171003107,
+            0.2760519929025952
+          ],
+          [
+            0.0,
+            0.031028614484918893,
+            0.29991942631233826,
+            0.19367288194957877,
+            0.16651895889497637,
+            0.30886011835818783
+          ],
+          [
+            3.0053456505691316e-18,
+            0.02116126405865683,
+            0.30381516191290686,
+            0.19101620633246746,
+            0.23134857434324105,
+            0.2526587933527278
+          ]
+        ],
+        "log": [
+          [
+            0.10685353484126463,
+            8.249136636037952e-18,
+            0.005857626652837774,
+            0.23567589359612226,
+            0.5109319031937326,
+            0.1406810417160427
+          ],
+          [
+            0.0845180555968134,
+            0.0,
+            0.0,
+            0.15597540137715474,
+            0.5893414522171486,
+            0.1701650908088833
+          ],
+          [
+            0.09749402821725252,
+            0.0,
+            1.123080984764477e-17,
+            0.21608581819528608,
+            0.514140165939001,
+            0.17227998764846048
+          ],
+          [
+            0.0818267602236576,
+            5.162517582749191e-17,
+            0.0024946990398964607,
+            0.2322105996581354,
+            0.5086920704307242,
+            0.17477587064758635
+          ],
+          [
+            0.08019283078608719,
+            5.940030300857595e-18,
+            0.0,
+            0.22186914076731104,
+            0.5162904210543908,
+            0.18164760739221092
+          ],
+          [
+            0.11072641723492146,
+            1.2620306548685502e-16,
+            0.0,
+            0.18432543638692872,
+            0.5513721567510508,
+            0.15357598962709895
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.11291498673973874,
+            "ci95_low": 0.06182795698924731,
+            "ci95_high": 0.16164586641066345,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.03870264535744311,
+            "ci95_low": -0.004005602146626394,
+            "ci95_high": 0.08082190746243786,
+            "probability_positive": 0.959
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.05205855705921852,
+            "ci95_low": 0.0027246105319274822,
+            "ci95_high": 0.10382513661202192,
+            "probability_positive": 0.978
+          },
+          "answer_auc": {
+            "mean": 0.03473366288078516,
+            "ci95_low": -0.006599289289269813,
+            "ci95_high": 0.07676754919711026,
+            "probability_positive": 0.953
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.11512789107565388,
+            "ci95_low": 0.0609394465696405,
+            "ci95_high": 0.16804525440889073,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.01879119543890198,
+            "ci95_low": -0.02999347965914121,
+            "ci95_high": 0.0638268213169983,
+            "probability_positive": 0.784
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.05427146139513364,
+            "ci95_low": 0.005274317699917522,
+            "ci95_high": 0.10465528032149675,
+            "probability_positive": 0.98
+          },
+          "answer_auc": {
+            "mean": 0.014822212962244036,
+            "ci95_low": -0.031244654105388507,
+            "ci95_high": 0.058855544623321765,
+            "probability_positive": 0.7435
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.008223458596095959,
+            "ci95_low": 0.0,
+            "ci95_high": 0.01876801723889418,
+            "probability_positive": 0.9505
+          },
+          "answer_auc": {
+            "mean": -0.0011304990495121688,
+            "ci95_low": -0.011538811651770897,
+            "ci95_high": 0.00917832213060342,
+            "probability_positive": 0.4115
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.11571893434246172,
+            "ci95_low": 0.05994550408719346,
+            "ci95_high": 0.1703397212543554,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.07596786362441002,
+            "ci95_low": 0.018361748006204822,
+            "ci95_high": 0.13396185099322155,
+            "probability_positive": 0.996
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.057315344829969916,
+            "ci95_low": 0.010839375961327185,
+            "ci95_high": 0.10704735660338845,
+            "probability_positive": 0.9915
+          },
+          "answer_auc": {
+            "mean": 0.032565394253455365,
+            "ci95_low": -0.009234438204362153,
+            "ci95_high": 0.07445808760148855,
+            "probability_positive": 0.9405
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3.2",
+      "seed": 29,
+      "n_rounds": 362,
+      "n_samples": 240,
+      "state_counts": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4088397790055249,
+          "macro_f1": 0.3386809130472695,
+          "answer_auc": 0.6537091876897703,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.11966013071895425,
+          "direct_pool_answer_auc": 0.6552648348764853,
+          "direct_pool_nll": 2.2084416569316865
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4116022099447514,
+          "macro_f1": 0.33493991933331807,
+          "answer_auc": 0.644412790043858,
+          "direct_pool_action_accuracy": 0.26243093922651933,
+          "direct_pool_macro_f1": 0.1591826088093358,
+          "direct_pool_answer_auc": 0.6515725156501856,
+          "direct_pool_nll": 2.172207150497152
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.43370165745856354,
+          "macro_f1": 0.38239086261096383,
+          "answer_auc": 0.634629081231023,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12764818281327636,
+          "direct_pool_answer_auc": 0.647505341680099,
+          "direct_pool_nll": 2.3951703061316967
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4723756906077348,
+          "macro_f1": 0.41539442586416503,
+          "answer_auc": 0.6592945233721933,
+          "direct_pool_action_accuracy": 0.2569060773480663,
+          "direct_pool_macro_f1": 0.13359868045612433,
+          "direct_pool_answer_auc": 0.6508602916369907,
+          "direct_pool_nll": 2.265587986674197
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.494475138121547,
+          "macro_f1": 0.4914981517264452,
+          "answer_auc": 0.6719083855006185
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5,
+          "macro_f1": 0.4961463536756996,
+          "answer_auc": 0.6894328447726505
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.494475138121547,
+          "macro_f1": 0.4914981517264452,
+          "answer_auc": 0.6719083855006185
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.42265193370165743,
+          "macro_f1": 0.3902620676814225,
+          "answer_auc": 0.6686284064924841
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.35911602209944754,
+          "macro_f1": 0.3317254329224399,
+          "answer_auc": 0.6189226674663568
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            1.6600981626935635e-17,
+            0.02114986020011995,
+            0.29027961817565384,
+            0.2129866810242739,
+            0.22054841948475407,
+            0.2550354211151982
+          ],
+          [
+            1.0436306776551796e-17,
+            0.010045426302483465,
+            0.3142723359581393,
+            0.2093290578150074,
+            0.1948269238607506,
+            0.27152625606361924
+          ],
+          [
+            0.0,
+            0.03365943263530425,
+            0.29138290405617157,
+            0.25025498549196384,
+            0.1784974763824998,
+            0.2462052014340606
+          ],
+          [
+            9.675822879826817e-18,
+            0.03219255575194608,
+            0.2975334083529714,
+            0.15833333630675364,
+            0.2234381556917446,
+            0.28850254389658425
+          ],
+          [
+            4.735036013490185e-18,
+            0.030966014605294793,
+            0.2967321186236012,
+            0.21129546791025294,
+            0.18617276047663153,
+            0.27483363838421954
+          ],
+          [
+            1.1215669178524824e-17,
+            0.03457090007640642,
+            0.31393100806475255,
+            0.16544386125233254,
+            0.18243121900875786,
+            0.3036230115977507
+          ]
+        ],
+        "log": [
+          [
+            0.08500900545309442,
+            3.664349233116829e-17,
+            0.0,
+            0.19778547469046048,
+            0.5464984574530557,
+            0.17070706240338926
+          ],
+          [
+            0.11142812354236234,
+            1.262231557339413e-16,
+            0.001289496336940767,
+            0.20987452368225215,
+            0.5204615858148748,
+            0.15694627062356972
+          ],
+          [
+            0.08866248349866762,
+            0.0,
+            1.2367104546386409e-17,
+            0.28491486659579046,
+            0.47365038200387766,
+            0.15277226790166426
+          ],
+          [
+            0.07925435765111914,
+            1.498456340834429e-16,
+            8.202667061210646e-18,
+            0.15311342067253025,
+            0.5894585968063343,
+            0.1781736248700162
+          ],
+          [
+            0.11152232685139259,
+            1.564258095341879e-17,
+            1.0296956023296902e-17,
+            0.1918409791652958,
+            0.5284234348734235,
+            0.16821325910988816
+          ],
+          [
+            0.08766622057561595,
+            6.836233510700007e-17,
+            0.0,
+            0.21388651307462037,
+            0.5312760961321797,
+            0.16717117021758396
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.08887396014950597,
+            "ci95_low": 0.039769910507339704,
+            "ci95_high": 0.13966633504247342,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": 0.04488570602472097,
+            "ci95_low": 0.0006805542565794301,
+            "ci95_high": 0.08937035233651179,
+            "probability_positive": 0.9765
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.0283336538341897,
+            "ci95_low": -0.02253521126760566,
+            "ci95_high": 0.07438530204100269,
+            "probability_positive": 0.857
+          },
+          "answer_auc": {
+            "mean": 0.030182434149564827,
+            "ci95_low": -0.010080193385067162,
+            "ci95_high": 0.07222988240934677,
+            "probability_positive": 0.9275
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.08317005064235099,
+            "ci95_low": 0.03351489757914341,
+            "ci95_high": 0.13483729753392676,
+            "probability_positive": 0.999
+          },
+          "answer_auc": {
+            "mean": 0.027574377237004778,
+            "ci95_low": -0.018407276695375722,
+            "ci95_high": 0.07387246655040094,
+            "probability_positive": 0.8785
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.022629744327034733,
+            "ci95_low": -0.030054644808743147,
+            "ci95_high": 0.07162554168936039,
+            "probability_positive": 0.796
+          },
+          "answer_auc": {
+            "mean": 0.01287110536184863,
+            "ci95_low": -0.030829743011988882,
+            "ci95_high": 0.055894099142138456,
+            "probability_positive": 0.724
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "probability_positive": 0.0
+          },
+          "answer_auc": {
+            "mean": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "probability_positive": 0.0
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.14136880140159042,
+            "ci95_low": 0.08742573815160583,
+            "ci95_high": 0.19668757419865443,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.07058529739697537,
+            "ci95_low": 0.0107289348880001,
+            "ci95_high": 0.135154740701093,
+            "probability_positive": 0.9905
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.07784197898535311,
+            "ci95_low": 0.03260428907168036,
+            "ci95_high": 0.12369069681245368,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": 0.021347211970620963,
+            "ci95_low": -0.017249198135370833,
+            "ci95_high": 0.06239477943795055,
+            "probability_positive": 0.84
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3.2",
+      "seed": 43,
+      "n_rounds": 362,
+      "n_samples": 240,
+      "state_counts": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.425414364640884,
+          "macro_f1": 0.3503122511649088,
+          "answer_auc": 0.6581887018780223,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.11966013071895425,
+          "direct_pool_answer_auc": 0.6552648348764853,
+          "direct_pool_nll": 2.2084416569316865
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.39502762430939226,
+          "macro_f1": 0.32252568787495256,
+          "answer_auc": 0.6478427109495071,
+          "direct_pool_action_accuracy": 0.26519337016574585,
+          "direct_pool_macro_f1": 0.15774889736754144,
+          "direct_pool_answer_auc": 0.6479926528470218,
+          "direct_pool_nll": 2.1694075631553162
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.40607734806629836,
+          "macro_f1": 0.36231312333897003,
+          "answer_auc": 0.6412452674588597,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12764818281327636,
+          "direct_pool_answer_auc": 0.647505341680099,
+          "direct_pool_nll": 2.3951703061316967
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4447513812154696,
+          "macro_f1": 0.38014326364234435,
+          "answer_auc": 0.6612625107770739,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12686349990425225,
+          "direct_pool_answer_auc": 0.6475803126288563,
+          "direct_pool_nll": 2.2607040165541847
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.49171270718232046,
+          "macro_f1": 0.4908592748158529,
+          "answer_auc": 0.6580012745061289
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5027624309392266,
+          "macro_f1": 0.4978563749448018,
+          "answer_auc": 0.6835663680323875
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.4972375690607735,
+          "macro_f1": 0.49543907835366635,
+          "answer_auc": 0.6618622783671327
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.4116022099447514,
+          "macro_f1": 0.3777703323121044,
+          "answer_auc": 0.6656108258050005
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.3784530386740331,
+          "macro_f1": 0.34200228224353196,
+          "answer_auc": 0.6022228886306557
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            1.4173035113409167e-18,
+            0.020798308057041533,
+            0.2791327322383515,
+            0.22189776410139705,
+            0.17764645752941932,
+            0.3005247380737906
+          ],
+          [
+            0.0,
+            0.03243172442371363,
+            0.31844034804503807,
+            0.20641029165136307,
+            0.1825307334154973,
+            0.26018690246438797
+          ],
+          [
+            3.4974192147649787e-17,
+            0.021479457604988265,
+            0.3149681212953028,
+            0.17528064535862767,
+            0.22818587839705334,
+            0.26008589734402776
+          ],
+          [
+            0.0,
+            0.032467485433739354,
+            0.259712304272382,
+            0.2206531724340019,
+            0.22996645289657922,
+            0.25720058496329756
+          ],
+          [
+            0.0,
+            0.021728039551196173,
+            0.32782087504661256,
+            0.19727372245223745,
+            0.21060777217998686,
+            0.2425695907699671
+          ],
+          [
+            0.0,
+            0.033365219815785684,
+            0.3058197587721878,
+            0.18868944112964375,
+            0.13767024095428898,
+            0.3344553393280938
+          ]
+        ],
+        "log": [
+          [
+            0.09046733856649361,
+            7.079543724798805e-17,
+            3.856329250612016e-18,
+            0.23206510914623607,
+            0.4972836188069956,
+            0.18018393348027473
+          ],
+          [
+            0.08365329203799143,
+            0.0,
+            0.0013280489341289082,
+            0.2310020122027383,
+            0.5224371321764367,
+            0.16157951464870468
+          ],
+          [
+            0.08780910579007581,
+            4.283106801086095e-17,
+            9.328498494802705e-05,
+            0.18090232522628882,
+            0.5714220404882013,
+            0.15977324351048589
+          ],
+          [
+            0.07938944525802655,
+            0.0,
+            0.0,
+            0.18840415044313388,
+            0.5664858686897797,
+            0.1657205356090598
+          ],
+          [
+            0.1091601638550198,
+            0.0,
+            0.0033768488399761186,
+            0.22868130349382743,
+            0.5187292256779601,
+            0.14005245813321646
+          ],
+          [
+            0.11343779957411848,
+            2.2912241223228824e-19,
+            0.0,
+            0.1838872734780409,
+            0.5110343513454214,
+            0.1916405756024192
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.10791699442718869,
+            "ci95_low": 0.0571180290297937,
+            "ci95_high": 0.16279235880398676,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.03547404316881907,
+            "ci95_low": -0.005634827703601064,
+            "ci95_high": 0.0776419172817772,
+            "probability_positive": 0.954
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.0581313930044272,
+            "ci95_low": 0.007911476549876256,
+            "ci95_high": 0.1071428571428571,
+            "probability_positive": 0.9855
+          },
+          "answer_auc": {
+            "mean": 0.022745295571777034,
+            "ci95_low": -0.01714413337432564,
+            "ci95_high": 0.0631115432809318,
+            "probability_positive": 0.8685
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.10253236288005807,
+            "ci95_low": 0.046700097847358124,
+            "ci95_high": 0.1601123595505618,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.013979259912935865,
+            "ci95_low": -0.030704283647071416,
+            "ci95_high": 0.05700366651229696,
+            "probability_positive": 0.734
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.05274676145729657,
+            "ci95_low": -0.0026890876329436555,
+            "ci95_high": 0.10497609864335601,
+            "probability_positive": 0.97
+          },
+          "answer_auc": {
+            "mean": 0.0012505123158938316,
+            "ci95_low": -0.043764166119585765,
+            "ci95_high": 0.04538165487536529,
+            "probability_positive": 0.5235
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.005775891335286241,
+            "ci95_low": -0.008174945280743298,
+            "ci95_high": 0.019553072625698276,
+            "probability_positive": 0.746
+          },
+          "answer_auc": {
+            "mean": 0.00386609383508079,
+            "ci95_low": -0.002496223652952942,
+            "ci95_high": 0.010673618914938692,
+            "probability_positive": 0.877
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.12421015379289349,
+            "ci95_low": 0.07084468664850135,
+            "ci95_high": 0.17808415997480714,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.08088890614218161,
+            "ci95_low": 0.01967027674958428,
+            "ci95_high": 0.14121844906695494,
+            "probability_positive": 0.9965
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.0914990389297715,
+            "ci95_low": 0.04461504811898514,
+            "ci95_high": 0.1392063259685996,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": 0.017555480590144723,
+            "ci95_low": -0.021291647024020484,
+            "ci95_high": 0.057854746513612304,
+            "probability_positive": 0.806
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3.2",
+      "seed": 71,
+      "n_rounds": 362,
+      "n_samples": 240,
+      "state_counts": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.40607734806629836,
+          "macro_f1": 0.33614942282556376,
+          "answer_auc": 0.6577388761854781,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.11966013071895425,
+          "direct_pool_answer_auc": 0.6552648348764853,
+          "direct_pool_nll": 2.2084416569316865
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.39226519337016574,
+          "macro_f1": 0.32419313981150244,
+          "answer_auc": 0.6428946283315216,
+          "direct_pool_action_accuracy": 0.27071823204419887,
+          "direct_pool_macro_f1": 0.17036004509633199,
+          "direct_pool_answer_auc": 0.6497544701428196,
+          "direct_pool_nll": 2.1648643645033143
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4116022099447514,
+          "macro_f1": 0.36278935583169586,
+          "answer_auc": 0.6363346703152528,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12764818281327636,
+          "direct_pool_answer_auc": 0.647505341680099,
+          "direct_pool_nll": 2.3951703061316967
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.43922651933701656,
+          "macro_f1": 0.36757987371929385,
+          "answer_auc": 0.6556022041458934,
+          "direct_pool_action_accuracy": 0.2569060773480663,
+          "direct_pool_macro_f1": 0.13463397704355712,
+          "direct_pool_answer_auc": 0.6476552835776137,
+          "direct_pool_nll": 2.2638910009002275
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.48342541436464087,
+          "macro_f1": 0.4745254545318714,
+          "answer_auc": 0.6780934887731004
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5082872928176796,
+          "macro_f1": 0.49619552818297724,
+          "answer_auc": 0.7008846571953368
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.48342541436464087,
+          "macro_f1": 0.4758766761592829,
+          "answer_auc": 0.6794429658507328
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.4447513812154696,
+          "macro_f1": 0.41184701745350655,
+          "answer_auc": 0.6671477302545263
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.3729281767955801,
+          "macro_f1": 0.34948250890610016,
+          "answer_auc": 0.608932788544439
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            2.282969967214061e-18,
+            0.0207560586781691,
+            0.31038652300139274,
+            0.1947886101488377,
+            0.19776270534768955,
+            0.2763061028239109
+          ],
+          [
+            0.0,
+            0.021243692416266446,
+            0.2928057825034135,
+            0.20869223226599629,
+            0.2187113883484553,
+            0.2585469044658686
+          ],
+          [
+            6.411127414745352e-19,
+            0.03230988625645764,
+            0.27766359744172786,
+            0.21370006716031403,
+            0.19222560675267839,
+            0.2841008423888221
+          ],
+          [
+            7.918814336443806e-18,
+            0.021413161403045524,
+            0.286451784613427,
+            0.1887895871924606,
+            0.18077729971915832,
+            0.32256816707190844
+          ],
+          [
+            0.0,
+            0.033011346751534186,
+            0.3211841455257016,
+            0.21201395563152114,
+            0.17663622243439903,
+            0.2571543296568441
+          ],
+          [
+            0.0,
+            0.03387028698552578,
+            0.31591683991908276,
+            0.19276789577034242,
+            0.21443377685048334,
+            0.24301120047456576
+          ]
+        ],
+        "log": [
+          [
+            0.09028897436532739,
+            0.0,
+            6.239244689475176e-18,
+            0.1848653507213533,
+            0.5626640586907553,
+            0.16218161622256405
+          ],
+          [
+            0.10225528495120186,
+            0.0,
+            0.0,
+            0.17983915240923992,
+            0.5622890990301126,
+            0.15561646360944564
+          ],
+          [
+            0.08534340674184186,
+            4.425154226340642e-17,
+            2.9976496003329693e-18,
+            0.2522140760541793,
+            0.48224285306597375,
+            0.1801996641380052
+          ],
+          [
+            0.07424022435764224,
+            0.0,
+            2.6340607077240605e-18,
+            0.17762154388777904,
+            0.5427758119361974,
+            0.2053624198183813
+          ],
+          [
+            0.1199909677056523,
+            0.0,
+            0.007127595818786275,
+            0.23267796696625018,
+            0.4997474904647611,
+            0.14045597904455023
+          ],
+          [
+            0.08232320203396447,
+            0.0,
+            0.01387282086184772,
+            0.21215228519200832,
+            0.5406815155154822,
+            0.1509701763966972
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.11580578906768235,
+            "ci95_low": 0.0648561464690497,
+            "ci95_high": 0.16991643454039002,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.057598749169115115,
+            "ci95_low": 0.014894479169598244,
+            "ci95_high": 0.09838777697967002,
+            "probability_positive": 0.997
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.069059979556038,
+            "ci95_low": 0.01982862790288244,
+            "ci95_high": 0.11798583636651365,
+            "probability_positive": 0.9965
+          },
+          "answer_auc": {
+            "mean": 0.04505948946014915,
+            "ci95_low": 0.004302525275064332,
+            "ci95_high": 0.08579878275553089,
+            "probability_positive": 0.9825
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.09144374872219398,
+            "ci95_low": 0.03540634995853574,
+            "ci95_high": 0.1490575976182297,
+            "probability_positive": 0.9985
+          },
+          "answer_auc": {
+            "mean": 0.03585306488921867,
+            "ci95_low": -0.008624357405947044,
+            "ci95_high": 0.0789549821532462,
+            "probability_positive": 0.94
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.04469793921054962,
+            "ci95_low": -0.00815555188565936,
+            "ci95_high": 0.0980405513704119,
+            "probability_positive": 0.9475
+          },
+          "answer_auc": {
+            "mean": 0.023313805180252715,
+            "ci95_low": -0.02118305646599341,
+            "ci95_high": 0.06726936132211651,
+            "probability_positive": 0.8465
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.000176903112486998,
+            "ci95_low": -0.01063972010467626,
+            "ci95_high": 0.011050488973232755,
+            "probability_positive": 0.398
+          },
+          "answer_auc": {
+            "mean": 0.0014440504233463468,
+            "ci95_low": -0.006476620762185764,
+            "ci95_high": 0.009182271650231761,
+            "probability_positive": 0.6335
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.13486252868241638,
+            "ci95_low": 0.08266117021276596,
+            "ci95_high": 0.1869688385269122,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.09244735476881377,
+            "ci95_low": 0.031189219180121956,
+            "ci95_high": 0.1573413282351921,
+            "probability_positive": 0.9985
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.06330964728044262,
+            "ci95_low": 0.01625797120504901,
+            "ci95_high": 0.10951206032134542,
+            "probability_positive": 0.995
+          },
+          "answer_auc": {
+            "mean": 0.033079478505810084,
+            "ci95_low": -0.009508268671960054,
+            "ci95_high": 0.0746237675813569,
+            "probability_positive": 0.9415
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3.2",
+      "seed": 101,
+      "n_rounds": 362,
+      "n_samples": 240,
+      "state_counts": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.40607734806629836,
+          "macro_f1": 0.3459193554952789,
+          "answer_auc": 0.662424560482813,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.11966013071895425,
+          "direct_pool_answer_auc": 0.6552648348764853,
+          "direct_pool_nll": 2.2084416569316865
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.38950276243093923,
+          "macro_f1": 0.31383278064696135,
+          "answer_auc": 0.6536529594782022,
+          "direct_pool_action_accuracy": 0.27071823204419887,
+          "direct_pool_macro_f1": 0.17071390588948102,
+          "direct_pool_answer_auc": 0.6509165198485587,
+          "direct_pool_nll": 2.1641071481049807
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.425414364640884,
+          "macro_f1": 0.36841142612122796,
+          "answer_auc": 0.6425197735877347,
+          "direct_pool_action_accuracy": 0.2541436464088398,
+          "direct_pool_macro_f1": 0.12764818281327636,
+          "direct_pool_answer_auc": 0.647505341680099,
+          "direct_pool_nll": 2.3951703061316967
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4419889502762431,
+          "macro_f1": 0.36820847361412423,
+          "answer_auc": 0.6672227012032838,
+          "direct_pool_action_accuracy": 0.2513812154696133,
+          "direct_pool_macro_f1": 0.1252628975887464,
+          "direct_pool_answer_auc": 0.6474303707313416,
+          "direct_pool_nll": 2.257917352197777
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.4696132596685083,
+          "macro_f1": 0.46401121743070445,
+          "answer_auc": 0.6539903287476103
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.47790055248618785,
+          "macro_f1": 0.4674572116914418,
+          "answer_auc": 0.6772688083367695
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.4696132596685083,
+          "macro_f1": 0.46401121743070445,
+          "answer_auc": 0.6539903287476103
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.43370165745856354,
+          "macro_f1": 0.39923820603054794,
+          "answer_auc": 0.6759568167335157
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.39226519337016574,
+          "macro_f1": 0.36440918300121244,
+          "answer_auc": 0.6178543314465644
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            0.0,
+            0.03201518304793112,
+            0.2997748453741831,
+            0.19416317099008085,
+            0.212647113605651,
+            0.261399686982154
+          ],
+          [
+            0.0,
+            0.029910701530695107,
+            0.3337380306421279,
+            0.1872548311316085,
+            0.19051208309748816,
+            0.25858435359808035
+          ],
+          [
+            2.170451050187877e-17,
+            0.021211994865101395,
+            0.3026878361491074,
+            0.20962319351756462,
+            0.18125546006916138,
+            0.28522151539906526
+          ],
+          [
+            1.996993571745108e-18,
+            0.03441822776816,
+            0.29269237647961704,
+            0.22066630861763534,
+            0.18397093135025094,
+            0.26825215578433664
+          ],
+          [
+            0.00825830220080213,
+            0.02226909514704731,
+            0.2984812973387459,
+            0.20464480585451753,
+            0.17596049559198437,
+            0.29038600386690283
+          ],
+          [
+            1.078004794008224e-17,
+            0.021899070686807326,
+            0.27319242026574225,
+            0.19430883477144786,
+            0.23218895491515068,
+            0.2784107193608519
+          ]
+        ],
+        "log": [
+          [
+            0.0704230748615036,
+            0.0,
+            2.964615315390051e-19,
+            0.228145493032204,
+            0.5335347026626203,
+            0.16789672944367218
+          ],
+          [
+            0.09420602870528882,
+            1.5414136167544304e-16,
+            2.6554482896422308e-18,
+            0.19611351087375042,
+            0.5628311832909028,
+            0.14684927713005777
+          ],
+          [
+            0.09555055409777567,
+            0.0,
+            0.0,
+            0.20324159571689518,
+            0.5360661759101145,
+            0.16514167427521462
+          ],
+          [
+            0.10346635438183847,
+            1.1701590759728706e-16,
+            0.0042294758845125135,
+            0.19839501317590014,
+            0.5133046252099962,
+            0.18060453134775245
+          ],
+          [
+            0.10553842317369103,
+            7.430967106702773e-17,
+            1.447261669502379e-18,
+            0.23535485182501578,
+            0.4892862547509704,
+            0.1698204702503228
+          ],
+          [
+            0.08953349147795062,
+            0.0,
+            1.67377945542186e-17,
+            0.1817178537965825,
+            0.5600567963375944,
+            0.16869185838787243
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.0888716305543021,
+            "ci95_low": 0.03651685393258425,
+            "ci95_high": 0.14404490821165314,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": 0.02334580321963311,
+            "ci95_low": -0.021826370087980204,
+            "ci95_high": 0.0695925742367404,
+            "probability_positive": 0.844
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.035619349614015826,
+            "ci95_low": -0.019023034889231107,
+            "ci95_high": 0.09341302636757179,
+            "probability_positive": 0.8835
+          },
+          "answer_auc": {
+            "mean": 0.009752495361815845,
+            "ci95_low": -0.03390490114174321,
+            "ci95_high": 0.05341247979107082,
+            "probability_positive": 0.669
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.0803357129113409,
+            "ci95_low": 0.026736185383244203,
+            "ci95_high": 0.1339067619898719,
+            "probability_positive": 0.999
+          },
+          "answer_auc": {
+            "mean": 0.0001668348677492607,
+            "ci95_low": -0.04576923677792231,
+            "ci95_high": 0.048199137811152835,
+            "probability_positive": 0.501
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.027083431971054627,
+            "ci95_low": -0.026019166413142752,
+            "ci95_high": 0.08310267873719862,
+            "probability_positive": 0.8255
+          },
+          "answer_auc": {
+            "mean": -0.013426472990068002,
+            "ci95_low": -0.06053922839135594,
+            "ci95_high": 0.03180037080995476,
+            "probability_positive": 0.277
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "probability_positive": 0.0
+          },
+          "answer_auc": {
+            "mean": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "probability_positive": 0.0
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.08579062856773996,
+            "ci95_low": 0.025493950160848905,
+            "ci95_high": 0.1428673761768317,
+            "probability_positive": 0.9985
+          },
+          "answer_auc": {
+            "mean": 0.05832457847014315,
+            "ci95_low": -0.004402954870095716,
+            "ci95_high": 0.12229931176983234,
+            "probability_positive": 0.9655
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.04425959055511576,
+            "ci95_low": -0.005586983396710635,
+            "ci95_high": 0.09511098338891942,
+            "probability_positive": 0.955
+          },
+          "answer_auc": {
+            "mean": 0.00029707978215776884,
+            "ci95_low": -0.04129031598121263,
+            "ci95_high": 0.042353571940070424,
+            "probability_positive": 0.513
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3",
+      "seed": 17,
+      "n_rounds": 338,
+      "n_samples": 240,
+      "state_counts": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.46745562130177515,
+          "macro_f1": 0.4029129744255184,
+          "answer_auc": 0.6652272727272728,
+          "direct_pool_action_accuracy": 0.22189349112426035,
+          "direct_pool_macro_f1": 0.10571026100007996,
+          "direct_pool_answer_auc": 0.6194545454545455,
+          "direct_pool_nll": 2.2829945367900573
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4319526627218935,
+          "macro_f1": 0.38395870511255126,
+          "answer_auc": 0.6203181818181818,
+          "direct_pool_action_accuracy": 0.23668639053254437,
+          "direct_pool_macro_f1": 0.13798513185282843,
+          "direct_pool_answer_auc": 0.6214545454545455,
+          "direct_pool_nll": 2.2314422978490196
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4437869822485207,
+          "macro_f1": 0.4065055672430245,
+          "answer_auc": 0.6661363636363636,
+          "direct_pool_action_accuracy": 0.23964497041420119,
+          "direct_pool_macro_f1": 0.14510874115752936,
+          "direct_pool_answer_auc": 0.6315909090909091,
+          "direct_pool_nll": 2.492813073109013
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.44970414201183434,
+          "macro_f1": 0.39739565110785874,
+          "answer_auc": 0.7112045454545455,
+          "direct_pool_action_accuracy": 0.23372781065088757,
+          "direct_pool_macro_f1": 0.12758437190934205,
+          "direct_pool_answer_auc": 0.6148863636363636,
+          "direct_pool_nll": 2.3513866543042847
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.4822485207100592,
+          "macro_f1": 0.4523364172568873,
+          "answer_auc": 0.6625909090909091
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5295857988165681,
+          "macro_f1": 0.508880040008892,
+          "answer_auc": 0.6788181818181818
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.48520710059171596,
+          "macro_f1": 0.4567828261092708,
+          "answer_auc": 0.6524545454545455
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.4970414201183432,
+          "macro_f1": 0.4406976100006211,
+          "answer_auc": 0.7232727272727273
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.5118343195266272,
+          "macro_f1": 0.4743229041265687,
+          "answer_auc": 0.697590909090909
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            8.824463888720937e-18,
+            0.03439453602553646,
+            0.30569231839500294,
+            0.30115872799830734,
+            0.05608404779453733,
+            0.30267036978661593
+          ],
+          [
+            1.328078530154851e-17,
+            0.03410526095452511,
+            0.30187102466124,
+            0.25193419007735895,
+            0.07421250811703661,
+            0.3378770161898394
+          ],
+          [
+            0.0,
+            0.033886783500884705,
+            0.2928440585340519,
+            0.2595666642224586,
+            0.06999007901696278,
+            0.343712414725642
+          ],
+          [
+            0.0,
+            0.04705344462154821,
+            0.2951330705203252,
+            0.2652882278538759,
+            0.07501356895035896,
+            0.31751168805389174
+          ],
+          [
+            0.0,
+            0.03474932520769515,
+            0.3110177950587954,
+            0.24810998959913072,
+            0.13021497536570004,
+            0.27590791476867876
+          ],
+          [
+            0.0,
+            0.04878086325882394,
+            0.3170084674861202,
+            0.22791910938565588,
+            0.05525666569594663,
+            0.35103489417345324
+          ]
+        ],
+        "log": [
+          [
+            0.12106366394122592,
+            0.0,
+            0.0,
+            0.30952167607166425,
+            0.39411983499596087,
+            0.17529482499114904
+          ],
+          [
+            0.13896807850827309,
+            6.439782386715592e-17,
+            4.177862957389748e-17,
+            0.21734126683169303,
+            0.45201641959960404,
+            0.19167423506042974
+          ],
+          [
+            0.11540740690208152,
+            0.0,
+            0.0,
+            0.2696156055999769,
+            0.411315695782186,
+            0.2036612917157556
+          ],
+          [
+            0.11043976413668939,
+            5.772037953173258e-17,
+            7.692975526971106e-18,
+            0.2934741896226817,
+            0.41908290778221297,
+            0.17700313845841603
+          ],
+          [
+            0.12536522813099313,
+            5.4108351488628557e-17,
+            1.544976777594229e-17,
+            0.2206046905732643,
+            0.49371359505780343,
+            0.16031648623793904
+          ],
+          [
+            0.16697666472524095,
+            1.6978351911238823e-16,
+            0.0,
+            0.20702778016364512,
+            0.4240831265500978,
+            0.20191242856101604
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        0.75,
+        0.75,
+        1.0,
+        0.75,
+        1.0,
+        0.75
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.09812457800526647,
+            "ci95_low": 0.04790061667709356,
+            "ci95_high": 0.1481510690501227,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.057490882234221365,
+            "ci95_low": 0.008239904626623457,
+            "ci95_high": 0.1102757516890771,
+            "probability_positive": 0.99
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.07930745990382468,
+            "ci95_low": 0.028981330660318272,
+            "ci95_high": 0.12765957446808507,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": -0.032651302281141666,
+            "ci95_low": -0.07585780038711908,
+            "ci95_high": 0.010477384602059204,
+            "probability_positive": 0.0625
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.05371081738806161,
+            "ci95_low": 0.0,
+            "ci95_high": 0.10820304437564487,
+            "probability_positive": 0.9705
+          },
+          "answer_auc": {
+            "mean": 0.03090245588543506,
+            "ci95_low": -0.021481649173031157,
+            "ci95_high": 0.08552636248343701,
+            "probability_positive": 0.8815
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.03489369928661982,
+            "ci95_low": -0.01850000000000001,
+            "ci95_high": 0.086690782521644,
+            "probability_positive": 0.8925
+          },
+          "answer_auc": {
+            "mean": -0.059239728629927976,
+            "ci95_low": -0.10921372851852129,
+            "ci95_high": -0.010225010786279484,
+            "probability_positive": 0.0065
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.003142231018335926,
+            "ci95_low": -0.024621118012422394,
+            "ci95_high": 0.03217085856233503,
+            "probability_positive": 0.5445
+          },
+          "answer_auc": {
+            "mean": -0.010044974453079026,
+            "ci95_low": -0.03614927989146056,
+            "ci95_high": 0.015558547390035038,
+            "probability_positive": 0.219
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.017451458686512097,
+            "ci95_low": -0.028097419629248884,
+            "ci95_high": 0.06309465535371118,
+            "probability_positive": 0.757
+          },
+          "answer_auc": {
+            "mean": -0.019125685234114318,
+            "ci95_low": -0.07418918226381456,
+            "ci95_high": 0.035376109145648135,
+            "probability_positive": 0.2605
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.03264423312780093,
+            "ci95_low": -0.011363636363636354,
+            "ci95_high": 0.07886457546541077,
+            "probability_positive": 0.908
+          },
+          "answer_auc": {
+            "mean": -0.045824969331138166,
+            "ci95_low": -0.0899501435159364,
+            "ci95_high": -0.0036816810397162472,
+            "probability_positive": 0.0165
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3",
+      "seed": 29,
+      "n_rounds": 338,
+      "n_samples": 240,
+      "state_counts": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.44970414201183434,
+          "macro_f1": 0.39328793253092353,
+          "answer_auc": 0.6474318181818182,
+          "direct_pool_action_accuracy": 0.22189349112426035,
+          "direct_pool_macro_f1": 0.10571026100007996,
+          "direct_pool_answer_auc": 0.6194545454545455,
+          "direct_pool_nll": 2.2829945367900573
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4408284023668639,
+          "macro_f1": 0.38813164811127576,
+          "answer_auc": 0.6017954545454546,
+          "direct_pool_action_accuracy": 0.24260355029585798,
+          "direct_pool_macro_f1": 0.14399990403684984,
+          "direct_pool_answer_auc": 0.6221590909090909,
+          "direct_pool_nll": 2.242497647441823
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.46449704142011833,
+          "macro_f1": 0.43370972392065305,
+          "answer_auc": 0.64775,
+          "direct_pool_action_accuracy": 0.23964497041420119,
+          "direct_pool_macro_f1": 0.14510874115752936,
+          "direct_pool_answer_auc": 0.6315909090909091,
+          "direct_pool_nll": 2.492813073109013
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.46745562130177515,
+          "macro_f1": 0.4232863644112938,
+          "answer_auc": 0.7038409090909091,
+          "direct_pool_action_accuracy": 0.22781065088757396,
+          "direct_pool_macro_f1": 0.11472646159210131,
+          "direct_pool_answer_auc": 0.6150681818181818,
+          "direct_pool_nll": 2.3583081325704165
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.5029585798816568,
+          "macro_f1": 0.4728126553938276,
+          "answer_auc": 0.6496136363636363
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5355029585798816,
+          "macro_f1": 0.5160831057325633,
+          "answer_auc": 0.68425
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.5177514792899408,
+          "macro_f1": 0.4850929451001309,
+          "answer_auc": 0.6495227272727273
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.4970414201183432,
+          "macro_f1": 0.43973219811215963,
+          "answer_auc": 0.7070227272727273
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.4881656804733728,
+          "macro_f1": 0.4560502315399853,
+          "answer_auc": 0.6932045454545455
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            5.0483824593839985e-17,
+            0.03280959539357825,
+            0.3134676646317844,
+            0.22395609968731967,
+            0.09934645554699185,
+            0.330420184740326
+          ],
+          [
+            0.0,
+            0.04564623967188025,
+            0.3089619955288633,
+            0.32976629895008164,
+            0.0292590399492029,
+            0.286366425899972
+          ],
+          [
+            1.882948813310209e-17,
+            0.046345486791285494,
+            0.3210537917172111,
+            0.24236055481468766,
+            0.1015387244955885,
+            0.2887014421812272
+          ],
+          [
+            0.0,
+            0.04933797087030762,
+            0.28907605506229117,
+            0.2907413360646429,
+            0.09334323942713364,
+            0.2775013985756248
+          ],
+          [
+            0.0,
+            0.022653084775339304,
+            0.3010960282478233,
+            0.21848005684255603,
+            0.04687170670375209,
+            0.4108991234305294
+          ],
+          [
+            0.0,
+            0.036444836963641904,
+            0.28942870839406637,
+            0.2540493364753108,
+            0.07807225944664473,
+            0.34200485872033626
+          ]
+        ],
+        "log": [
+          [
+            0.1285743740672154,
+            0.0,
+            6.877907531704917e-18,
+            0.23301320830157363,
+            0.457318508983145,
+            0.18109390864806596
+          ],
+          [
+            0.13209290507251667,
+            0.0,
+            7.864171519664145e-18,
+            0.37382736318827375,
+            0.33765387528445356,
+            0.1564258564547561
+          ],
+          [
+            0.12545669032883344,
+            0.0,
+            8.671916696544626e-18,
+            0.23579918394254887,
+            0.4668124089122555,
+            0.17193171681636216
+          ],
+          [
+            0.11956062545007258,
+            6.176310141494182e-17,
+            0.0,
+            0.2484702698326434,
+            0.4672540027957107,
+            0.16471510192157332
+          ],
+          [
+            0.1299216486122219,
+            0.0,
+            0.0,
+            0.20765487829777168,
+            0.416627657277581,
+            0.24579581581242527
+          ],
+          [
+            0.14463948391732878,
+            0.0,
+            5.605028770218517e-18,
+            0.22560400798860897,
+            0.43738422578048086,
+            0.19237228231358128
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.09512907736278102,
+            "ci95_low": 0.040459512585164316,
+            "ci95_high": 0.14881735588972425,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.08173208226833527,
+            "ci95_low": 0.029617761313904502,
+            "ci95_high": 0.13878744796723472,
+            "probability_positive": 0.998
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.06778201409344903,
+            "ci95_low": 0.021403474526644563,
+            "ci95_high": 0.11455495356037149,
+            "probability_positive": 0.997
+          },
+          "answer_auc": {
+            "mean": -0.01936340102129155,
+            "ci95_low": -0.05752459186539015,
+            "ci95_high": 0.021671869794675343,
+            "probability_positive": 0.1765
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.07732225044031055,
+            "ci95_low": 0.021146443781166955,
+            "ci95_high": 0.1341498257839721,
+            "probability_positive": 0.9945
+          },
+          "answer_auc": {
+            "mean": 0.0471433628280269,
+            "ci95_low": -0.007395294637713067,
+            "ci95_high": 0.1058037277494457,
+            "probability_positive": 0.9605
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.04997518717097854,
+            "ci95_low": -0.005781186987498371,
+            "ci95_high": 0.10365853658536589,
+            "probability_positive": 0.9595
+          },
+          "answer_auc": {
+            "mean": -0.05395212046159993,
+            "ci95_low": -0.10477929992509821,
+            "ci95_high": -0.004061555130014099,
+            "probability_positive": 0.016
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.014670740180725684,
+            "ci95_low": -0.011730205278592365,
+            "ci95_high": 0.04130098968424361,
+            "probability_positive": 0.8415
+          },
+          "answer_auc": {
+            "mean": -0.0003749511208083731,
+            "ci95_low": -0.016135987808109452,
+            "ci95_high": 0.015491670181836368,
+            "probability_positive": 0.4775
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.04763361349736893,
+            "ci95_low": 0.002958144796380105,
+            "ci95_high": 0.09007003422487009,
+            "probability_positive": 0.9815
+          },
+          "answer_auc": {
+            "mean": -0.009323967089640789,
+            "ci95_low": -0.061869169978487785,
+            "ci95_high": 0.04144488484095052,
+            "probability_positive": 0.3605
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.0386015814646434,
+            "ci95_low": -0.005764105212306964,
+            "ci95_high": 0.0828282924596665,
+            "probability_positive": 0.9495
+          },
+          "answer_auc": {
+            "mean": -0.02298751095708018,
+            "ci95_low": -0.06450450077494771,
+            "ci95_high": 0.020893459040498188,
+            "probability_positive": 0.1425
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3",
+      "seed": 43,
+      "n_rounds": 338,
+      "n_samples": 240,
+      "state_counts": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.47633136094674555,
+          "macro_f1": 0.4264881056775722,
+          "answer_auc": 0.6707045454545455,
+          "direct_pool_action_accuracy": 0.22189349112426035,
+          "direct_pool_macro_f1": 0.10571026100007996,
+          "direct_pool_answer_auc": 0.6194545454545455,
+          "direct_pool_nll": 2.2829945367900573
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4171597633136095,
+          "macro_f1": 0.3695618178180544,
+          "answer_auc": 0.6244318181818181,
+          "direct_pool_action_accuracy": 0.25443786982248523,
+          "direct_pool_macro_f1": 0.1680773149303696,
+          "direct_pool_answer_auc": 0.6149318181818182,
+          "direct_pool_nll": 2.2417640861584216
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4526627218934911,
+          "macro_f1": 0.42211018538515543,
+          "answer_auc": 0.6640681818181818,
+          "direct_pool_action_accuracy": 0.23964497041420119,
+          "direct_pool_macro_f1": 0.14510874115752936,
+          "direct_pool_answer_auc": 0.6315909090909091,
+          "direct_pool_nll": 2.492813073109013
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.46153846153846156,
+          "macro_f1": 0.4132703860556067,
+          "answer_auc": 0.7079318181818182,
+          "direct_pool_action_accuracy": 0.2514792899408284,
+          "direct_pool_macro_f1": 0.1510159619403317,
+          "direct_pool_answer_auc": 0.6159772727272728,
+          "direct_pool_nll": 2.3581526016438907
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.5236686390532544,
+          "macro_f1": 0.4889262685730306,
+          "answer_auc": 0.6621136363636364
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5532544378698225,
+          "macro_f1": 0.5319275888993596,
+          "answer_auc": 0.6849318181818181
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.5295857988165681,
+          "macro_f1": 0.5017063546233125,
+          "answer_auc": 0.6589318181818182
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.47633136094674555,
+          "macro_f1": 0.42530454085484265,
+          "answer_auc": 0.7229318181818182
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.5029585798816568,
+          "macro_f1": 0.46894817377937975,
+          "answer_auc": 0.7142045454545455
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            3.430679346369387e-18,
+            0.04614271807335506,
+            0.30964559598304986,
+            0.26235041412614835,
+            0.07290728871139095,
+            0.3089539831060557
+          ],
+          [
+            0.0,
+            0.021777119581873353,
+            0.3213573774930941,
+            0.24782530057276952,
+            0.09258816489475986,
+            0.3164520374575032
+          ],
+          [
+            1.9580600795490882e-17,
+            0.04608103488149387,
+            0.33864489308829165,
+            0.30121368245796026,
+            0.049190946587792904,
+            0.26486944298446136
+          ],
+          [
+            0.0,
+            0.04645159586875893,
+            0.27179277479707936,
+            0.2690378718360696,
+            0.056027802432513006,
+            0.35668995506557916
+          ],
+          [
+            0.0,
+            0.023539837301576508,
+            0.30077602174565565,
+            0.23618438810973535,
+            0.09115603988286755,
+            0.3483437129601648
+          ],
+          [
+            1.2894037811330032e-17,
+            0.048613261198982766,
+            0.2809262276718159,
+            0.23666773122017626,
+            0.09865345765747956,
+            0.3351393222515456
+          ]
+        ],
+        "log": [
+          [
+            0.12824044420228886,
+            2.4206931083107022e-17,
+            0.0,
+            0.25616095867306177,
+            0.44062742939530986,
+            0.1749711677293395
+          ],
+          [
+            0.12197866678523202,
+            5.957943813042665e-17,
+            3.457576144198472e-18,
+            0.23309087788227723,
+            0.47755882435065744,
+            0.16737163098183327
+          ],
+          [
+            0.1415309971087078,
+            8.778649465343569e-17,
+            7.813031905473666e-18,
+            0.3788026289086796,
+            0.3270444462578638,
+            0.15262192772474864
+          ],
+          [
+            0.11815369674794182,
+            1.1505608511557745e-16,
+            2.113326027575798e-17,
+            0.23251877381091696,
+            0.4409409714672154,
+            0.2083865579739257
+          ],
+          [
+            0.15275908654809608,
+            0.0,
+            0.0,
+            0.2117727138670055,
+            0.44107192478938295,
+            0.19439627479551538
+          ],
+          [
+            0.11643770000545771,
+            0.0,
+            0.0,
+            0.2101048273092449,
+            0.4665517226678427,
+            0.20690575001745476
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.13550393852959425,
+            "ci95_low": 0.08954806970732931,
+            "ci95_high": 0.18659373848061386,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.05929112644791924,
+            "ci95_low": -0.0014673468326984566,
+            "ci95_high": 0.1186758317550413,
+            "probability_positive": 0.972
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.09200577380095863,
+            "ci95_low": 0.04190993013972056,
+            "ci95_high": 0.14285714285714285,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": -0.021893913725428895,
+            "ci95_low": -0.06524794438285297,
+            "ci95_high": 0.022948564148093258,
+            "probability_positive": 0.167
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.11178462736968833,
+            "ci95_low": 0.06034223099293728,
+            "ci95_high": 0.16314356280312337,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.03341001508526519,
+            "ci95_low": -0.02318996694285462,
+            "ci95_high": 0.08966903349979184,
+            "probability_positive": 0.8845
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.06828646264105269,
+            "ci95_low": 0.01689904130666349,
+            "ci95_high": 0.11855006857439394,
+            "probability_positive": 0.995
+          },
+          "answer_auc": {
+            "mean": -0.047775025088082936,
+            "ci95_low": -0.09949896421991195,
+            "ci95_high": 0.0027038657260621615,
+            "probability_positive": 0.031
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.006159116887213928,
+            "ci95_low": -0.018238472088368356,
+            "ci95_high": 0.029852980605952293,
+            "probability_positive": 0.6555
+          },
+          "answer_auc": {
+            "mean": -0.0035443043782365765,
+            "ci95_low": -0.01943100677121698,
+            "ci95_high": 0.012808375214742191,
+            "probability_positive": 0.3245
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.05012651204761432,
+            "ci95_low": 0.005899271212909915,
+            "ci95_high": 0.09610052599183032,
+            "probability_positive": 0.984
+          },
+          "answer_auc": {
+            "mean": -0.028411476261715456,
+            "ci95_low": -0.07816162906201228,
+            "ci95_high": 0.02236181813820865,
+            "probability_positive": 0.1275
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.07713810204481587,
+            "ci95_low": 0.026777836134453798,
+            "ci95_high": 0.125,
+            "probability_positive": 0.9975
+          },
+          "answer_auc": {
+            "mean": -0.03852535554005923,
+            "ci95_low": -0.07878759306998913,
+            "ci95_high": 0.0021996413628213706,
+            "probability_positive": 0.0345
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3",
+      "seed": 71,
+      "n_rounds": 338,
+      "n_samples": 240,
+      "state_counts": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.46745562130177515,
+          "macro_f1": 0.4210874796103625,
+          "answer_auc": 0.6700454545454545,
+          "direct_pool_action_accuracy": 0.22189349112426035,
+          "direct_pool_macro_f1": 0.10571026100007996,
+          "direct_pool_answer_auc": 0.6194545454545455,
+          "direct_pool_nll": 2.2829945367900573
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4289940828402367,
+          "macro_f1": 0.3833018946681259,
+          "answer_auc": 0.5955909090909091,
+          "direct_pool_action_accuracy": 0.2485207100591716,
+          "direct_pool_macro_f1": 0.15417551467465407,
+          "direct_pool_answer_auc": 0.622,
+          "direct_pool_nll": 2.242625808943598
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.46153846153846156,
+          "macro_f1": 0.4284232980131694,
+          "answer_auc": 0.6583636363636364,
+          "direct_pool_action_accuracy": 0.23964497041420119,
+          "direct_pool_macro_f1": 0.14510874115752936,
+          "direct_pool_answer_auc": 0.6315909090909091,
+          "direct_pool_nll": 2.492813073109013
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4526627218934911,
+          "macro_f1": 0.4031624714322853,
+          "answer_auc": 0.6887272727272727,
+          "direct_pool_action_accuracy": 0.2455621301775148,
+          "direct_pool_macro_f1": 0.13927183429325504,
+          "direct_pool_answer_auc": 0.6142272727272727,
+          "direct_pool_nll": 2.3477976512101693
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.4970414201183432,
+          "macro_f1": 0.468208686013678,
+          "answer_auc": 0.6274545454545455
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5414201183431953,
+          "macro_f1": 0.5208596862874735,
+          "answer_auc": 0.6775454545454546
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.4970414201183432,
+          "macro_f1": 0.4679338294563509,
+          "answer_auc": 0.6285
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.5088757396449705,
+          "macro_f1": 0.4628561446106542,
+          "answer_auc": 0.7060909090909091
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.4881656804733728,
+          "macro_f1": 0.4621752398971409,
+          "answer_auc": 0.7077727272727272
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            0.0,
+            0.04610213183021587,
+            0.31254660557045244,
+            0.20439339174819518,
+            0.0951121678322165,
+            0.3418457030189199
+          ],
+          [
+            0.0,
+            0.03574416142026424,
+            0.3088441928280214,
+            0.274550210781996,
+            0.04263926315308737,
+            0.33822217181663106
+          ],
+          [
+            4.6438486187076335e-17,
+            0.04449757946587153,
+            0.29953659779141006,
+            0.29946457008271105,
+            0.05623778800808938,
+            0.3002634646519179
+          ],
+          [
+            0.0,
+            0.04658223226039113,
+            0.3049546405560615,
+            0.2735060550573187,
+            0.08998424486745217,
+            0.2849728272587765
+          ],
+          [
+            5.18741989494407e-17,
+            0.011596079330794267,
+            0.27841937317054927,
+            0.25434341977750774,
+            0.08397294077724295,
+            0.37166818694390585
+          ],
+          [
+            0.0,
+            0.046994387478365554,
+            0.3187377388342882,
+            0.2505209144022165,
+            0.08605721793525495,
+            0.29768974134987464
+          ]
+        ],
+        "log": [
+          [
+            0.1327723684526403,
+            0.0,
+            6.866896103390613e-18,
+            0.19381937389081022,
+            0.47342567684016884,
+            0.19998258081638068
+          ],
+          [
+            0.1331128213744653,
+            1.3147857165518063e-16,
+            0.0,
+            0.3032547906798886,
+            0.3635560666408587,
+            0.20007632130478728
+          ],
+          [
+            0.1272348197354832,
+            4.6133110630654115e-17,
+            0.0,
+            0.2898506155660417,
+            0.42213733925732594,
+            0.16077722544114909
+          ],
+          [
+            0.1298317629978942,
+            3.3011044476427423e-17,
+            3.7182099406503615e-17,
+            0.26353277548898646,
+            0.44043354188696177,
+            0.16620191962615752
+          ],
+          [
+            0.11218068901305926,
+            2.3223949347818407e-16,
+            1.607777093023786e-17,
+            0.2165420805257388,
+            0.4584076149610328,
+            0.21286961550016884
+          ],
+          [
+            0.14349461844126848,
+            0.0,
+            0.0,
+            0.2557065018219376,
+            0.43460824256762015,
+            0.16619063716917365
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        0.75
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.11334402576877713,
+            "ci95_low": 0.06725084770750409,
+            "ci95_high": 0.16012375949151478,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.08212957357484518,
+            "ci95_low": 0.024769827851136034,
+            "ci95_high": 0.13944203535129404,
+            "probability_positive": 0.997
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.08899398940519257,
+            "ci95_low": 0.04424778761061948,
+            "ci95_high": 0.13375334573333938,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": -0.011333242078021605,
+            "ci95_low": -0.05038863578408094,
+            "ci95_high": 0.029076728222112727,
+            "probability_positive": 0.291
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.06839341998829528,
+            "ci95_low": 0.01769651986608878,
+            "ci95_high": 0.11884575569358172,
+            "probability_positive": 0.997
+          },
+          "answer_auc": {
+            "mean": 0.03354638645601811,
+            "ci95_low": -0.026606800016419102,
+            "ci95_high": 0.09876526499432574,
+            "probability_positive": 0.8485
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.044043383624710705,
+            "ci95_low": -0.005747540494882235,
+            "ci95_high": 0.09204590780451656,
+            "probability_positive": 0.9525
+          },
+          "answer_auc": {
+            "mean": -0.05991642919684867,
+            "ci95_low": -0.12228915954434778,
+            "ci95_high": -0.0015561660251521903,
+            "probability_positive": 0.0225
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": -0.00016054107569429357,
+            "ci95_low": -0.028901734104046284,
+            "ci95_high": 0.02769444444444442,
+            "probability_positive": 0.457
+          },
+          "answer_auc": {
+            "mean": 0.0009223133482216943,
+            "ci95_low": -0.01293077910248788,
+            "ci95_high": 0.014602773142882455,
+            "probability_positive": 0.5515
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.05386393051387413,
+            "ci95_low": 0.011797679910725816,
+            "ci95_high": 0.09593722455759715,
+            "probability_positive": 0.991
+          },
+          "answer_auc": {
+            "mean": -0.03043604461344964,
+            "ci95_low": -0.07572680408700122,
+            "ci95_high": 0.015425836969261272,
+            "probability_positive": 0.101
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.03312585383560362,
+            "ci95_low": -0.012012916530988828,
+            "ci95_high": 0.0810009481240688,
+            "probability_positive": 0.904
+          },
+          "answer_auc": {
+            "mean": -0.029541828908636207,
+            "ci95_low": -0.07462475770241113,
+            "ci95_high": 0.016765006874921305,
+            "probability_positive": 0.1015
+          }
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-V3",
+      "seed": 101,
+      "n_rounds": 338,
+      "n_samples": 240,
+      "state_counts": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "metrics": {
+        "uniform_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.46449704142011833,
+          "macro_f1": 0.40826999001095793,
+          "answer_auc": 0.6701590909090909,
+          "direct_pool_action_accuracy": 0.22189349112426035,
+          "direct_pool_macro_f1": 0.10571026100007996,
+          "direct_pool_answer_auc": 0.6194545454545455,
+          "direct_pool_nll": 2.2829945367900573
+        },
+        "learned_linear": {
+          "dimensions": 6,
+          "action_accuracy": 0.4230769230769231,
+          "macro_f1": 0.36798978663881465,
+          "answer_auc": 0.6151136363636364,
+          "direct_pool_action_accuracy": 0.23668639053254437,
+          "direct_pool_macro_f1": 0.13544190934277547,
+          "direct_pool_answer_auc": 0.6194772727272727,
+          "direct_pool_nll": 2.235459454059669
+        },
+        "uniform_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.46153846153846156,
+          "macro_f1": 0.4307807074386583,
+          "answer_auc": 0.66175,
+          "direct_pool_action_accuracy": 0.23964497041420119,
+          "direct_pool_macro_f1": 0.14510874115752936,
+          "direct_pool_answer_auc": 0.6315909090909091,
+          "direct_pool_nll": 2.492813073109013
+        },
+        "learned_log": {
+          "dimensions": 6,
+          "action_accuracy": 0.4526627218934911,
+          "macro_f1": 0.41135086733873744,
+          "answer_auc": 0.7041363636363637,
+          "direct_pool_action_accuracy": 0.23076923076923078,
+          "direct_pool_macro_f1": 0.12307695026390231,
+          "direct_pool_answer_auc": 0.6135909090909091,
+          "direct_pool_nll": 2.3437795428765176
+        },
+        "selected_restricted_linear": {
+          "dimensions": 13,
+          "action_accuracy": 0.5029585798816568,
+          "macro_f1": 0.4687404964174278,
+          "answer_auc": 0.6584772727272727
+        },
+        "credal_current": {
+          "dimensions": 19,
+          "action_accuracy": 0.5325443786982249,
+          "macro_f1": 0.5114286265746061,
+          "answer_auc": 0.6849772727272727
+        },
+        "credal_hull": {
+          "dimensions": 13,
+          "action_accuracy": 0.5088757396449705,
+          "macro_f1": 0.47539711419801917,
+          "answer_auc": 0.6419318181818182
+        },
+        "generator_list": {
+          "dimensions": 36,
+          "action_accuracy": 0.5029585798816568,
+          "macro_f1": 0.4454357194239522,
+          "answer_auc": 0.7072954545454545
+        },
+        "hull_vertices": {
+          "dimensions": 56,
+          "action_accuracy": 0.4881656804733728,
+          "macro_f1": 0.4630791702328632,
+          "answer_auc": 0.6822045454545455
+        }
+      },
+      "learned_weights": {
+        "linear": [
+          [
+            6.396947463636873e-17,
+            0.022419253464565726,
+            0.3161435021690137,
+            0.28670519196279337,
+            0.02796140406553862,
+            0.3467706483380886
+          ],
+          [
+            1.273752308384103e-17,
+            0.04864725512735702,
+            0.31569770889216303,
+            0.24747673830096398,
+            0.06994345515400796,
+            0.31823484252550793
+          ],
+          [
+            0.0,
+            0.04644578266034191,
+            0.3002171491498593,
+            0.25573427321374104,
+            0.11790650155701064,
+            0.2796962934190471
+          ],
+          [
+            0.0,
+            0.033615665478591086,
+            0.2712919812172863,
+            0.24210745229272496,
+            0.09222598457498939,
+            0.36075891643640823
+          ],
+          [
+            1.0180926743919779e-16,
+            0.034677007780554284,
+            0.30037317926442525,
+            0.2619639954544009,
+            0.07985885353083583,
+            0.3231269639697837
+          ],
+          [
+            0.0,
+            0.04721180650073557,
+            0.319956178244144,
+            0.2603649141121017,
+            0.06846137836250739,
+            0.3040057227805112
+          ]
+        ],
+        "log": [
+          [
+            0.12727211587822543,
+            0.0,
+            2.094966588444061e-17,
+            0.29260975601197303,
+            0.38815507637290925,
+            0.19196305173689232
+          ],
+          [
+            0.1366589695416308,
+            5.306449656311378e-18,
+            0.0,
+            0.2779178839975162,
+            0.4020804376231059,
+            0.18334270883774714
+          ],
+          [
+            0.13445758266500082,
+            3.675571305066811e-17,
+            1.689109637166026e-17,
+            0.2188502249387365,
+            0.48538174777458526,
+            0.16131044462167723
+          ],
+          [
+            0.1301825376477019,
+            7.095415004647984e-17,
+            0.0,
+            0.2062241072099935,
+            0.45348883765441145,
+            0.21010451748789308
+          ],
+          [
+            0.12700521231136275,
+            0.0,
+            1.890789296508412e-18,
+            0.26210076664839954,
+            0.41998539714168237,
+            0.19090862389855545
+          ],
+          [
+            0.12186476563648359,
+            0.0,
+            0.0,
+            0.25862160594876493,
+            0.45301683442141694,
+            0.16649679399333467
+          ]
+        ]
+      },
+      "selected_epsilons": [
+        1.0,
+        1.0,
+        0.75,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "comparisons": {
+        "learned_linear_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.10972670247125554,
+            "ci95_low": 0.061446813362216385,
+            "ci95_high": 0.15710395617990622,
+            "probability_positive": 1.0
+          },
+          "answer_auc": {
+            "mean": 0.0703166195539608,
+            "ci95_low": 0.00925968148598911,
+            "ci95_high": 0.13086397717573078,
+            "probability_positive": 0.9905
+          }
+        },
+        "learned_log_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.08034348619106396,
+            "ci95_low": 0.03610653692614769,
+            "ci95_high": 0.1261268191268191,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": -0.01919791141522173,
+            "ci95_low": -0.058769874228761246,
+            "ci95_high": 0.019279954134662606,
+            "probability_positive": 0.165
+          }
+        },
+        "learned_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.08604333913696219,
+            "ci95_low": 0.03560305664242011,
+            "ci95_high": 0.13637716450216442,
+            "probability_positive": 0.9995
+          },
+          "answer_auc": {
+            "mean": 0.027373289608275477,
+            "ci95_low": -0.037798574659370136,
+            "ci95_high": 0.09493226806205989,
+            "probability_positive": 0.796
+          }
+        },
+        "learned_log_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.056660122856770585,
+            "ci95_low": 0.014071147753731042,
+            "ci95_high": 0.10089088830207174,
+            "probability_positive": 0.994
+          },
+          "answer_auc": {
+            "mean": -0.06214124136090704,
+            "ci95_low": -0.11818623663312465,
+            "ci95_high": -0.008323740653286131,
+            "probability_positive": 0.008
+          }
+        },
+        "selected_restricted_linear_vs_credal_hull": {
+          "action_accuracy": {
+            "mean": 0.006358866480820754,
+            "ci95_low": -0.014749262536873142,
+            "ci95_high": 0.02736191657187605,
+            "probability_positive": 0.6705
+          },
+          "answer_auc": {
+            "mean": -0.016477594056648802,
+            "ci95_low": -0.03864333902403961,
+            "ci95_high": 0.0036107720769233483,
+            "probability_positive": 0.062
+          }
+        },
+        "hull_vertices_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.044663604628266726,
+            "ci95_low": -0.005731070711062795,
+            "ci95_high": 0.09249376968606142,
+            "probability_positive": 0.958
+          },
+          "answer_auc": {
+            "mean": 0.002894570267776765,
+            "ci95_low": -0.04941914056958308,
+            "ci95_high": 0.05316106956829347,
+            "probability_positive": 0.548
+          }
+        },
+        "generator_list_vs_credal_current": {
+          "action_accuracy": {
+            "mean": 0.03047463820786112,
+            "ci95_low": -0.01213564213564221,
+            "ci95_high": 0.07340012382506893,
+            "probability_positive": 0.9075
+          },
+          "answer_auc": {
+            "mean": -0.022335778081523146,
+            "ci95_low": -0.06849380852684563,
+            "ci95_high": 0.02346281828703702,
+            "probability_positive": 0.1665
+          }
+        }
+      }
+    }
+  ]
+}

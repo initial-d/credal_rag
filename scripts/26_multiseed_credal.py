@@ -78,6 +78,9 @@ def _run_one(args: argparse.Namespace, dataset: str, objective: str, seed: int) 
     spec = DATASETS[dataset]
     result_dir = ROOT / spec["results_dir"]
     model_dir = ROOT / spec["models_dir"]
+    if args.run_tag:
+        result_dir = result_dir / args.run_tag
+        model_dir = model_dir / args.run_tag
     result_dir.mkdir(parents=True, exist_ok=True)
     model_dir.mkdir(parents=True, exist_ok=True)
 
@@ -210,6 +213,11 @@ def main() -> None:
     parser.add_argument("--far-weight", type=float, default=0.5)
     parser.add_argument("--unr-weight", type=float, default=0.2)
     parser.add_argument("--reuse", action="store_true", help="Reuse existing per-seed reports when present.")
+    parser.add_argument(
+        "--run-tag",
+        default="",
+        help="Optional subdirectory tag that keeps an audited rerun separate from earlier reports.",
+    )
     parser.add_argument("--out", default="data/results/credal_multiseed_report.json")
     parser.add_argument("--markdown-out", default="data/results/credal_multiseed_report.md")
     args = parser.parse_args()
@@ -230,6 +238,7 @@ def main() -> None:
         "unr_weight": args.unr_weight,
         "tune_c": args.tune_c,
         "tune_gamma": args.tune_gamma,
+        "run_tag": args.run_tag,
         "datasets": _summarize(rows),
     }
 

@@ -31,6 +31,7 @@ heldout = importlib.import_module("scripts.13_heldout_split") if False else None
 # the small bits we need here, reusing classifier code.
 from oesc_rag.controller.rule_classifier import classify_state  # noqa: E402
 from oesc_rag.data.build_benchmark import load_benchmark  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import StateFeatures  # noqa: E402
 
 ACTION_MAP = {
@@ -39,11 +40,11 @@ ACTION_MAP = {
     "conflicting": "report-conflict",
     "unanswerable": "abstain",
     "underspecified": "ask-clarification",
-    "outdated": "retrieve-fresh",
+    "outdated": "retrieve-fresh-source",
 }
 
 
-def _load_features(path: Path) -> dict[str, dict]:
+def _load_features(path: Path, samples: dict) -> dict[str, dict]:
     with path.open("rb") as f:
         raw = json.loads(f.read().decode("utf-8", "replace"))
     out: dict[str, dict] = {}
@@ -57,7 +58,7 @@ def _load_features(path: Path) -> dict[str, dict]:
                 len(a.get("claims", []))
                 for a in r.get("candidate_answers", [])
             ),
-            "time_sensitive": r.get("metadata", {}).get("time_sensitive", False),
+            "time_sensitive": is_time_sensitive(samples[sid].question) if sid in samples else False,
         }
     return out
 
@@ -144,9 +145,9 @@ def main() -> None:
     parser.add_argument("--out", required=True)
     args = parser.parse_args()
 
-    features_map = _load_features(Path(args.results))
     samples = load_benchmark(args.benchmark)
     gold = {s.id: s for s in samples}
+    features_map = _load_features(Path(args.results), gold)
     common = sorted(sid for sid in features_map if sid in gold)
     print(f"Loaded {len(features_map)} results, {len(common)} matched to benchmark")
 

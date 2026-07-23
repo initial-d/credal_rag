@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT))
 from oesc_rag.controller.credal_controller import CredalEvidenceController  # noqa: E402
 from oesc_rag.data.build_benchmark import load_benchmark  # noqa: E402
 from oesc_rag.evaluation.metrics import summarize  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import (  # noqa: E402
     CandidateAnswer,
     Claim,
@@ -106,7 +107,7 @@ def _score_rows(rows: list[dict], samples: dict, cfg: dict) -> tuple[dict, list[
         state = controller.predict(
             feats,
             previous_features=_previous_features(row),
-            time_sensitive=bool(sample.time_sensitive),
+            time_sensitive=is_time_sensitive(sample.question),
             num_claims=_num_claims(row),
             round_idx=_round_idx(row),
         )
@@ -141,7 +142,7 @@ def main() -> None:
                 "sample_id": row["sample_id"],
                 "features": StateFeatures(**row["features"]),
                 "previous_features": _previous_features(row),
-                "time_sensitive": bool(sample.time_sensitive),
+                "time_sensitive": is_time_sensitive(sample.question),
                 "num_claims": _num_claims(row),
                 "round_idx": _round_idx(row),
                 "gold_action": sample.gold_action,

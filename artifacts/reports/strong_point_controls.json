@@ -1,0 +1,724 @@
+{
+  "selection": "outer-fold train-only family and hyperparameter selection with grouped inner CV",
+  "point_families": [
+    "uncertainty_logit",
+    "fullquad_logit",
+    "rbf_svm",
+    "small_mlp"
+  ],
+  "runs": [
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "static",
+      "seed": 17,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.48342541436464087,
+      "credal_action_accuracy": 0.5386740331491713,
+      "point_macro_f1": 0.47679154836958243,
+      "credal_macro_f1": 0.5335457376665297,
+      "point_answer_auc": 0.6960490310004873,
+      "credal_answer_auc": 0.7121302995089402,
+      "selected_point_families": {
+        "fullquad_logit": 5,
+        "uncertainty_logit": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=1.0": 3,
+        "fullquad_logit:C=10.0": 2,
+        "uncertainty_logit:C=10.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.05449315808056977,
+          "ci95_low": 0.01078094658435495,
+          "ci95_high": 0.09859851197580968,
+          "probability_positive": 0.989
+        },
+        "answer_auc": {
+          "mean": 0.01471288465153625,
+          "ci95_low": -0.024036631080279508,
+          "ci95_high": 0.05539116422027813,
+          "probability_positive": 0.76
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "static",
+      "seed": 29,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.4861878453038674,
+      "credal_action_accuracy": 0.5441988950276243,
+      "point_macro_f1": 0.47409403564514885,
+      "credal_macro_f1": 0.5362294449336935,
+      "point_answer_auc": 0.7093751171421074,
+      "credal_answer_auc": 0.7146980545038798,
+      "selected_point_families": {
+        "uncertainty_logit": 1,
+        "fullquad_logit": 5
+      },
+      "selected_point_candidates": {
+        "uncertainty_logit:C=10.0": 1,
+        "fullquad_logit:C=10.0": 4,
+        "fullquad_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.059397412182393736,
+          "ci95_low": 0.020215629604442897,
+          "ci95_high": 0.10164835164835162,
+          "probability_positive": 0.998
+        },
+        "answer_auc": {
+          "mean": 0.004712880972165033,
+          "ci95_low": -0.03429030988628111,
+          "ci95_high": 0.044518456171390844,
+          "probability_positive": 0.6
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "static",
+      "seed": 43,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.511049723756906,
+      "credal_action_accuracy": 0.5469613259668509,
+      "point_macro_f1": 0.5059563799905888,
+      "credal_macro_f1": 0.5449190046148108,
+      "point_answer_auc": 0.7180155189863928,
+      "credal_answer_auc": 0.7166285564343817,
+      "selected_point_families": {
+        "fullquad_logit": 6
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=1.0": 2,
+        "fullquad_logit:C=10.0": 4
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.03504785774900026,
+          "ci95_low": -0.005633802816901401,
+          "ci95_high": 0.07410244506344793,
+          "probability_positive": 0.945
+        },
+        "answer_auc": {
+          "mean": -0.002524473168419669,
+          "ci95_low": -0.04028073604586331,
+          "ci95_high": 0.03385751747982674,
+          "probability_positive": 0.454
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "static",
+      "seed": 71,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.511049723756906,
+      "credal_action_accuracy": 0.5386740331491713,
+      "point_macro_f1": 0.4970531808594918,
+      "credal_macro_f1": 0.5323041970998604,
+      "point_answer_auc": 0.7276492859017131,
+      "credal_answer_auc": 0.7307980657495221,
+      "selected_point_families": {
+        "fullquad_logit": 6
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=0.1": 1,
+        "fullquad_logit:C=10.0": 3,
+        "fullquad_logit:C=1.0": 2
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.02832765603365997,
+          "ci95_low": -0.014291033661006836,
+          "ci95_high": 0.07184425618602795,
+          "probability_positive": 0.871
+        },
+        "answer_auc": {
+          "mean": 0.0036456272930660647,
+          "ci95_low": -0.03727124873326314,
+          "ci95_high": 0.04286013066450878,
+          "probability_positive": 0.57
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "static",
+      "seed": 101,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.5,
+      "credal_action_accuracy": 0.5331491712707183,
+      "point_macro_f1": 0.48985308768752805,
+      "credal_macro_f1": 0.5352993497451394,
+      "point_answer_auc": 0.674363684072422,
+      "credal_answer_auc": 0.7111369344379053,
+      "selected_point_families": {
+        "fullquad_logit": 5,
+        "rbf_svm": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=10.0": 2,
+        "fullquad_logit:C=1.0": 3,
+        "rbf_svm:C=30.0,gamma=scale": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.031783972935443175,
+          "ci95_low": -0.011081875631756425,
+          "ci95_high": 0.07536901717208616,
+          "probability_positive": 0.903
+        },
+        "answer_auc": {
+          "mean": 0.0350419686989035,
+          "ci95_low": -0.030216856370174478,
+          "ci95_high": 0.0974740070635363,
+          "probability_positive": 0.871
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "dynamic",
+      "seed": 17,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.56353591160221,
+      "credal_action_accuracy": 0.6132596685082873,
+      "point_macro_f1": 0.5674958076903033,
+      "credal_macro_f1": 0.6248159575137668,
+      "point_answer_auc": 0.6644675188364508,
+      "credal_answer_auc": 0.8244930089590283,
+      "selected_point_families": {
+        "uncertainty_logit": 3,
+        "rbf_svm": 2,
+        "fullquad_logit": 1
+      },
+      "selected_point_candidates": {
+        "uncertainty_logit:C=10.0": 2,
+        "rbf_svm:C=3.0,gamma=scale": 2,
+        "fullquad_logit:C=0.1": 1,
+        "uncertainty_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.04955510816499644,
+          "ci95_low": 0.0027927157647131885,
+          "ci95_high": 0.09537091913066739,
+          "probability_positive": 0.981
+        },
+        "answer_auc": {
+          "mean": 0.15801660975767817,
+          "ci95_low": 0.10286425461391216,
+          "ci95_high": 0.21591880307395006,
+          "probability_positive": 1.0
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "dynamic",
+      "seed": 29,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.5607734806629834,
+      "credal_action_accuracy": 0.6215469613259669,
+      "point_macro_f1": 0.5614014689595734,
+      "credal_macro_f1": 0.6274788273751974,
+      "point_answer_auc": 0.6880271394834502,
+      "credal_answer_auc": 0.8257112868763354,
+      "selected_point_families": {
+        "rbf_svm": 2,
+        "fullquad_logit": 4
+      },
+      "selected_point_candidates": {
+        "rbf_svm:C=3.0,gamma=scale": 1,
+        "fullquad_logit:C=10.0": 2,
+        "fullquad_logit:C=0.1": 1,
+        "rbf_svm:C=0.3,gamma=scale": 1,
+        "fullquad_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.060531136891792924,
+          "ci95_low": 0.02149965682910098,
+          "ci95_high": 0.10222414057704113,
+          "probability_positive": 0.999
+        },
+        "answer_auc": {
+          "mean": 0.13649560956743828,
+          "ci95_low": 0.06797929362875783,
+          "ci95_high": 0.21150376091282835,
+          "probability_positive": 1.0
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "dynamic",
+      "seed": 43,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.5276243093922652,
+      "credal_action_accuracy": 0.6049723756906077,
+      "point_macro_f1": 0.5372703020711993,
+      "credal_macro_f1": 0.608803963409318,
+      "point_answer_auc": 0.6623495895340555,
+      "credal_answer_auc": 0.8289725231472804,
+      "selected_point_families": {
+        "uncertainty_logit": 2,
+        "fullquad_logit": 2,
+        "rbf_svm": 2
+      },
+      "selected_point_candidates": {
+        "uncertainty_logit:C=1.0": 2,
+        "fullquad_logit:C=10.0": 2,
+        "rbf_svm:C=30.0,gamma=scale": 1,
+        "rbf_svm:C=3.0,gamma=scale": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.07738008675246874,
+          "ci95_low": 0.030210554371002136,
+          "ci95_high": 0.1208791208791209,
+          "probability_positive": 0.998
+        },
+        "answer_auc": {
+          "mean": 0.1658387227008228,
+          "ci95_low": 0.10050548478729054,
+          "ci95_high": 0.22865960265192314,
+          "probability_positive": 1.0
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "dynamic",
+      "seed": 71,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.5773480662983426,
+      "credal_action_accuracy": 0.6049723756906077,
+      "point_macro_f1": 0.5821780092513659,
+      "credal_macro_f1": 0.6078545620228878,
+      "point_answer_auc": 0.7120928140345616,
+      "credal_answer_auc": 0.8345203733553248,
+      "selected_point_families": {
+        "fullquad_logit": 4,
+        "rbf_svm": 1,
+        "uncertainty_logit": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=10.0": 2,
+        "rbf_svm:C=3.0,gamma=scale": 1,
+        "fullquad_logit:C=0.1": 2,
+        "uncertainty_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.029399528794571337,
+          "ci95_low": -0.010877155695895008,
+          "ci95_high": 0.07223739495798315,
+          "probability_positive": 0.916
+        },
+        "answer_auc": {
+          "mean": 0.12265202437766959,
+          "ci95_low": 0.06366646377693724,
+          "ci95_high": 0.17895106614848488,
+          "probability_positive": 1.0
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3.2",
+      "form": "dynamic",
+      "seed": 101,
+      "n_rounds": 362,
+      "point_action_accuracy": 0.5469613259668509,
+      "credal_action_accuracy": 0.6215469613259669,
+      "point_macro_f1": 0.5527477972939435,
+      "credal_macro_f1": 0.6281505597344977,
+      "point_answer_auc": 0.7261686096637553,
+      "credal_answer_auc": 0.8265547100498557,
+      "selected_point_families": {
+        "fullquad_logit": 4,
+        "uncertainty_logit": 1,
+        "rbf_svm": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=0.1": 4,
+        "uncertainty_logit:C=1.0": 1,
+        "rbf_svm:C=3.0,gamma=scale": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.07364466005465367,
+          "ci95_low": 0.031150592685204228,
+          "ci95_high": 0.11263736263736263,
+          "probability_positive": 1.0
+        },
+        "answer_auc": {
+          "mean": 0.0998086797791409,
+          "ci95_low": 0.047767565045035904,
+          "ci95_high": 0.1559022280440998,
+          "probability_positive": 1.0
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "static",
+      "seed": 17,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5562130177514792,
+      "credal_action_accuracy": 0.5769230769230769,
+      "point_macro_f1": 0.5301248111595465,
+      "credal_macro_f1": 0.5581138800222457,
+      "point_answer_auc": 0.6844318181818182,
+      "credal_answer_auc": 0.699659090909091,
+      "selected_point_families": {
+        "fullquad_logit": 5,
+        "uncertainty_logit": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=1.0": 2,
+        "fullquad_logit:C=10.0": 3,
+        "uncertainty_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.02042869944251428,
+          "ci95_low": -0.01724262148464676,
+          "ci95_high": 0.0573089708186532,
+          "probability_positive": 0.842
+        },
+        "answer_auc": {
+          "mean": 0.01475270685843416,
+          "ci95_low": -0.032515239352020366,
+          "ci95_high": 0.0655462763745395,
+          "probability_positive": 0.709
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "static",
+      "seed": 29,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5384615384615384,
+      "credal_action_accuracy": 0.5739644970414202,
+      "point_macro_f1": 0.5226860943885484,
+      "credal_macro_f1": 0.5571814260560566,
+      "point_answer_auc": 0.6177272727272727,
+      "credal_answer_auc": 0.6873636363636364,
+      "selected_point_families": {
+        "rbf_svm": 2,
+        "fullquad_logit": 4
+      },
+      "selected_point_candidates": {
+        "rbf_svm:C=3.0,gamma=0.3": 2,
+        "fullquad_logit:C=1.0": 2,
+        "fullquad_logit:C=10.0": 2
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.03688630883457779,
+          "ci95_low": -0.005669006856345187,
+          "ci95_high": 0.07737009793439674,
+          "probability_positive": 0.955
+        },
+        "answer_auc": {
+          "mean": 0.06937637169174983,
+          "ci95_low": 0.003761100832404513,
+          "ci95_high": 0.14325407671755883,
+          "probability_positive": 0.98
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "static",
+      "seed": 43,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5532544378698225,
+      "credal_action_accuracy": 0.5857988165680473,
+      "point_macro_f1": 0.534357395303077,
+      "credal_macro_f1": 0.5657598882164577,
+      "point_answer_auc": 0.6679090909090909,
+      "credal_answer_auc": 0.6855454545454546,
+      "selected_point_families": {
+        "uncertainty_logit": 4,
+        "fullquad_logit": 2
+      },
+      "selected_point_candidates": {
+        "uncertainty_logit:C=1.0": 4,
+        "fullquad_logit:C=1.0": 2
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.033038993050778905,
+          "ci95_low": -0.0030216071772926957,
+          "ci95_high": 0.069575358093548,
+          "probability_positive": 0.96
+        },
+        "answer_auc": {
+          "mean": 0.019512718995644638,
+          "ci95_low": -0.036306539846251505,
+          "ci95_high": 0.08037025403080757,
+          "probability_positive": 0.734
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "static",
+      "seed": 71,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5650887573964497,
+      "credal_action_accuracy": 0.5739644970414202,
+      "point_macro_f1": 0.5417197413719247,
+      "credal_macro_f1": 0.5542457438245489,
+      "point_answer_auc": 0.6919090909090909,
+      "credal_answer_auc": 0.6845454545454546,
+      "selected_point_families": {
+        "fullquad_logit": 6
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=1.0": 2,
+        "fullquad_logit:C=10.0": 3,
+        "fullquad_logit:C=0.1": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.009377995846019276,
+          "ci95_low": -0.03226282234275391,
+          "ci95_high": 0.04909499676104097,
+          "probability_positive": 0.655
+        },
+        "answer_auc": {
+          "mean": -0.0078070596187822545,
+          "ci95_low": -0.06711560548023005,
+          "ci95_high": 0.04927636028782607,
+          "probability_positive": 0.391
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "static",
+      "seed": 101,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5562130177514792,
+      "credal_action_accuracy": 0.5562130177514792,
+      "point_macro_f1": 0.5399104915552284,
+      "credal_macro_f1": 0.5322351253132828,
+      "point_answer_auc": 0.6379772727272728,
+      "credal_answer_auc": 0.6850681818181819,
+      "selected_point_families": {
+        "rbf_svm": 2,
+        "fullquad_logit": 4
+      },
+      "selected_point_candidates": {
+        "rbf_svm:C=3.0,gamma=0.3": 2,
+        "fullquad_logit:C=10.0": 4
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": -0.00017272203163909162,
+          "ci95_low": -0.041669776119403056,
+          "ci95_high": 0.039304612053158265,
+          "probability_positive": 0.476
+        },
+        "answer_auc": {
+          "mean": 0.046032494055040486,
+          "ci95_low": -0.030483001869339717,
+          "ci95_high": 0.1270550903432162,
+          "probability_positive": 0.864
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "dynamic",
+      "seed": 17,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5887573964497042,
+      "credal_action_accuracy": 0.621301775147929,
+      "point_macro_f1": 0.5750174933670134,
+      "credal_macro_f1": 0.611311759339764,
+      "point_answer_auc": 0.7716136363636363,
+      "credal_answer_auc": 0.8016590909090909,
+      "selected_point_families": {
+        "fullquad_logit": 5,
+        "uncertainty_logit": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=10.0": 2,
+        "fullquad_logit:C=0.1": 2,
+        "uncertainty_logit:C=1.0": 1,
+        "fullquad_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.03251134095278533,
+          "ci95_low": -0.0028741879060470016,
+          "ci95_high": 0.06667173252279633,
+          "probability_positive": 0.957
+        },
+        "answer_auc": {
+          "mean": 0.029506592217212843,
+          "ci95_low": -0.01743791570271832,
+          "ci95_high": 0.07764568355376701,
+          "probability_positive": 0.896
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "dynamic",
+      "seed": 29,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5798816568047337,
+      "credal_action_accuracy": 0.6094674556213018,
+      "point_macro_f1": 0.5737069621369989,
+      "credal_macro_f1": 0.5997963987016933,
+      "point_answer_auc": 0.7207727272727272,
+      "credal_answer_auc": 0.8115454545454546,
+      "selected_point_families": {
+        "uncertainty_logit": 3,
+        "fullquad_logit": 2,
+        "rbf_svm": 1
+      },
+      "selected_point_candidates": {
+        "uncertainty_logit:C=10.0": 1,
+        "uncertainty_logit:C=1.0": 2,
+        "fullquad_logit:C=0.1": 1,
+        "fullquad_logit:C=1.0": 1,
+        "rbf_svm:C=3.0,gamma=scale": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.029564442681301963,
+          "ci95_low": -0.0028737702474410376,
+          "ci95_high": 0.06061529933481158,
+          "probability_positive": 0.956
+        },
+        "answer_auc": {
+          "mean": 0.08896285007540267,
+          "ci95_low": 0.030021345842240057,
+          "ci95_high": 0.1445977651463434,
+          "probability_positive": 0.999
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "dynamic",
+      "seed": 43,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5857988165680473,
+      "credal_action_accuracy": 0.6242603550295858,
+      "point_macro_f1": 0.5857920814608811,
+      "credal_macro_f1": 0.6125327039993765,
+      "point_answer_auc": 0.6779545454545455,
+      "credal_answer_auc": 0.8096363636363636,
+      "selected_point_families": {
+        "fullquad_logit": 3,
+        "uncertainty_logit": 1,
+        "rbf_svm": 2
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=10.0": 2,
+        "uncertainty_logit:C=10.0": 1,
+        "rbf_svm:C=3.0,gamma=scale": 2,
+        "fullquad_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.03849937081628214,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0791064116518944,
+          "probability_positive": 0.969
+        },
+        "answer_auc": {
+          "mean": 0.13007865668690272,
+          "ci95_low": 0.04465617463089658,
+          "ci95_high": 0.20955458274538907,
+          "probability_positive": 0.999
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "dynamic",
+      "seed": 71,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5710059171597633,
+      "credal_action_accuracy": 0.621301775147929,
+      "point_macro_f1": 0.5659739496027298,
+      "credal_macro_f1": 0.6121074654184202,
+      "point_answer_auc": 0.7662045454545454,
+      "credal_answer_auc": 0.7987954545454545,
+      "selected_point_families": {
+        "fullquad_logit": 3,
+        "uncertainty_logit": 3
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=0.1": 2,
+        "uncertainty_logit:C=1.0": 2,
+        "fullquad_logit:C=1.0": 1,
+        "uncertainty_logit:C=10.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.049978741885090716,
+          "ci95_low": 0.017540045766590334,
+          "ci95_high": 0.08589366659991621,
+          "probability_positive": 0.998
+        },
+        "answer_auc": {
+          "mean": 0.03270948155135664,
+          "ci95_low": -0.006897714318285428,
+          "ci95_high": 0.07271898125490056,
+          "probability_positive": 0.951
+        }
+      }
+    },
+    {
+      "backbone": "DeepSeek-v3",
+      "form": "dynamic",
+      "seed": 101,
+      "n_rounds": 338,
+      "point_action_accuracy": 0.5857988165680473,
+      "credal_action_accuracy": 0.591715976331361,
+      "point_macro_f1": 0.5767213053093615,
+      "credal_macro_f1": 0.5770842144259866,
+      "point_answer_auc": 0.80025,
+      "credal_answer_auc": 0.8035681818181818,
+      "selected_point_families": {
+        "fullquad_logit": 4,
+        "small_mlp": 1,
+        "uncertainty_logit": 1
+      },
+      "selected_point_candidates": {
+        "fullquad_logit:C=10.0": 1,
+        "fullquad_logit:C=1.0": 2,
+        "fullquad_logit:C=0.1": 1,
+        "small_mlp:alpha=0.1": 1,
+        "uncertainty_logit:C=1.0": 1
+      },
+      "paired": {
+        "action_accuracy": {
+          "mean": 0.004640229811894398,
+          "ci95_low": -0.02995848793211125,
+          "ci95_high": 0.04179104477611939,
+          "probability_positive": 0.559
+        },
+        "answer_auc": {
+          "mean": 0.0029555297413028127,
+          "ci95_low": -0.04070995140892945,
+          "ci95_high": 0.04721482845848263,
+          "probability_positive": 0.554
+        }
+      }
+    }
+  ]
+}

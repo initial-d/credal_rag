@@ -1,0 +1,5565 @@
+{
+  "strict_no_leakage": true,
+  "note": "Offline component/source-correlation stress tests from logged OESC feature rows; no LLM calls.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "frac_train": 0.5,
+  "selection_objective": "boundary",
+  "action_summary": {
+    "esc:all:oesc_full_extreme": {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "n_seeds": 6,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family_counts": {
+        "logistic": 2,
+        "kernel": 2,
+        "lda": 2
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5472222222222223,
+          "std": 0.0327730693416725,
+          "ci95_low": 0.5209983051395191,
+          "ci95_high": 0.5734461393049255
+        },
+        "false_answer_rate": {
+          "mean": 0.13166666666666668,
+          "std": 0.043089055068157,
+          "ci95_low": 0.09718824185088112,
+          "ci95_high": 0.16614509148245224
+        },
+        "closure_recall": {
+          "mean": 0.24166666666666667,
+          "std": 0.12812754062521714,
+          "ci95_low": 0.1391432818003619,
+          "ci95_high": 0.34419005153297144
+        },
+        "over_abstention_rate": {
+          "mean": 0.08333333333333334,
+          "std": 0.0408248290463863,
+          "ci95_low": 0.05066666666666668,
+          "ci95_high": 0.116
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3388355987934504,
+          "std": 0.027852993572683178,
+          "ci95_low": -0.3611226353337342,
+          "ci95_high": -0.3165485622531666
+        },
+        "train_cv_score": {
+          "mean": 0.6380555555555555,
+          "std": 0.06052012215110927,
+          "ci95_low": 0.5896293721981206,
+          "ci95_high": 0.6864817389129904
+        }
+      }
+    },
+    "esc:all:oesc_signature": {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "n_seeds": 6,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family_counts": {
+        "lda": 2,
+        "kernel": 3,
+        "logistic": 1
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5763888888888888,
+          "std": 0.02069397836909906,
+          "ci95_low": 0.5598302575564104,
+          "ci95_high": 0.5929475202213673
+        },
+        "false_answer_rate": {
+          "mean": 0.16166666666666668,
+          "std": 0.03311595788538611,
+          "ci95_low": 0.13516838160685363,
+          "ci95_high": 0.18816495172647973
+        },
+        "closure_recall": {
+          "mean": 0.275,
+          "std": 0.108397416943394,
+          "ci95_low": 0.1882640020906352,
+          "ci95_high": 0.36173599790936484
+        },
+        "over_abstention_rate": {
+          "mean": 0.05,
+          "std": 0.0316227766016838,
+          "ci95_low": 0.024696508804778205,
+          "ci95_high": 0.0753034911952218
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3518911543490059,
+          "std": 0.01753309565288277,
+          "ci95_low": -0.36592055274959034,
+          "ci95_high": -0.3378617559484215
+        },
+        "train_cv_score": {
+          "mean": 0.6727777777777778,
+          "std": 0.08610501770555579,
+          "ci95_low": 0.6038794142716164,
+          "ci95_high": 0.7416761412839392
+        }
+      }
+    },
+    "esc:all:oesc_signature_credal": {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "n_seeds": 6,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family_counts": {
+        "logistic": 4,
+        "kernel": 1,
+        "lda": 1
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5611111111111111,
+          "std": 0.022152668930418763,
+          "ci95_low": 0.5433852842398026,
+          "ci95_high": 0.5788369379824196
+        },
+        "false_answer_rate": {
+          "mean": 0.13666666666666666,
+          "std": 0.0408248290463863,
+          "ci95_low": 0.104,
+          "ci95_high": 0.16933333333333334
+        },
+        "closure_recall": {
+          "mean": 0.2583333333333333,
+          "std": 0.11583033569262703,
+          "ci95_low": 0.1656497617338074,
+          "ci95_high": 0.3510169049328592
+        },
+        "over_abstention_rate": {
+          "mean": 0.08333333333333334,
+          "std": 0.051639777949432225,
+          "ci95_low": 0.04201290524046652,
+          "ci95_high": 0.12465376142620016
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3327244876823392,
+          "std": 0.030389082709835848,
+          "ci95_low": -0.35704081816984784,
+          "ci95_high": -0.30840815719483056
+        },
+        "train_cv_score": {
+          "mean": 0.6538888888888889,
+          "std": 0.058733547735767076,
+          "ci95_low": 0.6068922627951199,
+          "ci95_high": 0.7008855149826578
+        }
+      }
+    },
+    "esc:all:sure_style": {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "n_seeds": 6,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family_counts": {
+        "kernel": 5,
+        "logistic": 1
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5055555555555555,
+          "std": 0.026701366312662036,
+          "ci95_low": 0.48419001274117596,
+          "ci95_high": 0.5269210983699351
+        },
+        "false_answer_rate": {
+          "mean": 0.08666666666666667,
+          "std": 0.11219031449580069,
+          "ci95_low": -0.0031042813683803544,
+          "ci95_high": 0.1764376147017137
+        },
+        "closure_recall": {
+          "mean": 0.09166666666666667,
+          "std": 0.1772474729486056,
+          "ci95_low": -0.05016084986113711,
+          "ci95_high": 0.23349418319447046
+        },
+        "over_abstention_rate": {
+          "mean": 0.15,
+          "std": 0.06324555320336758,
+          "ci95_low": 0.0993930176095564,
+          "ci95_high": 0.20060698239044358
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3388355987934504,
+          "std": 0.056488615232226036,
+          "ci95_low": -0.3840359047679357,
+          "ci95_high": -0.29363529281896505
+        },
+        "train_cv_score": {
+          "mean": 0.5930555555555556,
+          "std": 0.07581715334105299,
+          "ci95_low": 0.5323891980064855,
+          "ci95_high": 0.6537219131046256
+        }
+      }
+    },
+    "real:all:oesc_full_extreme": {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "n_seeds": 6,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family_counts": {
+        "logistic": 4,
+        "kernel": 2
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.6966590736522399,
+          "std": 0.016452504692498426,
+          "ci95_low": 0.6834943280997,
+          "ci95_high": 0.7098238192047798
+        },
+        "false_answer_rate": {
+          "mean": 0.12728937728937728,
+          "std": 0.03216359182200028,
+          "ci95_low": 0.10155314379141944,
+          "ci95_high": 0.15302561078733512
+        },
+        "closure_recall": {
+          "mean": 0.3977777777777778,
+          "std": 0.06820448556987914,
+          "ci95_low": 0.3432028230914719,
+          "ci95_high": 0.4523527324640837
+        },
+        "over_abstention_rate": {
+          "mean": 0.18888888888888888,
+          "std": 0.033110365390558526,
+          "ci95_low": 0.1623950787569233,
+          "ci95_high": 0.21538269902085447
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3169769766309998,
+          "std": 0.011882346972625735,
+          "ci95_low": -0.3264848343940147,
+          "ci95_high": -0.30746911886798484
+        },
+        "train_cv_score": {
+          "mean": 0.94523620014245,
+          "std": 0.02547236775491176,
+          "ci95_low": 0.9248540609860313,
+          "ci95_high": 0.9656183392988688
+        }
+      }
+    },
+    "real:all:oesc_signature": {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "n_seeds": 6,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family_counts": {
+        "kernel": 3,
+        "logistic": 3
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.7023538344722855,
+          "std": 0.02178546859885106,
+          "ci95_low": 0.6849218290599127,
+          "ci95_high": 0.7197858398846583
+        },
+        "false_answer_rate": {
+          "mean": 0.10576923076923077,
+          "std": 0.030678339066249734,
+          "ci95_low": 0.08122144699221906,
+          "ci95_high": 0.13031701454624248
+        },
+        "closure_recall": {
+          "mean": 0.3577777777777778,
+          "std": 0.1257628573796584,
+          "ci95_low": 0.25714653358074935,
+          "ci95_high": 0.45840902197480626
+        },
+        "over_abstention_rate": {
+          "mean": 0.18444444444444447,
+          "std": 0.021361093050129634,
+          "ci95_low": 0.1673520101929408,
+          "ci95_high": 0.20153687869594814
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.30665197058162014,
+          "std": 0.01816335223318937,
+          "ci95_low": -0.3211856792782735,
+          "ci95_high": -0.29211826188496676
+        },
+        "train_cv_score": {
+          "mean": 0.97186147995523,
+          "std": 0.04008663505293272,
+          "ci95_low": 0.9397854915028452,
+          "ci95_high": 1.0039374684076148
+        }
+      }
+    },
+    "real:all:oesc_signature_credal": {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "n_seeds": 6,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family_counts": {
+        "logistic": 4,
+        "kernel": 2
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.6985573272589217,
+          "std": 0.01615011143039685,
+          "ci95_low": 0.6856345467096914,
+          "ci95_high": 0.7114801078081521
+        },
+        "false_answer_rate": {
+          "mean": 0.10851648351648352,
+          "std": 0.040776116832043914,
+          "ci95_low": 0.07588879473914763,
+          "ci95_high": 0.14114417229381943
+        },
+        "closure_recall": {
+          "mean": 0.3155555555555556,
+          "std": 0.0887109329768864,
+          "ci95_low": 0.2445720255583499,
+          "ci95_high": 0.3865390855527613
+        },
+        "over_abstention_rate": {
+          "mean": 0.18666666666666668,
+          "std": 0.02921186973360886,
+          "ci95_low": 0.16329230274186887,
+          "ci95_high": 0.21004103059146448
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.3161403015369215,
+          "std": 0.013774891461655177,
+          "ci95_low": -0.3271625102823917,
+          "ci95_high": -0.30511809279145136
+        },
+        "train_cv_score": {
+          "mean": 0.940952648046398,
+          "std": 0.02254186893760516,
+          "ci95_low": 0.922915396309428,
+          "ci95_high": 0.958989899783368
+        }
+      }
+    },
+    "real:all:sure_style": {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "n_seeds": 6,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family_counts": {
+        "kernel": 3,
+        "logistic": 3
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5094912680334093,
+          "std": 0.018765655497745566,
+          "ci95_low": 0.49447561635168796,
+          "ci95_high": 0.5245069197151305
+        },
+        "false_answer_rate": {
+          "mean": 0.21565934065934064,
+          "std": 0.13031074395126346,
+          "ci95_low": 0.11138902930287277,
+          "ci95_high": 0.31992965201580853
+        },
+        "closure_recall": {
+          "mean": 0.4288888888888889,
+          "std": 0.21306928102971232,
+          "ci95_low": 0.25839795621662975,
+          "ci95_high": 0.599379821561148
+        },
+        "over_abstention_rate": {
+          "mean": 0.18666666666666668,
+          "std": 0.011925695879998881,
+          "ci95_low": 0.17712412255368779,
+          "ci95_high": 0.19620921077964557
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.34697336369116816,
+          "std": 0.035259319543980594,
+          "ci95_low": -0.3751866952675965,
+          "ci95_high": -0.3187600321147398
+        },
+        "train_cv_score": {
+          "mean": 0.5081141000203501,
+          "std": 0.04268692453787259,
+          "ci95_low": 0.4739574466435671,
+          "ci95_high": 0.542270753397133
+        }
+      }
+    },
+    "real:hotpot_3state:oesc_full_extreme": {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "n_seeds": 6,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family_counts": {
+        "kernel": 3,
+        "lda": 1,
+        "logistic": 2
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.52,
+          "std": 0.032172375237073524,
+          "ci95_low": 0.4942567383062335,
+          "ci95_high": 0.5457432616937665
+        },
+        "false_answer_rate": {
+          "mean": 0.21333333333333332,
+          "std": 0.04770278351999551,
+          "ci95_low": 0.17516315688141776,
+          "ci95_high": 0.2515035097852489
+        },
+        "closure_recall": {
+          "mean": 0.3,
+          "std": 0.0771722460186015,
+          "ci95_low": 0.23824934248363258,
+          "ci95_high": 0.36175065751636737
+        },
+        "over_abstention_rate": {
+          "mean": 0.18,
+          "std": 0.040221608343995616,
+          "ci95_low": 0.1478160104215592,
+          "ci95_high": 0.21218398957844078
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.43307819118951013,
+          "std": 0.03685603064477725,
+          "ci95_low": -0.46256915773737767,
+          "ci95_high": -0.4035872246416426
+        },
+        "train_cv_score": {
+          "mean": 0.4734074074074074,
+          "std": 0.03682341355724952,
+          "ci95_low": 0.44394253996517713,
+          "ci95_high": 0.5028722748496377
+        }
+      }
+    },
+    "real:hotpot_3state:oesc_signature": {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "n_seeds": 6,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family_counts": {
+        "logistic": 3,
+        "kernel": 3
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5303703703703704,
+          "std": 0.0368290456137957,
+          "ci95_low": 0.5009009963443248,
+          "ci95_high": 0.5598397443964159
+        },
+        "false_answer_rate": {
+          "mean": 0.2688888888888889,
+          "std": 0.10722078294946505,
+          "ci95_low": 0.1830943942599095,
+          "ci95_high": 0.3546833835178683
+        },
+        "closure_recall": {
+          "mean": 0.41333333333333333,
+          "std": 0.1319932658214889,
+          "ci95_low": 0.30771672408957773,
+          "ci95_high": 0.5189499425770889
+        },
+        "over_abstention_rate": {
+          "mean": 0.19333333333333333,
+          "std": 0.03451247761478608,
+          "ci95_low": 0.16571759976095216,
+          "ci95_high": 0.2209490669057145
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.4185596726709916,
+          "std": 0.04952746676428525,
+          "ci95_low": -0.4581898998005411,
+          "ci95_high": -0.3789294455414421
+        },
+        "train_cv_score": {
+          "mean": 0.47740740740740745,
+          "std": 0.02935610788164621,
+          "ci95_low": 0.45391762892699206,
+          "ci95_high": 0.5008971858878228
+        }
+      }
+    },
+    "real:hotpot_3state:oesc_signature_credal": {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "n_seeds": 6,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family_counts": {
+        "kernel": 4,
+        "lda": 1,
+        "logistic": 1
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5170370370370371,
+          "std": 0.030230935563104498,
+          "ci95_low": 0.4928472506220263,
+          "ci95_high": 0.5412268234520479
+        },
+        "false_answer_rate": {
+          "mean": 0.2866666666666667,
+          "std": 0.1437281384342599,
+          "ci95_low": 0.17166020372428015,
+          "ci95_high": 0.4016731296090532
+        },
+        "closure_recall": {
+          "mean": 0.4,
+          "std": 0.2129997391756358,
+          "ci95_low": 0.22956471240010404,
+          "ci95_high": 0.570435287599896
+        },
+        "over_abstention_rate": {
+          "mean": 0.19333333333333333,
+          "std": 0.03238655413730965,
+          "ci95_low": 0.16741869282661218,
+          "ci95_high": 0.21924797384005448
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.45189300600432497,
+          "std": 0.06450293338012957,
+          "ci95_low": -0.503506102077716,
+          "ci95_high": -0.400279909930934
+        },
+        "train_cv_score": {
+          "mean": 0.46762962962962956,
+          "std": 0.024828763354463153,
+          "ci95_low": 0.44776248124979845,
+          "ci95_high": 0.4874967780094607
+        }
+      }
+    },
+    "real:hotpot_3state:sure_style": {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "n_seeds": 6,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family_counts": {
+        "kernel": 5,
+        "logistic": 1
+      },
+      "metrics": {
+        "action_accuracy": {
+          "mean": 0.5059259259259259,
+          "std": 0.027743682779263062,
+          "ci95_low": 0.4837263562369464,
+          "ci95_high": 0.5281254956149054
+        },
+        "false_answer_rate": {
+          "mean": 0.24555555555555555,
+          "std": 0.12084271994192684,
+          "ci95_low": 0.14886124124621736,
+          "ci95_high": 0.34224986986489375
+        },
+        "closure_recall": {
+          "mean": 0.31777777777777777,
+          "std": 0.2152277002687223,
+          "ci95_low": 0.14555975001523555,
+          "ci95_high": 0.48999580554031996
+        },
+        "over_abstention_rate": {
+          "mean": 0.18222222222222223,
+          "std": 0.0217732421580727,
+          "ci95_low": 0.1648,
+          "ci95_high": 0.19964444444444446
+        },
+        "cost_adjusted_utility": {
+          "mean": -0.42004115415247306,
+          "std": 0.03859828031209353,
+          "ci95_low": -0.4509262107788971,
+          "ci95_high": -0.389156097526049
+        },
+        "train_cv_score": {
+          "mean": 0.456962962962963,
+          "std": 0.033879573704568525,
+          "ci95_low": 0.4298536579917553,
+          "ci95_high": 0.48407226793417074
+        }
+      }
+    }
+  },
+  "gate_digest": {
+    "esc": {
+      "learned_signature": {
+        "auc": {
+          "mean": 0.7163333333333333,
+          "std": 0.025226309017901682
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.1,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.07666666666666666,
+            "std": 0.008164965809277261
+          },
+          "answer_error_rate": {
+            "mean": 0.6388888888888888,
+            "std": 0.06804138174397716
+          },
+          "closure_recall": {
+            "mean": 0.21666666666666667,
+            "std": 0.04082482904638629
+          },
+          "answer_precision": {
+            "mean": 0.3611111111111111,
+            "std": 0.06804138174397718
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.05416666666666667,
+            "std": 0.03603624718406609
+          },
+          "false_answer_rate": {
+            "mean": 0.045,
+            "std": 0.020736441353327723
+          },
+          "answer_error_rate": {
+            "mean": 0.8084415584415584,
+            "std": 0.22076967129844124
+          },
+          "closure_recall": {
+            "mean": 0.1,
+            "std": 0.12649110640673517
+          },
+          "answer_precision": {
+            "mean": 0.19155844155844157,
+            "std": 0.22076967129844124
+          }
+        }
+      },
+      "learned_point": {
+        "auc": {
+          "mean": 0.6362916666666667,
+          "std": 0.07180466848796578
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.1,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.07833333333333334,
+            "std": 0.00983192080250175
+          },
+          "answer_error_rate": {
+            "mean": 0.6527777777777778,
+            "std": 0.08193267335418125
+          },
+          "closure_recall": {
+            "mean": 0.20833333333333334,
+            "std": 0.04915960401250875
+          },
+          "answer_precision": {
+            "mean": 0.3472222222222222,
+            "std": 0.08193267335418125
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.07222222222222222,
+            "std": 0.03676753801727622
+          },
+          "false_answer_rate": {
+            "mean": 0.05666666666666667,
+            "std": 0.02732520204255893
+          },
+          "answer_error_rate": {
+            "mean": 0.7194250194250195,
+            "std": 0.18432063463356113
+          },
+          "closure_recall": {
+            "mean": 0.15,
+            "std": 0.10954451150103323
+          },
+          "answer_precision": {
+            "mean": 0.2805749805749806,
+            "std": 0.1843206346335611
+          }
+        }
+      },
+      "learned_credal": {
+        "auc": {
+          "mean": 0.6540416666666666,
+          "std": 0.06528598943622335
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.10277777777777779,
+            "std": 0.004303314829119351
+          },
+          "false_answer_rate": {
+            "mean": 0.075,
+            "std": 0.018708286933869705
+          },
+          "answer_error_rate": {
+            "mean": 0.6057692307692307,
+            "std": 0.13936964788224812
+          },
+          "closure_recall": {
+            "mean": 0.24166666666666667,
+            "std": 0.0801040989379861
+          },
+          "answer_precision": {
+            "mean": 0.3942307692307692,
+            "std": 0.1393696478822481
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.075,
+            "std": 0.0380058475033046
+          },
+          "false_answer_rate": {
+            "mean": 0.056666666666666664,
+            "std": 0.033862466931200784
+          },
+          "answer_error_rate": {
+            "mean": 0.5925671550671551,
+            "std": 0.17836759679462746
+          },
+          "closure_recall": {
+            "mean": 0.16666666666666666,
+            "std": 0.0752772652709081
+          },
+          "answer_precision": {
+            "mean": 0.40743284493284493,
+            "std": 0.17836759679462746
+          }
+        }
+      },
+      "learned_raw": {
+        "auc": {
+          "mean": 0.7104583333333333,
+          "std": 0.033309314262930524
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.1,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.08,
+            "std": 0.008944271909999154
+          },
+          "answer_error_rate": {
+            "mean": 0.6666666666666666,
+            "std": 0.07453559924999298
+          },
+          "closure_recall": {
+            "mean": 0.2,
+            "std": 0.044721359549995794
+          },
+          "answer_precision": {
+            "mean": 0.3333333333333333,
+            "std": 0.07453559924999299
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.05555555555555556,
+            "std": 0.034020690871988585
+          },
+          "false_answer_rate": {
+            "mean": 0.04,
+            "std": 0.02683281572999748
+          },
+          "answer_error_rate": {
+            "mean": 0.5192307692307693,
+            "std": 0.2663999529114872
+          },
+          "closure_recall": {
+            "mean": 0.13333333333333333,
+            "std": 0.0752772652709081
+          },
+          "answer_precision": {
+            "mean": 0.4807692307692308,
+            "std": 0.2663999529114872
+          }
+        }
+      },
+      "learned_raw_credal": {
+        "auc": {
+          "mean": 0.710625,
+          "std": 0.050719756998629247
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.1,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.07333333333333333,
+            "std": 0.00516397779494322
+          },
+          "answer_error_rate": {
+            "mean": 0.6111111111111112,
+            "std": 0.04303314829119348
+          },
+          "closure_recall": {
+            "mean": 0.23333333333333334,
+            "std": 0.025819888974716106
+          },
+          "answer_precision": {
+            "mean": 0.3888888888888889,
+            "std": 0.04303314829119354
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.05277777777777778,
+            "std": 0.03676753801727622
+          },
+          "false_answer_rate": {
+            "mean": 0.03666666666666667,
+            "std": 0.028751811537130433
+          },
+          "answer_error_rate": {
+            "mean": 0.6053418803418803,
+            "std": 0.24372522098521326
+          },
+          "closure_recall": {
+            "mean": 0.13333333333333333,
+            "std": 0.08755950357709132
+          },
+          "answer_precision": {
+            "mean": 0.39465811965811964,
+            "std": 0.24372522098521326
+          }
+        }
+      }
+    },
+    "real": {
+      "learned_signature": {
+        "auc": {
+          "mean": 0.8193559218559219,
+          "std": 0.017786888820936594
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.10022779043280182,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.06318681318681318,
+            "std": 0.011393649095235011
+          },
+          "answer_error_rate": {
+            "mean": 0.5227272727272727,
+            "std": 0.09425655160603508
+          },
+          "closure_recall": {
+            "mean": 0.28,
+            "std": 0.055297176942207246
+          },
+          "answer_precision": {
+            "mean": 0.4772727272727273,
+            "std": 0.09425655160603512
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.07593014426727411,
+            "std": 0.007978086886295335
+          },
+          "false_answer_rate": {
+            "mean": 0.046703296703296704,
+            "std": 0.010710763016273587
+          },
+          "answer_error_rate": {
+            "mean": 0.5081740139154832,
+            "std": 0.09797254356500781
+          },
+          "closure_recall": {
+            "mean": 0.2177777777777778,
+            "std": 0.04272218610025926
+          },
+          "answer_precision": {
+            "mean": 0.4918259860845168,
+            "std": 0.0979725435650078
+          }
+        }
+      },
+      "learned_point": {
+        "auc": {
+          "mean": 0.6586477411477412,
+          "std": 0.021145322535236277
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.10022779043280182,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.07783882783882784,
+            "std": 0.005934744229311226
+          },
+          "answer_error_rate": {
+            "mean": 0.6439393939393939,
+            "std": 0.049096520442483776
+          },
+          "closure_recall": {
+            "mean": 0.2088888888888889,
+            "std": 0.028803291992923825
+          },
+          "answer_precision": {
+            "mean": 0.3560606060606061,
+            "std": 0.04909652044248379
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.04935459377372817,
+            "std": 0.027398053990385293
+          },
+          "false_answer_rate": {
+            "mean": 0.03708791208791209,
+            "std": 0.020832075395746018
+          },
+          "answer_error_rate": {
+            "mean": 0.6251430001430002,
+            "std": 0.08236859673873545
+          },
+          "closure_recall": {
+            "mean": 0.1088888888888889,
+            "std": 0.07225469355509537
+          },
+          "answer_precision": {
+            "mean": 0.37485699985699983,
+            "std": 0.08236859673873546
+          }
+        }
+      },
+      "learned_credal": {
+        "auc": {
+          "mean": 0.6571733821733822,
+          "std": 0.017911183998805997
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.1006074411541382,
+            "std": 0.0009299505477536734
+          },
+          "false_answer_rate": {
+            "mean": 0.07921245421245421,
+            "std": 0.008407969912921632
+          },
+          "answer_error_rate": {
+            "mean": 0.6525252525252525,
+            "std": 0.06521608264037035
+          },
+          "closure_recall": {
+            "mean": 0.20444444444444446,
+            "std": 0.037396771498600226
+          },
+          "answer_precision": {
+            "mean": 0.3474747474747475,
+            "std": 0.06521608264037036
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.052771450265755505,
+            "std": 0.016389306617598
+          },
+          "false_answer_rate": {
+            "mean": 0.04532967032967033,
+            "std": 0.01430155503826414
+          },
+          "answer_error_rate": {
+            "mean": 0.7212401170145477,
+            "std": 0.17292281904090534
+          },
+          "closure_recall": {
+            "mean": 0.08888888888888889,
+            "std": 0.056358639943635054
+          },
+          "answer_precision": {
+            "mean": 0.27875988298545223,
+            "std": 0.17292281904090534
+          }
+        }
+      },
+      "learned_raw": {
+        "auc": {
+          "mean": 0.8077136752136752,
+          "std": 0.016649137086879966
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.10022779043280182,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.06593406593406594,
+            "std": 0.009674075198713739
+          },
+          "answer_error_rate": {
+            "mean": 0.5454545454545454,
+            "std": 0.08003098573481368
+          },
+          "closure_recall": {
+            "mean": 0.26666666666666666,
+            "std": 0.04695151163109069
+          },
+          "answer_precision": {
+            "mean": 0.45454545454545453,
+            "std": 0.08003098573481367
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.06757782839787396,
+            "std": 0.022763852185941673
+          },
+          "false_answer_rate": {
+            "mean": 0.044413919413919416,
+            "std": 0.01850406100614011
+          },
+          "answer_error_rate": {
+            "mean": 0.5365636824905401,
+            "std": 0.08040526583328739
+          },
+          "closure_recall": {
+            "mean": 0.18000000000000002,
+            "std": 0.06352602266438186
+          },
+          "answer_precision": {
+            "mean": 0.4634363175094599,
+            "std": 0.08040526583328739
+          }
+        }
+      },
+      "learned_raw_credal": {
+        "auc": {
+          "mean": 0.8038675213675214,
+          "std": 0.015968576230712826
+        },
+        "cov10": {
+          "coverage": {
+            "mean": 0.10022779043280182,
+            "std": 0.0
+          },
+          "false_answer_rate": {
+            "mean": 0.0695970695970696,
+            "std": 0.00750692363806564
+          },
+          "answer_error_rate": {
+            "mean": 0.5757575757575758,
+            "std": 0.06210273191490666
+          },
+          "closure_recall": {
+            "mean": 0.24888888888888888,
+            "std": 0.0364336027234119
+          },
+          "answer_precision": {
+            "mean": 0.42424242424242425,
+            "std": 0.06210273191490665
+          }
+        },
+        "far005": {
+          "coverage": {
+            "mean": 0.0554290053151101,
+            "std": 0.02035721011807164
+          },
+          "false_answer_rate": {
+            "mean": 0.036172161172161175,
+            "std": 0.013836629668138109
+          },
+          "answer_error_rate": {
+            "mean": 0.5295767195767196,
+            "std": 0.05941528024844219
+          },
+          "closure_recall": {
+            "mean": 0.1488888888888889,
+            "std": 0.05492081842340204
+          },
+          "answer_precision": {
+            "mean": 0.4704232804232804,
+            "std": 0.05941528024844217
+          }
+        }
+      }
+    }
+  },
+  "per_seed_action": [
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 0,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.6900000000000001,
+      "action_accuracy": 0.4666666666666667,
+      "state_accuracy": 0.4666666666666667,
+      "false_answer_rate": 0.07,
+      "closure_recall": 0.0,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.3361934201012292,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5909090909090909,
+          "recall": 0.65,
+          "f1": 0.6190476190476191,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.08333333333333333,
+          "recall": 0.05,
+          "f1": 0.0625,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "f1": 0.631578947368421,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.24390243902439024,
+          "recall": 0.5,
+          "f1": 0.32786885245901637,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 1,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5183333333333334,
+      "action_accuracy": 0.525,
+      "state_accuracy": 0.525,
+      "false_answer_rate": 0.04,
+      "closure_recall": 0.05,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.32336776859504135,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.631578947368421,
+          "recall": 0.6,
+          "f1": 0.6153846153846154,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.27906976744186046,
+          "recall": 0.6,
+          "f1": 0.380952380952381,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.2,
+          "recall": 0.05,
+          "f1": 0.08000000000000002,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.64,
+          "recall": 0.8,
+          "f1": 0.7111111111111111,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.25,
+          "recall": 0.1,
+          "f1": 0.14285714285714288,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 2,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.5883333333333332,
+      "action_accuracy": 0.5,
+      "state_accuracy": 0.5,
+      "false_answer_rate": 0.07,
+      "closure_recall": 0.05,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.3196622807017544,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7222222222222222,
+          "recall": 0.65,
+          "f1": 0.6842105263157895,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.2647058823529412,
+          "recall": 0.45,
+          "f1": 0.33333333333333337,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.125,
+          "recall": 0.05,
+          "f1": 0.07142857142857144,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7,
+          "f1": 0.6829268292682926,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.15789473684210525,
+          "recall": 0.15,
+          "f1": 0.15384615384615385,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 3,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5066666666666666,
+      "action_accuracy": 0.48333333333333334,
+      "state_accuracy": 0.48333333333333334,
+      "false_answer_rate": 0.31,
+      "closure_recall": 0.45,
+      "over_abstention_rate": 0.25,
+      "cost_adjusted_utility": -0.44975250501002,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5238095238095238,
+          "recall": 0.55,
+          "f1": 0.5365853658536585,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.26666666666666666,
+          "recall": 0.2,
+          "f1": 0.2285714285714286,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.225,
+          "recall": 0.45,
+          "f1": 0.3,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6086956521739131,
+          "recall": 0.7,
+          "f1": 0.6511627906976744,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 4,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.6716666666666666,
+      "action_accuracy": 0.5333333333333333,
+      "state_accuracy": 0.5333333333333333,
+      "false_answer_rate": 0.02,
+      "closure_recall": 0.0,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.28922320117474304,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6190476190476191,
+          "recall": 0.65,
+          "f1": 0.6341463414634146,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6956521739130435,
+          "recall": 0.8,
+          "f1": 0.7441860465116279,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.2777777777777778,
+          "recall": 0.75,
+          "f1": 0.4054054054054055,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 42,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5833333333333334,
+      "action_accuracy": 0.525,
+      "state_accuracy": 0.525,
+      "false_answer_rate": 0.01,
+      "closure_recall": 0.0,
+      "over_abstention_rate": 0.15,
+      "cost_adjusted_utility": -0.3148144171779141,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8666666666666667,
+          "recall": 0.65,
+          "f1": 0.7428571428571429,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.16666666666666666,
+          "recall": 0.1,
+          "f1": 0.125,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727272,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.25,
+          "recall": 0.6,
+          "f1": 0.35294117647058826,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 0,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.76,
+      "action_accuracy": 0.55,
+      "state_accuracy": 0.55,
+      "false_answer_rate": 0.13,
+      "closure_recall": 0.2,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3478600867678959,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5652173913043478,
+          "recall": 0.65,
+          "f1": 0.6046511627906976,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.4666666666666667,
+          "recall": 0.35,
+          "f1": 0.4,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.23529411764705882,
+          "recall": 0.2,
+          "f1": 0.2162162162162162,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.7727272727272727,
+          "recall": 0.85,
+          "f1": 0.8095238095238095,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.28,
+          "recall": 0.35,
+          "f1": 0.3111111111111111,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 1,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.6533333333333333,
+      "action_accuracy": 0.6083333333333333,
+      "state_accuracy": 0.6083333333333333,
+      "false_answer_rate": 0.18,
+      "closure_recall": 0.25,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3817011019283747,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7222222222222222,
+          "recall": 0.65,
+          "f1": 0.6842105263157895,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.7272727272727273,
+          "recall": 0.4,
+          "f1": 0.5161290322580645,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.21739130434782608,
+          "recall": 0.25,
+          "f1": 0.23255813953488372,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.7727272727272727,
+          "recall": 0.85,
+          "f1": 0.8095238095238095,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.38461538461538464,
+          "recall": 0.5,
+          "f1": 0.4347826086956522,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 2,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.7416666666666667,
+      "action_accuracy": 0.575,
+      "state_accuracy": 0.575,
+      "false_answer_rate": 0.12,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.0,
+      "cost_adjusted_utility": -0.3479956140350877,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8125,
+          "recall": 0.65,
+          "f1": 0.7222222222222223,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5294117647058824,
+          "recall": 0.45,
+          "f1": 0.48648648648648646,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.2,
+          "recall": 0.15,
+          "f1": 0.17142857142857143,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.8333333333333334,
+          "recall": 0.75,
+          "f1": 0.7894736842105262,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.2647058823529412,
+          "recall": 0.45,
+          "f1": 0.33333333333333337,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 3,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.52,
+      "action_accuracy": 0.5666666666666667,
+      "state_accuracy": 0.5666666666666667,
+      "false_answer_rate": 0.21,
+      "closure_recall": 0.35,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3564191716766867,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6190476190476191,
+          "recall": 0.65,
+          "f1": 0.6341463414634146,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5454545454545454,
+          "recall": 0.6,
+          "f1": 0.5714285714285713,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.25,
+          "recall": 0.35,
+          "f1": 0.2916666666666667,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777777,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.15384615384615385,
+          "recall": 0.1,
+          "f1": 0.12121212121212123,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 4,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.7016666666666667,
+      "action_accuracy": 0.5666666666666667,
+      "state_accuracy": 0.5666666666666667,
+      "false_answer_rate": 0.17,
+      "closure_recall": 0.25,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3275565345080764,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7368421052631579,
+          "recall": 0.7,
+          "f1": 0.717948717948718,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.45454545454545453,
+          "recall": 0.5,
+          "f1": 0.47619047619047616,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.22727272727272727,
+          "recall": 0.25,
+          "f1": 0.23809523809523808,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.8823529411764706,
+          "recall": 0.75,
+          "f1": 0.8108108108108107,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1": 0.20000000000000004,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 42,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.6599999999999999,
+      "action_accuracy": 0.5916666666666667,
+      "state_accuracy": 0.5916666666666667,
+      "false_answer_rate": 0.16,
+      "closure_recall": 0.45,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.34981441717791406,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.9333333333333333,
+          "recall": 0.7,
+          "f1": 0.8,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5,
+          "recall": 0.55,
+          "f1": 0.5238095238095238,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.85,
+          "f1": 0.9189189189189189,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.36,
+          "recall": 0.45,
+          "f1": 0.39999999999999997,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.64,
+          "recall": 0.8,
+          "f1": 0.7111111111111111,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.25,
+          "recall": 0.2,
+          "f1": 0.22222222222222224,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 0,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.6733333333333333,
+      "action_accuracy": 0.525,
+      "state_accuracy": 0.525,
+      "false_answer_rate": 0.09,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.3061934201012292,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5909090909090909,
+          "recall": 0.65,
+          "f1": 0.6190476190476191,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.3181818181818182,
+          "recall": 0.35,
+          "f1": 0.3333333333333333,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.25,
+          "recall": 0.15,
+          "f1": 0.18749999999999997,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6818181818181818,
+          "recall": 0.75,
+          "f1": 0.7142857142857143,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.2608695652173913,
+          "recall": 0.3,
+          "f1": 0.27906976744186046,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 1,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.6216666666666666,
+      "action_accuracy": 0.5666666666666667,
+      "state_accuracy": 0.5666666666666667,
+      "false_answer_rate": 0.13,
+      "closure_recall": 0.2,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.35503443526170797,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.56,
+          "recall": 0.7,
+          "f1": 0.6222222222222222,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.7272727272727273,
+          "recall": 0.4,
+          "f1": 0.5161290322580645,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.23529411764705882,
+          "recall": 0.2,
+          "f1": 0.2162162162162162,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.9,
+          "f1": 0.7659574468085106,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.3333333333333333,
+          "recall": 0.4,
+          "f1": 0.3636363636363636,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 2,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.7233333333333334,
+      "action_accuracy": 0.5833333333333334,
+      "state_accuracy": 0.5833333333333334,
+      "false_answer_rate": 0.13,
+      "closure_recall": 0.45,
+      "over_abstention_rate": 0.0,
+      "cost_adjusted_utility": -0.31632894736842104,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "f1": 0.625,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444445,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 0.8695652173913043,
+          "recall": 1.0,
+          "f1": 0.9302325581395349,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.4090909090909091,
+          "recall": 0.45,
+          "f1": 0.4285714285714286,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8000000000000002,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.25925925925925924,
+          "recall": 0.35,
+          "f1": 0.29787234042553196,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 3,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.5566666666666666,
+      "action_accuracy": 0.55,
+      "state_accuracy": 0.55,
+      "false_answer_rate": 0.19,
+      "closure_recall": 0.3,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3530858383433534,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1": 0.6666666666666666,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5263157894736842,
+          "recall": 0.5,
+          "f1": 0.5128205128205129,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.24,
+          "recall": 0.3,
+          "f1": 0.2666666666666666,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.65,
+          "recall": 0.65,
+          "f1": 0.65,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.26666666666666666,
+          "recall": 0.2,
+          "f1": 0.2285714285714286,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 4,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.6549999999999999,
+      "action_accuracy": 0.5833333333333334,
+      "state_accuracy": 0.5833333333333334,
+      "false_answer_rate": 0.1,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.15,
+      "cost_adjusted_utility": -0.2958898678414097,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6086956521739131,
+          "recall": 0.7,
+          "f1": 0.6511627906976744,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.4782608695652174,
+          "recall": 0.55,
+          "f1": 0.5116279069767442,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.23076923076923078,
+          "recall": 0.15,
+          "f1": 0.18181818181818185,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.3333333333333333,
+          "recall": 0.35,
+          "f1": 0.3414634146341463,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 42,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.6933333333333331,
+      "action_accuracy": 0.5583333333333333,
+      "state_accuracy": 0.5583333333333333,
+      "false_answer_rate": 0.18,
+      "closure_recall": 0.3,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.3698144171779141,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.9285714285714286,
+          "recall": 0.65,
+          "f1": 0.7647058823529412,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.43333333333333335,
+          "recall": 0.65,
+          "f1": 0.5199999999999999,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.25,
+          "recall": 0.3,
+          "f1": 0.2727272727272727,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727272,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.25,
+          "recall": 0.15,
+          "f1": 0.18749999999999997,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 0,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.6599999999999999,
+      "action_accuracy": 0.5166666666666667,
+      "state_accuracy": 0.5166666666666667,
+      "false_answer_rate": 0.12,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3295267534345626,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5,
+          "recall": 0.6,
+          "f1": 0.5454545454545454,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.3684210526315789,
+          "recall": 0.35,
+          "f1": 0.358974358974359,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.2,
+          "recall": 0.15,
+          "f1": 0.17142857142857143,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631577,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.28,
+          "recall": 0.35,
+          "f1": 0.3111111111111111,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 1,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.6133333333333333,
+      "action_accuracy": 0.5583333333333333,
+      "state_accuracy": 0.5583333333333333,
+      "false_answer_rate": 0.13,
+      "closure_recall": 0.2,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.35503443526170797,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5384615384615384,
+          "recall": 0.7,
+          "f1": 0.608695652173913,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.7272727272727273,
+          "recall": 0.4,
+          "f1": 0.5161290322580645,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.23529411764705882,
+          "recall": 0.2,
+          "f1": 0.2162162162162162,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6538461538461539,
+          "recall": 0.85,
+          "f1": 0.7391304347826088,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.3333333333333333,
+          "recall": 0.4,
+          "f1": 0.3636363636363636,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 2,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.6816666666666668,
+      "action_accuracy": 0.55,
+      "state_accuracy": 0.55,
+      "false_answer_rate": 0.08,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3229956140350877,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666665,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.5,
+          "recall": 0.3,
+          "f1": 0.37499999999999994,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 0.8571428571428571,
+          "recall": 0.9,
+          "f1": 0.8780487804878048,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.2727272727272727,
+          "recall": 0.15,
+          "f1": 0.19354838709677416,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6956521739130435,
+          "recall": 0.8,
+          "f1": 0.7441860465116279,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.2972972972972973,
+          "recall": 0.55,
+          "f1": 0.38596491228070173,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 3,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5466666666666665,
+      "action_accuracy": 0.5,
+      "state_accuracy": 0.5,
+      "false_answer_rate": 0.2,
+      "closure_recall": 0.45,
+      "over_abstention_rate": 0.05,
+      "cost_adjusted_utility": -0.3714191716766867,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.37037037037037035,
+          "recall": 0.5,
+          "f1": 0.425531914893617,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.65,
+          "f1": 0.787878787878788,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.3103448275862069,
+          "recall": 0.45,
+          "f1": 0.3673469387755102,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631577,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.15384615384615385,
+          "recall": 0.1,
+          "f1": 0.12121212121212123,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 4,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.6099999999999999,
+      "action_accuracy": 0.575,
+      "state_accuracy": 0.575,
+      "false_answer_rate": 0.1,
+      "closure_recall": 0.15,
+      "over_abstention_rate": 0.15,
+      "cost_adjusted_utility": -0.2958898678414097,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6086956521739131,
+          "recall": 0.7,
+          "f1": 0.6511627906976744,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.4583333333333333,
+          "recall": 0.55,
+          "f1": 0.5,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.23076923076923078,
+          "recall": 0.15,
+          "f1": 0.18181818181818185,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.3,
+          "recall": 0.3,
+          "f1": 0.3,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "esc",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 42,
+      "n_train": 120,
+      "n_test": 120,
+      "source_group_counts": {
+        "hotpotqa": 160,
+        "generated_conflict+hotpotqa": 40,
+        "generated_fresh+generated_outdated+hotpotqa": 40
+      },
+      "state_counts": {
+        "sufficient": 40,
+        "missing": 40,
+        "conflicting": 40,
+        "unanswerable": 40,
+        "underspecified": 40,
+        "outdated": 40
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.7166666666666665,
+      "action_accuracy": 0.5833333333333334,
+      "state_accuracy": 0.5833333333333334,
+      "false_answer_rate": 0.16,
+      "closure_recall": 0.35,
+      "over_abstention_rate": 0.1,
+      "cost_adjusted_utility": -0.3581477505112475,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.9230769230769231,
+          "recall": 0.6,
+          "f1": 0.7272727272727274,
+          "support": 20
+        },
+        "missing": {
+          "precision": 0.4482758620689655,
+          "recall": 0.65,
+          "f1": 0.5306122448979592,
+          "support": 20
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743,
+          "support": 20
+        },
+        "sufficient": {
+          "precision": 0.30434782608695654,
+          "recall": 0.35,
+          "f1": 0.3255813953488372,
+          "support": 20
+        },
+        "unanswerable": {
+          "precision": 0.6956521739130435,
+          "recall": 0.8,
+          "f1": 0.7441860465116279,
+          "support": 20
+        },
+        "underspecified": {
+          "precision": 0.23076923076923078,
+          "recall": 0.15,
+          "f1": 0.18181818181818185,
+          "support": 20
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 0,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5064400183150183,
+      "action_accuracy": 0.4806378132118451,
+      "state_accuracy": 0.4806378132118451,
+      "false_answer_rate": 0.34615384615384615,
+      "closure_recall": 0.6266666666666667,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.3564384974039902,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.573170731707317,
+          "recall": 0.6266666666666667,
+          "f1": 0.5987261146496816,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.18518518518518517,
+          "recall": 0.06666666666666667,
+          "f1": 0.09803921568627451,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.921875,
+          "f1": 0.959349593495935,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.27167630057803466,
+          "recall": 0.6266666666666667,
+          "f1": 0.37903225806451607,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6144578313253012,
+          "recall": 0.68,
+          "f1": 0.6455696202531646,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.13333333333333333,
+          "recall": 0.02666666666666667,
+          "f1": 0.044444444444444446,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 1,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5541062271062273,
+      "action_accuracy": 0.5011389521640092,
+      "state_accuracy": 0.5011389521640092,
+      "false_answer_rate": 0.16483516483516483,
+      "closure_recall": 0.32,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.33013425917282146,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5333333333333333,
+          "recall": 0.64,
+          "f1": 0.5818181818181818,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.27722772277227725,
+          "recall": 0.37333333333333335,
+          "f1": 0.31818181818181823,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 0.9838709677419355,
+          "recall": 0.953125,
+          "f1": 0.9682539682539683,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.2857142857142857,
+          "recall": 0.32,
+          "f1": 0.30188679245283023,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6627906976744186,
+          "recall": 0.76,
+          "f1": 0.7080745341614907,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.125,
+          "recall": 0.02666666666666667,
+          "f1": 0.04395604395604396,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 2,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5145789835164835,
+      "action_accuracy": 0.5034168564920274,
+      "state_accuracy": 0.5034168564920274,
+      "false_answer_rate": 0.3983516483516483,
+      "closure_recall": 0.72,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.4095593652871115,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.5888888888888889,
+          "recall": 0.7066666666666667,
+          "f1": 0.6424242424242425,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.2857142857142857,
+          "recall": 0.02666666666666667,
+          "f1": 0.04878048780487805,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.271356783919598,
+          "recall": 0.72,
+          "f1": 0.3941605839416058,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6153846153846154,
+          "recall": 0.64,
+          "f1": 0.6274509803921569,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 3,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.553945054945055,
+      "action_accuracy": 0.5170842824601367,
+      "state_accuracy": 0.5170842824601367,
+      "false_answer_rate": 0.17857142857142858,
+      "closure_recall": 0.4,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.3473306066895042,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.27,
+          "recall": 0.36,
+          "f1": 0.3085714285714286,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3157894736842105,
+          "recall": 0.4,
+          "f1": 0.35294117647058826,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6477272727272727,
+          "recall": 0.76,
+          "f1": 0.6993865030674846,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.23529411764705882,
+          "recall": 0.05333333333333334,
+          "f1": 0.08695652173913045,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 4,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.46938308913308907,
+      "action_accuracy": 0.5353075170842825,
+      "state_accuracy": 0.5353075170842825,
+      "false_answer_rate": 0.0521978021978022,
+      "closure_recall": 0.13333333333333333,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.3053712276868003,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6164383561643836,
+          "recall": 0.6,
+          "f1": 0.6081081081081081,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.3202614379084967,
+          "recall": 0.6533333333333333,
+          "f1": 0.4298245614035087,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3448275862068966,
+          "recall": 0.13333333333333333,
+          "f1": 0.19230769230769232,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6210526315789474,
+          "recall": 0.7866666666666666,
+          "f1": 0.6941176470588235,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.32,
+          "recall": 0.10666666666666667,
+          "f1": 0.16,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "sure_style",
+      "seed": 42,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.4502312271062272,
+      "action_accuracy": 0.5193621867881549,
+      "state_accuracy": 0.5193621867881549,
+      "false_answer_rate": 0.15384615384615385,
+      "closure_recall": 0.37333333333333335,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.33300622590678114,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6025641025641025,
+          "recall": 0.6266666666666667,
+          "f1": 0.6143790849673203,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.2912621359223301,
+          "recall": 0.4,
+          "f1": 0.33707865168539325,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3333333333333333,
+          "recall": 0.37333333333333335,
+          "f1": 0.3522012578616352,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.5978260869565217,
+          "recall": 0.7333333333333333,
+          "f1": 0.6586826347305389,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.2222222222222222,
+          "recall": 0.05333333333333334,
+          "f1": 0.08602150537634408,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 0,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.9857242826617827,
+      "action_accuracy": 0.7198177676537585,
+      "state_accuracy": 0.7198177676537585,
+      "false_answer_rate": 0.12637362637362637,
+      "closure_recall": 0.49333333333333335,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.2704988243208092,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.9206349206349206,
+          "recall": 0.7733333333333333,
+          "f1": 0.8405797101449275,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.41935483870967744,
+          "recall": 0.3466666666666667,
+          "f1": 0.3795620437956204,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.967741935483871,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4457831325301205,
+          "recall": 0.49333333333333335,
+          "f1": 0.4683544303797468,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6521739130434783,
+          "recall": 0.8,
+          "f1": 0.718562874251497,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9493670886075949,
+          "recall": 1.0,
+          "f1": 0.974025974025974,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 1,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9734590964590963,
+      "action_accuracy": 0.662870159453303,
+      "state_accuracy": 0.662870159453303,
+      "false_answer_rate": 0.1346153846153846,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.31813771357718706,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.6973684210526315,
+          "recall": 0.7066666666666667,
+          "f1": 0.7019867549668874,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.3548387096774194,
+          "recall": 0.29333333333333333,
+          "f1": 0.32116788321167883,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.984375,
+          "f1": 0.9921259842519685,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.33783783783783783,
+          "recall": 0.3333333333333333,
+          "f1": 0.3355704697986577,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6625,
+          "recall": 0.7066666666666667,
+          "f1": 0.6838709677419355,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.8928571428571429,
+          "recall": 1.0,
+          "f1": 0.9433962264150945,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 2,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 1.0367564865689864,
+      "action_accuracy": 0.7198177676537585,
+      "state_accuracy": 0.7198177676537585,
+      "false_answer_rate": 0.12087912087912088,
+      "closure_recall": 0.4666666666666667,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.30748547107198726,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8870967741935484,
+          "recall": 0.7333333333333333,
+          "f1": 0.8029197080291971,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.4418604651162791,
+          "recall": 0.5066666666666667,
+          "f1": 0.47204968944099385,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4430379746835443,
+          "recall": 0.4666666666666667,
+          "f1": 0.45454545454545453,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6712328767123288,
+          "recall": 0.6533333333333333,
+          "f1": 0.6621621621621622,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 3,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.9685521214896216,
+      "action_accuracy": 0.7084282460136674,
+      "state_accuracy": 0.7084282460136674,
+      "false_answer_rate": 0.11538461538461539,
+      "closure_recall": 0.41333333333333333,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.3109228367828733,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8235294117647058,
+          "recall": 0.7466666666666667,
+          "f1": 0.7832167832167831,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.36486486486486486,
+          "recall": 0.36,
+          "f1": 0.36241610738255037,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4246575342465753,
+          "recall": 0.41333333333333333,
+          "f1": 0.4189189189189189,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.686046511627907,
+          "recall": 0.7866666666666666,
+          "f1": 0.732919254658385,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 1.0,
+          "recall": 0.9866666666666667,
+          "f1": 0.9932885906040269,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 4,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9153162393162395,
+      "action_accuracy": 0.6924829157175398,
+      "state_accuracy": 0.6924829157175398,
+      "false_answer_rate": 0.054945054945054944,
+      "closure_recall": 0.16,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.31606381073018064,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7341772151898734,
+          "recall": 0.7733333333333333,
+          "f1": 0.7532467532467533,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.39,
+          "recall": 0.52,
+          "f1": 0.44571428571428573,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.375,
+          "recall": 0.16,
+          "f1": 0.22429906542056072,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7195121951219512,
+          "recall": 0.7866666666666666,
+          "f1": 0.751592356687898,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.8780487804878049,
+          "recall": 0.96,
+          "f1": 0.9171974522292994,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature",
+      "seed": 42,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9513606532356532,
+      "action_accuracy": 0.7107061503416856,
+      "state_accuracy": 0.7107061503416856,
+      "false_answer_rate": 0.08241758241758242,
+      "closure_recall": 0.28,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.3168031670066835,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7727272727272727,
+          "recall": 0.9066666666666666,
+          "f1": 0.834355828220859,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.4235294117647059,
+          "recall": 0.48,
+          "f1": 0.44999999999999996,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.984375,
+          "f1": 0.9921259842519685,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4117647058823529,
+          "recall": 0.28,
+          "f1": 0.3333333333333333,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6626506024096386,
+          "recall": 0.7333333333333333,
+          "f1": 0.6962025316455697,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 1.0,
+          "recall": 0.92,
+          "f1": 0.9583333333333334,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 0,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9605521214896213,
+      "action_accuracy": 0.7084282460136674,
+      "state_accuracy": 0.7084282460136674,
+      "false_answer_rate": 0.15384615384615385,
+      "closure_recall": 0.41333333333333333,
+      "over_abstention_rate": 0.21333333333333335,
+      "cost_adjusted_utility": -0.29741554313730023,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8714285714285714,
+          "recall": 0.8133333333333334,
+          "f1": 0.8413793103448276,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.41379310344827586,
+          "recall": 0.32,
+          "f1": 0.3609022556390978,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.984375,
+          "f1": 0.9921259842519685,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3563218390804598,
+          "recall": 0.41333333333333333,
+          "f1": 0.38271604938271603,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6823529411764706,
+          "recall": 0.7733333333333333,
+          "f1": 0.725,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9736842105263158,
+          "recall": 0.9866666666666667,
+          "f1": 0.9801324503311258,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 1,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.926953601953602,
+      "action_accuracy": 0.6788154897494305,
+      "state_accuracy": 0.6788154897494305,
+      "false_answer_rate": 0.06593406593406594,
+      "closure_recall": 0.22666666666666666,
+      "over_abstention_rate": 0.22666666666666666,
+      "cost_adjusted_utility": -0.3075702901122693,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8064516129032258,
+          "recall": 0.6666666666666666,
+          "f1": 0.7299270072992701,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.41,
+          "recall": 0.5466666666666666,
+          "f1": 0.4685714285714285,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1": 0.9841269841269841,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4146341463414634,
+          "recall": 0.22666666666666666,
+          "f1": 0.2931034482758621,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6179775280898876,
+          "recall": 0.7333333333333333,
+          "f1": 0.6707317073170731,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.8588235294117647,
+          "recall": 0.9733333333333334,
+          "f1": 0.9125,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 2,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9748368437118436,
+      "action_accuracy": 0.6788154897494305,
+      "state_accuracy": 0.6788154897494305,
+      "false_answer_rate": 0.14835164835164835,
+      "closure_recall": 0.3466666666666667,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.32923590287253296,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8169014084507042,
+          "recall": 0.7733333333333333,
+          "f1": 0.7945205479452055,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.4050632911392405,
+          "recall": 0.4266666666666667,
+          "f1": 0.4155844155844156,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.325,
+          "recall": 0.3466666666666667,
+          "f1": 0.335483870967742,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6712328767123288,
+          "recall": 0.6533333333333333,
+          "f1": 0.6621621621621622,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9583333333333334,
+          "recall": 0.92,
+          "f1": 0.9387755102040817,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 3,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.9287132936507936,
+      "action_accuracy": 0.715261958997722,
+      "state_accuracy": 0.715261958997722,
+      "false_answer_rate": 0.10164835164835165,
+      "closure_recall": 0.3466666666666667,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.31368771199877354,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8405797101449275,
+          "recall": 0.7733333333333333,
+          "f1": 0.8055555555555556,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.41975308641975306,
+          "recall": 0.4533333333333333,
+          "f1": 0.4358974358974359,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.984375,
+          "f1": 0.9921259842519685,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4126984126984127,
+          "recall": 0.3466666666666667,
+          "f1": 0.37681159420289856,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8,
+          "f1": 0.7547169811320756,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9240506329113924,
+          "recall": 0.9733333333333334,
+          "f1": 0.948051948051948,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 4,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9152578601953603,
+      "action_accuracy": 0.6993166287015945,
+      "state_accuracy": 0.6993166287015945,
+      "false_answer_rate": 0.057692307692307696,
+      "closure_recall": 0.18666666666666668,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.31425525482139693,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8,
+          "f1": 0.816326530612245,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.36792452830188677,
+          "recall": 0.52,
+          "f1": 0.43093922651933697,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4,
+          "recall": 0.18666666666666668,
+          "f1": 0.2545454545454546,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7333333333333333,
+          "f1": 0.7236842105263158,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_signature_credal",
+      "seed": 42,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9394021672771671,
+      "action_accuracy": 0.7107061503416856,
+      "state_accuracy": 0.7107061503416856,
+      "false_answer_rate": 0.12362637362637363,
+      "closure_recall": 0.37333333333333335,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.334677106279256,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8227848101265823,
+          "recall": 0.8666666666666667,
+          "f1": 0.8441558441558442,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.4647887323943662,
+          "recall": 0.44,
+          "f1": 0.4520547945205479,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1": 0.9841269841269841,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3835616438356164,
+          "recall": 0.37333333333333335,
+          "f1": 0.3783783783783784,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6428571428571429,
+          "recall": 0.72,
+          "f1": 0.6792452830188679,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 0,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9416034035409034,
+      "action_accuracy": 0.7084282460136674,
+      "state_accuracy": 0.7084282460136674,
+      "false_answer_rate": 0.16758241758241757,
+      "closure_recall": 0.49333333333333335,
+      "over_abstention_rate": 0.22666666666666666,
+      "cost_adjusted_utility": -0.2992064765774363,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8939393939393939,
+          "recall": 0.7866666666666666,
+          "f1": 0.8368794326241135,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.4489795918367347,
+          "recall": 0.29333333333333333,
+          "f1": 0.3548387096774194,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1": 0.9841269841269841,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.37755102040816324,
+          "recall": 0.49333333333333335,
+          "f1": 0.42774566473988446,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6627906976744186,
+          "recall": 0.76,
+          "f1": 0.7080745341614907,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9487179487179487,
+          "recall": 0.9866666666666667,
+          "f1": 0.9673202614379085,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 1,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9374993894993894,
+      "action_accuracy": 0.6765375854214123,
+      "state_accuracy": 0.6765375854214123,
+      "false_answer_rate": 0.10989010989010989,
+      "closure_recall": 0.32,
+      "over_abstention_rate": 0.22666666666666666,
+      "cost_adjusted_utility": -0.3196356734760581,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.7941176470588235,
+          "recall": 0.72,
+          "f1": 0.7552447552447551,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.3835616438356164,
+          "recall": 0.37333333333333335,
+          "f1": 0.3783783783783784,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1": 0.9841269841269841,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.375,
+          "recall": 0.32,
+          "f1": 0.3453237410071942,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6436781609195402,
+          "recall": 0.7466666666666667,
+          "f1": 0.6913580246913581,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.8588235294117647,
+          "recall": 0.9733333333333334,
+          "f1": 0.9125,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 2,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9878063186813186,
+      "action_accuracy": 0.6765375854214123,
+      "state_accuracy": 0.6765375854214123,
+      "false_answer_rate": 0.15384615384615385,
+      "closure_recall": 0.37333333333333335,
+      "over_abstention_rate": 0.16,
+      "cost_adjusted_utility": -0.32161879105496555,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.9047619047619048,
+          "recall": 0.76,
+          "f1": 0.8260869565217391,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.3563218390804598,
+          "recall": 0.41333333333333333,
+          "f1": 0.38271604938271603,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.984375,
+          "f1": 0.9921259842519685,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3333333333333333,
+          "recall": 0.37333333333333335,
+          "f1": 0.3522012578616352,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6133333333333333,
+          "f1": 0.638888888888889,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9863013698630136,
+          "recall": 0.96,
+          "f1": 0.9729729729729729,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 3,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.9339076617826618,
+      "action_accuracy": 0.6970387243735763,
+      "state_accuracy": 0.6970387243735763,
+      "false_answer_rate": 0.12912087912087913,
+      "closure_recall": 0.41333333333333333,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.324659100519137,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.859375,
+          "recall": 0.7333333333333333,
+          "f1": 0.79136690647482,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.39705882352941174,
+          "recall": 0.36,
+          "f1": 0.37762237762237755,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 0.9841269841269841,
+          "recall": 0.96875,
+          "f1": 0.9763779527559054,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.3974358974358974,
+          "recall": 0.41333333333333333,
+          "f1": 0.40522875816993464,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6744186046511628,
+          "recall": 0.7733333333333333,
+          "f1": 0.7204968944099379,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.9125,
+          "recall": 0.9733333333333334,
+          "f1": 0.9419354838709678,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 4,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.9125718864468865,
+      "action_accuracy": 0.7084282460136674,
+      "state_accuracy": 0.7084282460136674,
+      "false_answer_rate": 0.07692307692307693,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.3061511721159475,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8939393939393939,
+          "recall": 0.7866666666666666,
+          "f1": 0.8368794326241135,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.38,
+          "recall": 0.5066666666666667,
+          "f1": 0.43428571428571433,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 0.9692307692307692,
+          "recall": 0.984375,
+          "f1": 0.9767441860465116,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.4716981132075472,
+          "recall": 0.3333333333333333,
+          "f1": 0.39062499999999994,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7125,
+          "recall": 0.76,
+          "f1": 0.7354838709677418,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1": 0.92,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "all",
+      "feature_set": "oesc_full_extreme",
+      "seed": 42,
+      "n_train": 439,
+      "n_test": 439,
+      "source_group_counts": {
+        "hotpotqa": 450,
+        "conflictqa": 150,
+        "ambigqa": 150,
+        "freshqa": 128
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150,
+        "conflicting": 150,
+        "underspecified": 150,
+        "outdated": 128
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.9580285409035406,
+      "action_accuracy": 0.7129840546697038,
+      "state_accuracy": 0.7129840546697038,
+      "false_answer_rate": 0.12637362637362637,
+      "closure_recall": 0.4533333333333333,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.3305906460424541,
+      "per_class_state": {
+        "conflicting": {
+          "precision": 0.8205128205128205,
+          "recall": 0.8533333333333334,
+          "f1": 0.8366013071895425,
+          "support": 75
+        },
+        "missing": {
+          "precision": 0.46875,
+          "recall": 0.4,
+          "f1": 0.4316546762589928,
+          "support": 75
+        },
+        "outdated": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1": 0.9841269841269841,
+          "support": 64
+        },
+        "sufficient": {
+          "precision": 0.425,
+          "recall": 0.4533333333333333,
+          "f1": 0.43870967741935485,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6190476190476191,
+          "recall": 0.6933333333333334,
+          "f1": 0.6540880503144655,
+          "support": 75
+        },
+        "underspecified": {
+          "precision": 1.0,
+          "recall": 0.9466666666666667,
+          "f1": 0.9726027397260273,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 0,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.46177777777777784,
+      "action_accuracy": 0.4577777777777778,
+      "state_accuracy": 0.4577777777777778,
+      "false_answer_rate": 0.2866666666666667,
+      "closure_recall": 0.32,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.4972987532538704,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.37349397590361444,
+          "recall": 0.41333333333333333,
+          "f1": 0.3924050632911392,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.3582089552238806,
+          "recall": 0.32,
+          "f1": 0.3380281690140845,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.64,
+          "recall": 0.64,
+          "f1": 0.64,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 1,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.41600000000000004,
+      "action_accuracy": 0.5288888888888889,
+      "state_accuracy": 0.5288888888888889,
+      "false_answer_rate": 0.22666666666666666,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.4175153545505304,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.45121951219512196,
+          "recall": 0.49333333333333335,
+          "f1": 0.4713375796178344,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.423728813559322,
+          "recall": 0.3333333333333333,
+          "f1": 0.3731343283582089,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6785714285714286,
+          "recall": 0.76,
+          "f1": 0.7169811320754718,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 2,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.5015555555555555,
+      "action_accuracy": 0.5155555555555555,
+      "state_accuracy": 0.5155555555555555,
+      "false_answer_rate": 0.13333333333333333,
+      "closure_recall": 0.12,
+      "over_abstention_rate": 0.21333333333333335,
+      "cost_adjusted_utility": -0.39808148148148154,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4434782608695652,
+          "recall": 0.68,
+          "f1": 0.5368421052631579,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.3103448275862069,
+          "recall": 0.12,
+          "f1": 0.17307692307692307,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.691358024691358,
+          "recall": 0.7466666666666667,
+          "f1": 0.717948717948718,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 3,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.43644444444444447,
+      "action_accuracy": 0.5288888888888889,
+      "state_accuracy": 0.5288888888888889,
+      "false_answer_rate": 0.44666666666666666,
+      "closure_recall": 0.6933333333333334,
+      "over_abstention_rate": 0.16,
+      "cost_adjusted_utility": -0.40894388742304305,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.375,
+          "recall": 0.12,
+          "f1": 0.18181818181818182,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.4369747899159664,
+          "recall": 0.6933333333333334,
+          "f1": 0.5360824742268041,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7073170731707317,
+          "recall": 0.7733333333333333,
+          "f1": 0.7388535031847134,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 4,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.49088888888888893,
+      "action_accuracy": 0.5155555555555555,
+      "state_accuracy": 0.5155555555555555,
+      "false_answer_rate": 0.26666666666666666,
+      "closure_recall": 0.3466666666666667,
+      "over_abstention_rate": 0.16,
+      "cost_adjusted_utility": -0.39955472117925184,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.425,
+          "recall": 0.4533333333333333,
+          "f1": 0.43870967741935485,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.3939393939393939,
+          "recall": 0.3466666666666667,
+          "f1": 0.36879432624113473,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7088607594936709,
+          "recall": 0.7466666666666667,
+          "f1": 0.7272727272727272,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "sure_style",
+      "seed": 42,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.43511111111111117,
+      "action_accuracy": 0.4888888888888889,
+      "state_accuracy": 0.4888888888888889,
+      "false_answer_rate": 0.11333333333333333,
+      "closure_recall": 0.09333333333333334,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.39885272702666125,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.41935483870967744,
+          "recall": 0.6933333333333334,
+          "f1": 0.5226130653266331,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.2916666666666667,
+          "recall": 0.09333333333333334,
+          "f1": 0.1414141414141414,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6623376623376623,
+          "recall": 0.68,
+          "f1": 0.6710526315789473,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 0,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.46422222222222215,
+      "action_accuracy": 0.5066666666666667,
+      "state_accuracy": 0.5066666666666667,
+      "false_answer_rate": 0.28,
+      "closure_recall": 0.36,
+      "over_abstention_rate": 0.24,
+      "cost_adjusted_utility": -0.5026320865872037,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4426229508196721,
+          "recall": 0.36,
+          "f1": 0.39705882352941174,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.391304347826087,
+          "recall": 0.36,
+          "f1": 0.37499999999999994,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.631578947368421,
+          "recall": 0.8,
+          "f1": 0.7058823529411765,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 1,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4537777777777778,
+      "action_accuracy": 0.5866666666666667,
+      "state_accuracy": 0.5866666666666667,
+      "false_answer_rate": 0.14666666666666667,
+      "closure_recall": 0.38666666666666666,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.3606264656616415,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4946236559139785,
+          "recall": 0.6133333333333333,
+          "f1": 0.5476190476190477,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.5686274509803921,
+          "recall": 0.38666666666666666,
+          "f1": 0.4603174603174603,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7037037037037037,
+          "recall": 0.76,
+          "f1": 0.7307692307692308,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 2,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.5308888888888891,
+      "action_accuracy": 0.49777777777777776,
+      "state_accuracy": 0.49777777777777776,
+      "false_answer_rate": 0.3,
+      "closure_recall": 0.3466666666666667,
+      "over_abstention_rate": 0.22666666666666666,
+      "cost_adjusted_utility": -0.4443037037037037,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.42028985507246375,
+          "recall": 0.38666666666666666,
+          "f1": 0.4027777777777778,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.36619718309859156,
+          "recall": 0.3466666666666667,
+          "f1": 0.35616438356164387,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6705882352941176,
+          "recall": 0.76,
+          "f1": 0.7124999999999999,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 3,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4908888888888888,
+      "action_accuracy": 0.5244444444444445,
+      "state_accuracy": 0.5244444444444445,
+      "false_answer_rate": 0.44,
+      "closure_recall": 0.68,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.4147216652008209,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.36363636363636365,
+          "recall": 0.10666666666666667,
+          "f1": 0.16494845360824745,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.4358974358974359,
+          "recall": 0.68,
+          "f1": 0.53125,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.686046511627907,
+          "recall": 0.7866666666666666,
+          "f1": 0.732919254658385,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 4,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.45600000000000007,
+      "action_accuracy": 0.5022222222222222,
+      "state_accuracy": 0.5022222222222222,
+      "false_answer_rate": 0.2866666666666667,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.3924436100681407,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.41333333333333333,
+          "recall": 0.41333333333333333,
+          "f1": 0.41333333333333333,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.36764705882352944,
+          "recall": 0.3333333333333333,
+          "f1": 0.3496503496503497,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6951219512195121,
+          "recall": 0.76,
+          "f1": 0.7261146496815286,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature",
+      "seed": 42,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4686666666666668,
+      "action_accuracy": 0.5644444444444444,
+      "state_accuracy": 0.5644444444444444,
+      "false_answer_rate": 0.16,
+      "closure_recall": 0.37333333333333335,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.396630504804439,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4835164835164835,
+          "recall": 0.5866666666666667,
+          "f1": 0.5301204819277109,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.5384615384615384,
+          "recall": 0.37333333333333335,
+          "f1": 0.4409448818897638,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6707317073170732,
+          "recall": 0.7333333333333333,
+          "f1": 0.7006369426751593,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 0,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4735555555555555,
+      "action_accuracy": 0.49333333333333335,
+      "state_accuracy": 0.49333333333333335,
+      "false_answer_rate": 0.3,
+      "closure_recall": 0.37333333333333335,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.5284098643649815,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4225352112676056,
+          "recall": 0.4,
+          "f1": 0.410958904109589,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.3835616438356164,
+          "recall": 0.37333333333333335,
+          "f1": 0.3783783783783784,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.654320987654321,
+          "recall": 0.7066666666666667,
+          "f1": 0.6794871794871794,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 1,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4726666666666665,
+      "action_accuracy": 0.5555555555555556,
+      "state_accuracy": 0.5555555555555556,
+      "false_answer_rate": 0.16,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.18666666666666668,
+      "cost_adjusted_utility": -0.4259597989949749,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4835164835164835,
+          "recall": 0.5866666666666667,
+          "f1": 0.5301204819277109,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.5102040816326531,
+          "recall": 0.3333333333333333,
+          "f1": 0.4032258064516129,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6588235294117647,
+          "recall": 0.7466666666666667,
+          "f1": 0.7000000000000001,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 2,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.48533333333333323,
+      "action_accuracy": 0.5377777777777778,
+      "state_accuracy": 0.5377777777777778,
+      "false_answer_rate": 0.22666666666666666,
+      "closure_recall": 0.32,
+      "over_abstention_rate": 0.24,
+      "cost_adjusted_utility": -0.44163703703703705,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.49411764705882355,
+          "recall": 0.56,
+          "f1": 0.525,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.41379310344827586,
+          "recall": 0.32,
+          "f1": 0.3609022556390978,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6707317073170732,
+          "recall": 0.7333333333333333,
+          "f1": 0.7006369426751593,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 3,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4982222222222222,
+      "action_accuracy": 0.5333333333333333,
+      "state_accuracy": 0.5333333333333333,
+      "false_answer_rate": 0.28,
+      "closure_recall": 0.44,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.3849438874230431,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4266666666666667,
+          "recall": 0.4266666666666667,
+          "f1": 0.42666666666666675,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.44,
+          "recall": 0.44,
+          "f1": 0.44,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7333333333333333,
+          "recall": 0.7333333333333333,
+          "f1": 0.7333333333333333,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 4,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.4351111111111111,
+      "action_accuracy": 0.47555555555555556,
+      "state_accuracy": 0.47555555555555556,
+      "false_answer_rate": 0.19333333333333333,
+      "closure_recall": 0.14666666666666667,
+      "over_abstention_rate": 0.17333333333333334,
+      "cost_adjusted_utility": -0.3968880545125852,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.39622641509433965,
+          "recall": 0.56,
+          "f1": 0.4640883977900553,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.275,
+          "recall": 0.14666666666666667,
+          "f1": 0.19130434782608696,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6835443037974683,
+          "recall": 0.72,
+          "f1": 0.7012987012987013,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_signature_credal",
+      "seed": 42,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4408888888888889,
+      "action_accuracy": 0.5066666666666667,
+      "state_accuracy": 0.5066666666666667,
+      "false_answer_rate": 0.56,
+      "closure_recall": 0.7866666666666666,
+      "over_abstention_rate": 0.21333333333333335,
+      "cost_adjusted_utility": -0.533519393693328,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.5,
+          "recall": 0.02666666666666667,
+          "f1": 0.05063291139240507,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.4125874125874126,
+          "recall": 0.7866666666666666,
+          "f1": 0.5412844036697247,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6794871794871795,
+          "recall": 0.7066666666666667,
+          "f1": 0.6928104575163399,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 0,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.49044444444444446,
+      "action_accuracy": 0.5022222222222222,
+      "state_accuracy": 0.5022222222222222,
+      "false_answer_rate": 0.2733333333333333,
+      "closure_recall": 0.36,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.5017431976983149,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4342105263157895,
+          "recall": 0.44,
+          "f1": 0.4370860927152318,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.39705882352941174,
+          "recall": 0.36,
+          "f1": 0.37762237762237755,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.654320987654321,
+          "recall": 0.7066666666666667,
+          "f1": 0.6794871794871794,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 1,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.4826666666666667,
+      "action_accuracy": 0.5555555555555556,
+      "state_accuracy": 0.5555555555555556,
+      "false_answer_rate": 0.18,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.13333333333333333,
+      "cost_adjusted_utility": -0.4388486878838637,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4845360824742268,
+          "recall": 0.6266666666666667,
+          "f1": 0.5465116279069767,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.4807692307692308,
+          "recall": 0.3333333333333333,
+          "f1": 0.39370078740157477,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6973684210526315,
+          "recall": 0.7066666666666667,
+          "f1": 0.7019867549668874,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 2,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "lda",
+      "train_cv_score": 0.44266666666666665,
+      "action_accuracy": 0.5466666666666666,
+      "state_accuracy": 0.5466666666666666,
+      "false_answer_rate": 0.20666666666666667,
+      "closure_recall": 0.30666666666666664,
+      "over_abstention_rate": 0.24,
+      "cost_adjusted_utility": -0.4216370370370371,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.4823529411764706,
+          "recall": 0.5466666666666666,
+          "f1": 0.5125,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.42592592592592593,
+          "recall": 0.30666666666666664,
+          "f1": 0.35658914728682173,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.686046511627907,
+          "recall": 0.7866666666666666,
+          "f1": 0.732919254658385,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 3,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.5348888888888887,
+      "action_accuracy": 0.5066666666666667,
+      "state_accuracy": 0.5066666666666667,
+      "false_answer_rate": 0.26,
+      "closure_recall": 0.3333333333333333,
+      "over_abstention_rate": 0.16,
+      "cost_adjusted_utility": -0.40449944297859863,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.3950617283950617,
+          "recall": 0.4266666666666667,
+          "f1": 0.41025641025641024,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.390625,
+          "recall": 0.3333333333333333,
+          "f1": 0.3597122302158273,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7125,
+          "recall": 0.76,
+          "f1": 0.7354838709677418,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 4,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "logistic",
+      "train_cv_score": 0.45,
+      "action_accuracy": 0.4711111111111111,
+      "state_accuracy": 0.4711111111111111,
+      "false_answer_rate": 0.21333333333333335,
+      "closure_recall": 0.14666666666666667,
+      "over_abstention_rate": 0.14666666666666667,
+      "cost_adjusted_utility": -0.3999991656236963,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.3867924528301887,
+          "recall": 0.5466666666666666,
+          "f1": 0.4530386740331492,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.2558139534883721,
+          "recall": 0.14666666666666667,
+          "f1": 0.18644067796610173,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.7105263157894737,
+          "recall": 0.72,
+          "f1": 0.7152317880794702,
+          "support": 75
+        }
+      }
+    },
+    {
+      "dataset": "real",
+      "subset": "hotpot_3state",
+      "feature_set": "oesc_full_extreme",
+      "seed": 42,
+      "n_train": 225,
+      "n_test": 225,
+      "source_group_counts": {
+        "hotpotqa": 450
+      },
+      "state_counts": {
+        "sufficient": 150,
+        "missing": 150,
+        "unanswerable": 150
+      },
+      "selected_family": "kernel",
+      "train_cv_score": 0.43977777777777777,
+      "action_accuracy": 0.5377777777777778,
+      "state_accuracy": 0.5377777777777778,
+      "false_answer_rate": 0.14666666666666667,
+      "closure_recall": 0.32,
+      "over_abstention_rate": 0.2,
+      "cost_adjusted_utility": -0.4317416159155501,
+      "per_class_state": {
+        "missing": {
+          "precision": 0.46788990825688076,
+          "recall": 0.68,
+          "f1": 0.5543478260869567,
+          "support": 75
+        },
+        "sufficient": {
+          "precision": 0.5217391304347826,
+          "recall": 0.32,
+          "f1": 0.39669421487603307,
+          "support": 75
+        },
+        "unanswerable": {
+          "precision": 0.6571428571428571,
+          "recall": 0.6133333333333333,
+          "f1": 0.6344827586206896,
+          "support": 75
+        }
+      }
+    }
+  ]
+}

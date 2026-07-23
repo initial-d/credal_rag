@@ -8,9 +8,9 @@ classifier into one of three strategies:
   C (complex)         -> multi-step iterative retrieve-read, then answer.
 
 The original method trains a small T5 complexity classifier. That trained
-router is not available here, so we use the standard zero-shot *LLM*
-complexity classifier variant on the same backbone -- this is the
-documented substitution when no trained router exists.
+router is not available here, so we use a zero-shot *LLM* complexity router
+on the same backbone. This is a task-adapted scope control, not an exact
+reproduction of the original trained router.
 Everything else matches the shared baseline protocol: same evidence pool,
 same backbone LLM, same BM25 top-k, same round budget, and the
 ``intervention.initial_only_observation`` gate is honoured exactly as in

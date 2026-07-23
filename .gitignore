@@ -41,7 +41,6 @@ venv/
 # ---- Scratch / logs ----
 tmp/
 *.log
-scripts/[3-9][0-9]_*.py
 data/models/credal_*.pkl
 data/models/explore_*.pkl
 data/models/multiseed/

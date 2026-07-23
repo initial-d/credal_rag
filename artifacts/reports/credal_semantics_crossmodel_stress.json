@@ -1,0 +1,1253 @@
+{
+  "benchmark": "data/benchmark/round_aligned_deepseek32_esc.json",
+  "posteriors": "data/results/independent_experts/deepseek32_esc_rounds.json;data/results/independent_experts/deepseek3_esc_rounds.json;data/results/independent_experts/qwen235_esc_rounds.json;data/results/independent_experts/qwen35_esc_rounds.json",
+  "n": 362,
+  "n_groups": 240,
+  "n_experts": 4,
+  "transformations": "duplicate and convex-mixture generators preserve the convex hull",
+  "invariance_max_abs_change": {
+    "point_mean": 0.17658253337976557,
+    "set_moments": 0.17658253337976557,
+    "full_set": 1.0,
+    "hull_vertices": 0.0,
+    "credal_current": 0.17658253337976557,
+    "credal_hull": 1.1102230246251565e-16
+  },
+  "runs": [
+    {
+      "seed": 17,
+      "metrics": {
+        "point_mean": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.4778839546130551,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4696132596685083,
+              "macro_f1": 0.47464362755965595,
+              "prediction_consistency": 0.919889502762431
+            },
+            "interior": {
+              "action_accuracy": 0.4613259668508287,
+              "macro_f1": 0.4675126708625159,
+              "prediction_consistency": 0.9116022099447514
+            },
+            "redundant": {
+              "action_accuracy": 0.4585635359116022,
+              "macro_f1": 0.45956536242427865,
+              "prediction_consistency": 0.914364640883978
+            },
+            "worst_case_accuracy": 0.425414364640884
+          },
+          "selected_models": {
+            "rbf:C=0.3,gamma=0.3": 1,
+            "logit:C=1.0": 1,
+            "rbf:C=3.0,gamma=scale": 4
+          }
+        },
+        "set_moments": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5193370165745856,
+              "macro_f1": 0.4906794494927104,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5138121546961326,
+              "macro_f1": 0.48215291195523363,
+              "prediction_consistency": 0.9502762430939227
+            },
+            "interior": {
+              "action_accuracy": 0.5248618784530387,
+              "macro_f1": 0.4950117718753239,
+              "prediction_consistency": 0.9668508287292817
+            },
+            "redundant": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.47828815653208817,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "worst_case_accuracy": 0.4889502762430939
+          },
+          "selected_models": {
+            "logit:C=10.0": 1,
+            "logit:C=0.1": 4,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        },
+        "full_set": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5165745856353591,
+              "macro_f1": 0.48856135512829374,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.505524861878453,
+              "macro_f1": 0.46056190945532816,
+              "prediction_consistency": 0.8535911602209945
+            },
+            "interior": {
+              "action_accuracy": 0.5193370165745856,
+              "macro_f1": 0.4656372080073448,
+              "prediction_consistency": 0.8342541436464088
+            },
+            "redundant": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4440020140495872,
+              "prediction_consistency": 0.7762430939226519
+            },
+            "worst_case_accuracy": 0.4143646408839779
+          },
+          "selected_models": {
+            "logit:C=1.0": 2,
+            "logit:C=0.1": 4
+          }
+        },
+        "hull_vertices": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.4626293160412558,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.4626293160412558,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.4626293160412558,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.4626293160412558,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.47513812154696133
+          },
+          "selected_models": {
+            "logit:C=10.0": 1,
+            "logit:C=0.1": 3,
+            "logit:C=1.0": 1,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        },
+        "credal_current": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.4972375690607735,
+              "macro_f1": 0.47109803736618217,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.4680784596193272,
+              "prediction_consistency": 0.9613259668508287
+            },
+            "interior": {
+              "action_accuracy": 0.4889502762430939,
+              "macro_f1": 0.4674737152844111,
+              "prediction_consistency": 0.9751381215469613
+            },
+            "redundant": {
+              "action_accuracy": 0.48066298342541436,
+              "macro_f1": 0.45863622931442083,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "worst_case_accuracy": 0.46685082872928174
+          },
+          "selected_models": {
+            "logit:C=0.1": 3,
+            "rbf:C=3.0,gamma=scale": 1,
+            "rbf:C=0.3,gamma=scale": 1,
+            "logit:C=1.0": 1
+          }
+        },
+        "credal_hull": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.46270370369437974,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.46270370369437974,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.46270370369437974,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.46270370369437974,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.511049723756906
+          },
+          "selected_models": {
+            "logit:C=0.1": 5,
+            "rbf:C=30.0,gamma=scale": 1
+          }
+        }
+      },
+      "credal_hull_vs_full_set": {
+        "canonical": {
+          "mean": -0.005137808505174627,
+          "ci95_low": -0.04371884123063108,
+          "ci95_high": 0.03269978112297318,
+          "probability_positive": 0.3775
+        },
+        "duplicate": {
+          "mean": 0.006270537213374427,
+          "ci95_low": -0.03682981103528198,
+          "ci95_high": 0.04619565217391308,
+          "probability_positive": 0.5975
+        },
+        "interior": {
+          "mean": -0.0075324089182110246,
+          "ci95_low": -0.04644808743169404,
+          "ci95_high": 0.03125222578347583,
+          "probability_positive": 0.3395
+        },
+        "redundant": {
+          "mean": 0.00923197624143226,
+          "ci95_low": -0.028573475235366415,
+          "ci95_high": 0.04571646673936749,
+          "probability_positive": 0.653
+        },
+        "worst_case": {
+          "mean": 0.09738356442190496,
+          "ci95_low": 0.0596541001228501,
+          "ci95_high": 0.1357374593520414,
+          "probability_positive": 1.0
+        }
+      },
+      "credal_hull_vs_hull_vertices": {
+        "canonical": {
+          "mean": 0.03556354430789239,
+          "ci95_low": -0.008451301026498013,
+          "ci95_high": 0.07958896932749088,
+          "probability_positive": 0.93
+        },
+        "duplicate": {
+          "mean": 0.03556354430789239,
+          "ci95_low": -0.008451301026498013,
+          "ci95_high": 0.07958896932749088,
+          "probability_positive": 0.93
+        },
+        "interior": {
+          "mean": 0.03556354430789239,
+          "ci95_low": -0.008451301026498013,
+          "ci95_high": 0.07958896932749088,
+          "probability_positive": 0.93
+        },
+        "redundant": {
+          "mean": 0.03556354430789239,
+          "ci95_low": -0.008451301026498013,
+          "ci95_high": 0.07958896932749088,
+          "probability_positive": 0.93
+        },
+        "worst_case": {
+          "mean": 0.03649565945608183,
+          "ci95_low": -0.010899182561307952,
+          "ci95_high": 0.0794520547945205,
+          "probability_positive": 0.938
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "metrics": {
+        "point_mean": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.47513812154696133,
+              "macro_f1": 0.47082933204263533,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4585635359116022,
+              "macro_f1": 0.4504915973971065,
+              "prediction_consistency": 0.8867403314917127
+            },
+            "interior": {
+              "action_accuracy": 0.4613259668508287,
+              "macro_f1": 0.4524709915297127,
+              "prediction_consistency": 0.930939226519337
+            },
+            "redundant": {
+              "action_accuracy": 0.4585635359116022,
+              "macro_f1": 0.45092288905008276,
+              "prediction_consistency": 0.8950276243093923
+            },
+            "worst_case_accuracy": 0.4116022099447514
+          },
+          "selected_models": {
+            "logit:C=10.0": 1,
+            "rbf:C=0.3,gamma=0.3": 2,
+            "rbf:C=30.0,gamma=0.3": 1,
+            "rbf:C=0.3,gamma=scale": 1,
+            "rbf:C=30.0,gamma=scale": 1
+          }
+        },
+        "set_moments": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5331491712707183,
+              "macro_f1": 0.47843891028971713,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5303867403314917,
+              "macro_f1": 0.47354362549885276,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "interior": {
+              "action_accuracy": 0.5248618784530387,
+              "macro_f1": 0.46895753253090827,
+              "prediction_consistency": 0.9696132596685083
+            },
+            "redundant": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.4723931680855649,
+              "prediction_consistency": 0.9640883977900553
+            },
+            "worst_case_accuracy": 0.5138121546961326
+          },
+          "selected_models": {
+            "logit:C=0.1": 5,
+            "logit:C=1.0": 1
+          }
+        },
+        "full_set": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5082872928176796,
+              "macro_f1": 0.48849884998415966,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.494475138121547,
+              "macro_f1": 0.4381601416089916,
+              "prediction_consistency": 0.8370165745856354
+            },
+            "interior": {
+              "action_accuracy": 0.5193370165745856,
+              "macro_f1": 0.47006242362103606,
+              "prediction_consistency": 0.8453038674033149
+            },
+            "redundant": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.45477768644768046,
+              "prediction_consistency": 0.7651933701657458
+            },
+            "worst_case_accuracy": 0.39502762430939226
+          },
+          "selected_models": {
+            "logit:C=0.1": 2,
+            "logit:C=1.0": 4
+          }
+        },
+        "hull_vertices": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4888135634328536,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4888135634328536,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4888135634328536,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4888135634328536,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.5027624309392266
+          },
+          "selected_models": {
+            "logit:C=1.0": 1,
+            "logit:C=0.1": 4,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        },
+        "credal_current": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47098067846656066,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5303867403314917,
+              "macro_f1": 0.4732289021756275,
+              "prediction_consistency": 0.9585635359116023
+            },
+            "interior": {
+              "action_accuracy": 0.5220994475138122,
+              "macro_f1": 0.4676361113877554,
+              "prediction_consistency": 0.9668508287292817
+            },
+            "redundant": {
+              "action_accuracy": 0.5248618784530387,
+              "macro_f1": 0.46880317316500797,
+              "prediction_consistency": 0.9779005524861878
+            },
+            "worst_case_accuracy": 0.5082872928176796
+          },
+          "selected_models": {
+            "logit:C=1.0": 2,
+            "logit:C=0.1": 4
+          }
+        },
+        "credal_hull": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4843483846249843,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4843483846249843,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4843483846249843,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4843483846249843,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.5386740331491713
+          },
+          "selected_models": {
+            "logit:C=10.0": 1,
+            "logit:C=0.1": 5
+          }
+        }
+      },
+      "credal_hull_vs_full_set": {
+        "canonical": {
+          "mean": 0.03064627134340995,
+          "ci95_low": -0.0028601190476190805,
+          "ci95_high": 0.06799349729590529,
+          "probability_positive": 0.946
+        },
+        "duplicate": {
+          "mean": 0.044164767001921304,
+          "ci95_low": 0.010723143754211415,
+          "ci95_high": 0.07821776755394895,
+          "probability_positive": 0.993
+        },
+        "interior": {
+          "mean": 0.018655561706109543,
+          "ci95_low": -0.014247055078000625,
+          "ci95_high": 0.05149265031332261,
+          "probability_positive": 0.8495
+        },
+        "redundant": {
+          "mean": 0.03855962952353727,
+          "ci95_low": 0.0,
+          "ci95_high": 0.07713498622589532,
+          "probability_positive": 0.9735
+        },
+        "worst_case": {
+          "mean": 0.1430757509829066,
+          "ci95_low": 0.10277243589743598,
+          "ci95_high": 0.1854866633902242,
+          "probability_positive": 1.0
+        }
+      },
+      "credal_hull_vs_hull_vertices": {
+        "canonical": {
+          "mean": 0.03567560604782964,
+          "ci95_low": -0.0028093855138704342,
+          "ci95_high": 0.07608695652173914,
+          "probability_positive": 0.957
+        },
+        "duplicate": {
+          "mean": 0.03567560604782964,
+          "ci95_low": -0.0028093855138704342,
+          "ci95_high": 0.07608695652173914,
+          "probability_positive": 0.957
+        },
+        "interior": {
+          "mean": 0.03567560604782964,
+          "ci95_low": -0.0028093855138704342,
+          "ci95_high": 0.07608695652173914,
+          "probability_positive": 0.957
+        },
+        "redundant": {
+          "mean": 0.03567560604782964,
+          "ci95_low": -0.0028093855138704342,
+          "ci95_high": 0.07608695652173914,
+          "probability_positive": 0.957
+        },
+        "worst_case": {
+          "mean": 0.03571702498364598,
+          "ci95_low": -0.005649717514124299,
+          "ci95_high": 0.07781347804530385,
+          "probability_positive": 0.948
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "metrics": {
+        "point_mean": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.43922651933701656,
+              "macro_f1": 0.4445058010251191,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.430939226519337,
+              "macro_f1": 0.4407687425883336,
+              "prediction_consistency": 0.919889502762431
+            },
+            "interior": {
+              "action_accuracy": 0.44751381215469616,
+              "macro_f1": 0.45555365461635566,
+              "prediction_consistency": 0.9668508287292817
+            },
+            "redundant": {
+              "action_accuracy": 0.43370165745856354,
+              "macro_f1": 0.43612320379563857,
+              "prediction_consistency": 0.9171270718232044
+            },
+            "worst_case_accuracy": 0.40607734806629836
+          },
+          "selected_models": {
+            "rbf:C=0.3,gamma=0.3": 2,
+            "rbf:C=30.0,gamma=scale": 1,
+            "rbf:C=3.0,gamma=scale": 2,
+            "rbf:C=3.0,gamma=0.3": 1
+          }
+        },
+        "set_moments": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5303867403314917,
+              "macro_f1": 0.46601966596544914,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.4686399058015764,
+              "prediction_consistency": 0.9585635359116023
+            },
+            "interior": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4752950778989018,
+              "prediction_consistency": 0.9723756906077348
+            },
+            "redundant": {
+              "action_accuracy": 0.5331491712707183,
+              "macro_f1": 0.47599310551227786,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "worst_case_accuracy": 0.511049723756906
+          },
+          "selected_models": {
+            "logit:C=0.1": 6
+          }
+        },
+        "full_set": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.46217972782557376,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.505524861878453,
+              "macro_f1": 0.45267956741704113,
+              "prediction_consistency": 0.8314917127071824
+            },
+            "interior": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.4522686804939637,
+              "prediction_consistency": 0.850828729281768
+            },
+            "redundant": {
+              "action_accuracy": 0.5138121546961326,
+              "macro_f1": 0.4607456671799722,
+              "prediction_consistency": 0.7651933701657458
+            },
+            "worst_case_accuracy": 0.38950276243093923
+          },
+          "selected_models": {
+            "logit:C=10.0": 2,
+            "logit:C=1.0": 3,
+            "logit:C=0.1": 1
+          }
+        },
+        "hull_vertices": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.4419889502762431,
+              "macro_f1": 0.42605816234897276,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4419889502762431,
+              "macro_f1": 0.42605816234897276,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.4419889502762431,
+              "macro_f1": 0.42605816234897276,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.4419889502762431,
+              "macro_f1": 0.42605816234897276,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.4419889502762431
+          },
+          "selected_models": {
+            "rbf:C=0.3,gamma=scale": 1,
+            "rbf:C=3.0,gamma=scale": 1,
+            "logit:C=0.1": 3,
+            "logit:C=1.0": 1
+          }
+        },
+        "credal_current": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.48087279304712105,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5386740331491713,
+              "macro_f1": 0.4841523616505348,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "interior": {
+              "action_accuracy": 0.5303867403314917,
+              "macro_f1": 0.469676986500914,
+              "prediction_consistency": 0.9751381215469613
+            },
+            "redundant": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.47797727543968144,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "worst_case_accuracy": 0.5138121546961326
+          },
+          "selected_models": {
+            "logit:C=0.1": 6
+          }
+        },
+        "credal_hull": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47006359800335856,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47006359800335856,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47006359800335856,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47006359800335856,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.5276243093922652
+          },
+          "selected_models": {
+            "logit:C=0.1": 6
+          }
+        }
+      },
+      "credal_hull_vs_full_set": {
+        "canonical": {
+          "mean": 0.03552602542624928,
+          "ci95_low": 0.0027470645792563504,
+          "ci95_high": 0.06906555608270455,
+          "probability_positive": 0.978
+        },
+        "duplicate": {
+          "mean": 0.022586023879950214,
+          "ci95_low": -0.008600387070828915,
+          "ci95_high": 0.05556331471135933,
+          "probability_positive": 0.8915
+        },
+        "interior": {
+          "mean": 0.024930187090688803,
+          "ci95_low": -0.008310249307479256,
+          "ci95_high": 0.06011085537131847,
+          "probability_positive": 0.917
+        },
+        "redundant": {
+          "mean": 0.014328164919186892,
+          "ci95_low": -0.02203856749311295,
+          "ci95_high": 0.052792602996254635,
+          "probability_positive": 0.7495
+        },
+        "worst_case": {
+          "mean": 0.13767616807893976,
+          "ci95_low": 0.1013698630136986,
+          "ci95_high": 0.1758241758241758,
+          "probability_positive": 1.0
+        }
+      },
+      "credal_hull_vs_hull_vertices": {
+        "canonical": {
+          "mean": 0.08543439330021789,
+          "ci95_low": 0.03475244329706802,
+          "ci95_high": 0.13461538461538458,
+          "probability_positive": 0.999
+        },
+        "duplicate": {
+          "mean": 0.08543439330021789,
+          "ci95_low": 0.03475244329706802,
+          "ci95_high": 0.13461538461538458,
+          "probability_positive": 0.999
+        },
+        "interior": {
+          "mean": 0.08543439330021789,
+          "ci95_low": 0.03475244329706802,
+          "ci95_high": 0.13461538461538458,
+          "probability_positive": 0.999
+        },
+        "redundant": {
+          "mean": 0.08543439330021789,
+          "ci95_low": 0.03475244329706802,
+          "ci95_high": 0.13461538461538458,
+          "probability_positive": 0.999
+        },
+        "worst_case": {
+          "mean": 0.08649004900000228,
+          "ci95_low": 0.032693117121906895,
+          "ci95_high": 0.13624287837503096,
+          "probability_positive": 0.9995
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "metrics": {
+        "point_mean": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.45027624309392267,
+              "macro_f1": 0.4416550911736181,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4613259668508287,
+              "macro_f1": 0.44991072545486827,
+              "prediction_consistency": 0.9226519337016574
+            },
+            "interior": {
+              "action_accuracy": 0.4613259668508287,
+              "macro_f1": 0.4492254086866094,
+              "prediction_consistency": 0.9281767955801105
+            },
+            "redundant": {
+              "action_accuracy": 0.46685082872928174,
+              "macro_f1": 0.4628132345944036,
+              "prediction_consistency": 0.914364640883978
+            },
+            "worst_case_accuracy": 0.4171270718232044
+          },
+          "selected_models": {
+            "rbf:C=0.3,gamma=scale": 1,
+            "rbf:C=3.0,gamma=scale": 2,
+            "rbf:C=30.0,gamma=scale": 1,
+            "logit:C=1.0": 2
+          }
+        },
+        "set_moments": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.4972375690607735,
+              "macro_f1": 0.46552986400327806,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4861878453038674,
+              "macro_f1": 0.46002242438216934,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "interior": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.47084103601558863,
+              "prediction_consistency": 0.9696132596685083
+            },
+            "redundant": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.46730099014383636,
+              "prediction_consistency": 0.9502762430939227
+            },
+            "worst_case_accuracy": 0.48066298342541436
+          },
+          "selected_models": {
+            "logit:C=0.1": 4,
+            "logit:C=1.0": 1,
+            "rbf:C=0.3,gamma=0.3": 1
+          }
+        },
+        "full_set": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5027624309392266,
+              "macro_f1": 0.47786538696846687,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.4889502762430939,
+              "macro_f1": 0.45443918890324436,
+              "prediction_consistency": 0.8287292817679558
+            },
+            "interior": {
+              "action_accuracy": 0.5082872928176796,
+              "macro_f1": 0.4592310773887551,
+              "prediction_consistency": 0.8453038674033149
+            },
+            "redundant": {
+              "action_accuracy": 0.4972375690607735,
+              "macro_f1": 0.4406195030697219,
+              "prediction_consistency": 0.7513812154696132
+            },
+            "worst_case_accuracy": 0.3784530386740331
+          },
+          "selected_models": {
+            "logit:C=1.0": 2,
+            "logit:C=0.1": 3,
+            "logit:C=10.0": 1
+          }
+        },
+        "hull_vertices": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.4732507968447526,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.4732507968447526,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.4732507968447526,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.49171270718232046,
+              "macro_f1": 0.4732507968447526,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.49171270718232046
+          },
+          "selected_models": {
+            "logit:C=0.1": 5,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        },
+        "credal_current": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.4616692165283443,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.505524861878453,
+              "macro_f1": 0.4687728783758729,
+              "prediction_consistency": 0.9585635359116023
+            },
+            "interior": {
+              "action_accuracy": 0.505524861878453,
+              "macro_f1": 0.4646710176321008,
+              "prediction_consistency": 0.9723756906077348
+            },
+            "redundant": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.47856901987345907,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "worst_case_accuracy": 0.4889502762430939
+          },
+          "selected_models": {
+            "logit:C=0.1": 4,
+            "logit:C=1.0": 1,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        },
+        "credal_hull": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.494475138121547,
+              "macro_f1": 0.45518119392433426,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.494475138121547,
+              "macro_f1": 0.45518119392433426,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.494475138121547,
+              "macro_f1": 0.45518119392433426,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.494475138121547,
+              "macro_f1": 0.45518119392433426,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.494475138121547
+          },
+          "selected_models": {
+            "logit:C=0.1": 5,
+            "rbf:C=0.3,gamma=scale": 1
+          }
+        }
+      },
+      "credal_hull_vs_full_set": {
+        "canonical": {
+          "mean": -0.008215338368394847,
+          "ci95_low": -0.047094682979378265,
+          "ci95_high": 0.030557683379758633,
+          "probability_positive": 0.325
+        },
+        "duplicate": {
+          "mean": 0.005218039894039752,
+          "ci95_low": -0.04033353786816271,
+          "ci95_high": 0.049048487187160324,
+          "probability_positive": 0.5585
+        },
+        "interior": {
+          "mean": -0.01389263960142837,
+          "ci95_low": -0.053674594496081654,
+          "ci95_high": 0.02717391304347827,
+          "probability_positive": 0.226
+        },
+        "redundant": {
+          "mean": -0.0032639070309070386,
+          "ci95_low": -0.04545454545454547,
+          "ci95_high": 0.0393258426966292,
+          "probability_positive": 0.406
+        },
+        "worst_case": {
+          "mean": 0.11635453659495403,
+          "ci95_low": 0.07649752088265514,
+          "ci95_high": 0.1577572404939017,
+          "probability_positive": 1.0
+        }
+      },
+      "credal_hull_vs_hull_vertices": {
+        "canonical": {
+          "mean": 0.0026685716184118,
+          "ci95_low": -0.02997275204359673,
+          "ci95_high": 0.03753720324824178,
+          "probability_positive": 0.529
+        },
+        "duplicate": {
+          "mean": 0.0026685716184118,
+          "ci95_low": -0.02997275204359673,
+          "ci95_high": 0.03753720324824178,
+          "probability_positive": 0.529
+        },
+        "interior": {
+          "mean": 0.0026685716184118,
+          "ci95_low": -0.02997275204359673,
+          "ci95_high": 0.03753720324824178,
+          "probability_positive": 0.529
+        },
+        "redundant": {
+          "mean": 0.0026685716184118,
+          "ci95_low": -0.02997275204359673,
+          "ci95_high": 0.03753720324824178,
+          "probability_positive": 0.529
+        },
+        "worst_case": {
+          "mean": 0.00260508355538136,
+          "ci95_low": -0.03038884467639005,
+          "ci95_high": 0.035621344201667925,
+          "probability_positive": 0.533
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "metrics": {
+        "point_mean": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.46408839779005523,
+              "macro_f1": 0.47484127320629566,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.43646408839779005,
+              "macro_f1": 0.4417042343386028,
+              "prediction_consistency": 0.914364640883978
+            },
+            "interior": {
+              "action_accuracy": 0.45027624309392267,
+              "macro_f1": 0.45844761149674623,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "redundant": {
+              "action_accuracy": 0.4558011049723757,
+              "macro_f1": 0.46015236148327615,
+              "prediction_consistency": 0.9226519337016574
+            },
+            "worst_case_accuracy": 0.4116022099447514
+          },
+          "selected_models": {
+            "rbf:C=3.0,gamma=scale": 3,
+            "rbf:C=3.0,gamma=0.3": 1,
+            "rbf:C=0.3,gamma=scale": 1,
+            "rbf:C=0.3,gamma=0.3": 1
+          }
+        },
+        "set_moments": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.48967234650212627,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5331491712707183,
+              "macro_f1": 0.48776755588095805,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "interior": {
+              "action_accuracy": 0.5469613259668509,
+              "macro_f1": 0.5024833243783825,
+              "prediction_consistency": 0.9337016574585635
+            },
+            "redundant": {
+              "action_accuracy": 0.5193370165745856,
+              "macro_f1": 0.47126894676521575,
+              "prediction_consistency": 0.9558011049723757
+            },
+            "worst_case_accuracy": 0.505524861878453
+          },
+          "selected_models": {
+            "logit:C=0.1": 4,
+            "logit:C=1.0": 2
+          }
+        },
+        "full_set": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5248618784530387,
+              "macro_f1": 0.49935137933032453,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.511049723756906,
+              "macro_f1": 0.46391578084278007,
+              "prediction_consistency": 0.856353591160221
+            },
+            "interior": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.48932585700029296,
+              "prediction_consistency": 0.8480662983425414
+            },
+            "redundant": {
+              "action_accuracy": 0.4889502762430939,
+              "macro_f1": 0.4507133055464669,
+              "prediction_consistency": 0.8149171270718232
+            },
+            "worst_case_accuracy": 0.4198895027624309
+          },
+          "selected_models": {
+            "logit:C=1.0": 2,
+            "logit:C=0.1": 3,
+            "logit:C=10.0": 1
+          }
+        },
+        "hull_vertices": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.4882203502123555,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.4882203502123555,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.4882203502123555,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.5,
+              "macro_f1": 0.4882203502123555,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.5
+          },
+          "selected_models": {
+            "logit:C=0.1": 4,
+            "logit:C=1.0": 2
+          }
+        },
+        "credal_current": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.4940129254516053,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.4814872957730101,
+              "prediction_consistency": 0.9419889502762431
+            },
+            "interior": {
+              "action_accuracy": 0.5414364640883977,
+              "macro_f1": 0.4990941458379852,
+              "prediction_consistency": 0.9585635359116023
+            },
+            "redundant": {
+              "action_accuracy": 0.5276243093922652,
+              "macro_f1": 0.47880297883561845,
+              "prediction_consistency": 0.9640883977900553
+            },
+            "worst_case_accuracy": 0.505524861878453
+          },
+          "selected_models": {
+            "logit:C=0.1": 4,
+            "logit:C=1.0": 2
+          }
+        },
+        "credal_hull": {
+          "regimes": {
+            "canonical": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.4903622642400287,
+              "prediction_consistency": 1.0
+            },
+            "duplicate": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.4903622642400287,
+              "prediction_consistency": 1.0
+            },
+            "interior": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.4903622642400287,
+              "prediction_consistency": 1.0
+            },
+            "redundant": {
+              "action_accuracy": 0.5359116022099447,
+              "macro_f1": 0.4903622642400287,
+              "prediction_consistency": 1.0
+            },
+            "worst_case_accuracy": 0.5359116022099447
+          },
+          "selected_models": {
+            "logit:C=0.1": 5,
+            "logit:C=1.0": 1
+          }
+        }
+      },
+      "credal_hull_vs_full_set": {
+        "canonical": {
+          "mean": 0.011483220853339186,
+          "ci95_low": -0.022439290676900713,
+          "ci95_high": 0.04670329670329665,
+          "probability_positive": 0.722
+        },
+        "duplicate": {
+          "mean": 0.025219013667878324,
+          "ci95_low": -0.01416734115742617,
+          "ci95_high": 0.06179850791349526,
+          "probability_positive": 0.898
+        },
+        "interior": {
+          "mean": 0.008681771491138322,
+          "ci95_low": -0.02446494340639592,
+          "ci95_high": 0.04069925429726992,
+          "probability_positive": 0.6655
+        },
+        "redundant": {
+          "mean": 0.046700578894405875,
+          "ci95_low": 0.008570818070818064,
+          "ci95_high": 0.0817550670001119,
+          "probability_positive": 0.992
+        },
+        "worst_case": {
+          "mean": 0.11621904639312249,
+          "ci95_low": 0.08100558659217877,
+          "ci95_high": 0.1538461538461538,
+          "probability_positive": 1.0
+        }
+      },
+      "credal_hull_vs_hull_vertices": {
+        "canonical": {
+          "mean": 0.03595666375390671,
+          "ci95_low": -0.0027472527472527375,
+          "ci95_high": 0.0769285714285714,
+          "probability_positive": 0.957
+        },
+        "duplicate": {
+          "mean": 0.03595666375390671,
+          "ci95_low": -0.0027472527472527375,
+          "ci95_high": 0.0769285714285714,
+          "probability_positive": 0.957
+        },
+        "interior": {
+          "mean": 0.03595666375390671,
+          "ci95_low": -0.0027472527472527375,
+          "ci95_high": 0.0769285714285714,
+          "probability_positive": 0.957
+        },
+        "redundant": {
+          "mean": 0.03595666375390671,
+          "ci95_low": -0.0027472527472527375,
+          "ci95_high": 0.0769285714285714,
+          "probability_positive": 0.957
+        },
+        "worst_case": {
+          "mean": 0.03651333612282877,
+          "ci95_low": -0.0052927784161028125,
+          "ci95_high": 0.07507582338580436,
+          "probability_positive": 0.953
+        }
+      }
+    }
+  ]
+}

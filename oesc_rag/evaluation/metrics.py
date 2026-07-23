@@ -161,7 +161,12 @@ def correct_supported_answer_rate(
     results: list[PipelineResult],
     gold: dict[str, BenchmarkSample],
 ) -> float:
-    """P(answer correct AND all claims supported | predict=answer)."""
+    """Dataset-level joint rate of correct, fully supported answers.
+
+    This metric divides by all evaluated samples, not only answered samples.
+    It therefore rewards useful supported coverage while remaining zero for
+    systems that never answer.
+    """
     answered = [r for r in results if r.predicted_action == "answer"]
     if not answered:
         return 0.0

@@ -11,6 +11,7 @@ import copy
 import json
 import pickle
 import sys
+import warnings
 from collections import defaultdict
 from pathlib import Path
 
@@ -25,9 +26,20 @@ from sklearn.svm import SVC
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+# NumPy 2.0 + macOS Accelerate can emit spurious floating-point status
+# warnings from sklearn's internal matmul even when all values stay finite.
+# Keep every other RuntimeWarning visible.
+warnings.filterwarnings(
+    "ignore",
+    message=r"(divide by zero|overflow|invalid value) encountered in matmul",
+    category=RuntimeWarning,
+    module=r"sklearn\..*",
+)
+
 from oesc_rag.controller.credal_controller import CredalMemoryController, credal_vector  # noqa: E402
 from oesc_rag.data.build_benchmark import load_benchmark  # noqa: E402
 from oesc_rag.evaluation.metrics import summarize  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import (  # noqa: E402
     CandidateAnswer,
     Claim,
@@ -222,7 +234,7 @@ def main() -> None:
         vec = credal_vector(
             StateFeatures(**row["features"]),
             previous_features=_previous_features(row),
-            time_sensitive=bool(sample.time_sensitive),
+            time_sensitive=is_time_sensitive(sample.question),
         )
         vectors.append(vec)
         labels.append(sample.gold_state)
@@ -267,6 +279,8 @@ def main() -> None:
     else:
         Xtr = np.asarray(train_vectors, dtype=float)
         ytr = np.asarray([label_to_idx[y] for y in train_labels], dtype=int)
+        if not np.all(np.isfinite(Xtr)):
+            raise ValueError("non-finite credal calibrator training matrix")
         cv_report = {}
         best_score = -1e9
         candidates = [float(c.strip()) for c in args.tune_c.split(",") if c.strip()]
@@ -412,13 +426,17 @@ def main() -> None:
             state = predictor.predict(
                 features,
                 previous_features=previous,
-                time_sensitive=bool(sample.time_sensitive),
+                time_sensitive=is_time_sensitive(sample.question),
                 num_claims=_num_claims(row),
                 round_idx=_round_idx(row),
             )
         else:
             vec = np.asarray(
-                credal_vector(features, previous_features=previous, time_sensitive=bool(sample.time_sensitive)),
+                credal_vector(
+                    features,
+                    previous_features=previous,
+                    time_sensitive=is_time_sensitive(sample.question),
+                ),
                 dtype=float,
             ).reshape(1, -1)
             state = label_names[int(predictor.predict(vec)[0])]

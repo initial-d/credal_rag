@@ -21,12 +21,15 @@ import json
 import sys
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from oesc_rag.controller.rule_classifier import classify_state  # noqa: E402
 from oesc_rag.controller.learned_classifier import LearnedClassifier  # noqa: E402
 from oesc_rag.controller.credal_controller import CredalEvidenceController  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import STATE_TO_ACTION, StateFeatures  # noqa: E402
 
 
@@ -36,12 +39,15 @@ def main() -> None:
     parser.add_argument("--controller", choices=["rule", "learned", "hybrid", "credal"], required=True)
     parser.add_argument("--benchmark", default="data/benchmark/samples_full.json")
     parser.add_argument("--model-path", default="data/models/state_classifier_logistic.pkl")
+    parser.add_argument("--config", default=None, help="Optional pipeline YAML whose rule thresholds should be used.")
+    parser.add_argument("--out", default=None, help="Output path; defaults to overwriting --results for compatibility.")
     args = parser.parse_args()
 
     with open(args.results, "rb") as f:
         data = json.loads(f.read().decode("utf-8", "replace"))
 
-    # Load benchmark for time_sensitive flag
+    # Load benchmark questions. Time sensitivity must be inferred from the
+    # visible question, never copied from the benchmark construction label.
     from oesc_rag.data.build_benchmark import load_benchmark
     samples = load_benchmark(args.benchmark)
     gold = {s.id: s for s in samples}
@@ -51,13 +57,17 @@ def main() -> None:
         learned = LearnedClassifier()
         learned.load(args.model_path)
     credal = CredalEvidenceController()
+    thresholds = None
+    if args.config:
+        with open(args.config, "r", encoding="utf-8") as f:
+            thresholds = yaml.safe_load(f).get("thresholds", {})
 
     changed = 0
     for r in data:
         sid = r["sample_id"]
         feats = StateFeatures(**r["features"])
         sample = gold.get(sid)
-        time_sensitive = sample.time_sensitive if sample else False
+        time_sensitive = is_time_sensitive(sample.question) if sample else False
         num_claims = sum(len(a.get("claims", [])) for a in r.get("candidate_answers", []))
         rounds = r.get("rounds") or []
         cur_round_idx = rounds[-1].get("round_idx", 0) if rounds else 0
@@ -68,7 +78,12 @@ def main() -> None:
                 break
 
         if args.controller == "rule":
-            new_state = classify_state(feats, num_claims=num_claims, time_sensitive=time_sensitive)
+            new_state = classify_state(
+                feats,
+                thresholds=thresholds,
+                num_claims=num_claims,
+                time_sensitive=time_sensitive,
+            )
         elif args.controller == "learned":
             # Mirror the pipeline _classify guard: no verifiable claims -> unanswerable
             if num_claims == 0:
@@ -98,8 +113,11 @@ def main() -> None:
             changed += 1
         r["predicted_state"] = new_state
         r["predicted_action"] = new_action
+        r.setdefault("metadata", {})["time_sensitivity_source"] = "question_text_heuristic"
+        r["metadata"]["strict_no_leakage"] = True
 
-    out = Path(args.results)
+    out = Path(args.out or args.results)
+    out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
     print(f"Re-classified {len(data)} samples, {changed} changed -> {out}")

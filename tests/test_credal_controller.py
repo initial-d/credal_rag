@@ -5,7 +5,10 @@ import unittest
 import numpy as np
 
 from oesc_rag.controller.credal_controller import (
+    MAX_CALIBRATOR_CONTRACTION_RATIO,
+    bounded_contraction_ratio,
     credal_diagnostics,
+    credal_vector,
     get_extreme_distributions,
 )
 from oesc_rag.types import STATE_LABELS, StateFeatures
@@ -30,6 +33,34 @@ def _features(**overrides: float) -> StateFeatures:
 
 
 class CredalControllerTests(unittest.TestCase):
+    def test_calibrator_vector_bounds_near_zero_previous_diameter(self) -> None:
+        previous = _features(
+            need_coverage=1.0,
+            answer_support=1.0,
+            source_conflict=0.0,
+            answer_disagreement=0.0,
+            claim_disagreement=0.0,
+            retrieval_novelty=0.0,
+            freshness=1.0,
+            intent_ambiguity=0.0,
+            critical_need_recall=1.0,
+        )
+        current = _features(
+            need_coverage=0.0,
+            answer_support=0.0,
+            source_conflict=1.0,
+            answer_disagreement=1.0,
+            claim_disagreement=1.0,
+            retrieval_novelty=1.0,
+            freshness=0.0,
+            intent_ambiguity=1.0,
+            critical_need_recall=0.0,
+        )
+        vector = credal_vector(current, previous_features=previous, time_sensitive=True)
+        self.assertTrue(np.all(np.isfinite(np.asarray(vector, dtype=float))))
+        self.assertLessEqual(vector[-3], MAX_CALIBRATOR_CONTRACTION_RATIO)
+        self.assertEqual(bounded_contraction_ratio(float("inf")), MAX_CALIBRATOR_CONTRACTION_RATIO)
+
     def test_each_expert_is_a_state_distribution(self) -> None:
         for mode, expected_views in (("controller", 5), ("separated", 6)):
             distributions = get_extreme_distributions(

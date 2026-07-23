@@ -1,0 +1,43 @@
+{
+  "oracle_rule": "Gold state/action is recomputed after each retrieval round from the documents visible by that round. Missing becomes sufficient once all support is visible; outdated becomes sufficient once fresh evidence is visible; conflict requires both the supported and conflicting claims; absent support becomes unanswerable only after no support remains in the accessible pool.",
+  "runs": [
+    {
+      "label": "DeepSeek-v3.2",
+      "results": "data/results/round_aligned/deepseek32_esc_minilm.json",
+      "questions": 240,
+      "round_instances": 362,
+      "state_instances": {
+        "sufficient": 103,
+        "missing": 40,
+        "conflicting": 46,
+        "unanswerable": 72,
+        "underspecified": 61,
+        "outdated": 40
+      },
+      "questions_with_gold_transition": 42,
+      "transition_counts": {
+        "missing -> sufficient": 25,
+        "outdated -> sufficient": 17
+      }
+    },
+    {
+      "label": "DeepSeek-v3",
+      "results": "data/results/round_aligned/deepseek3_esc_minilm.json",
+      "questions": 240,
+      "round_instances": 338,
+      "state_instances": {
+        "unanswerable": 73,
+        "missing": 40,
+        "sufficient": 88,
+        "conflicting": 46,
+        "underspecified": 51,
+        "outdated": 40
+      },
+      "questions_with_gold_transition": 31,
+      "transition_counts": {
+        "missing -> sufficient": 19,
+        "outdated -> sufficient": 12
+      }
+    }
+  ]
+}

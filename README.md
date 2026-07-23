@@ -81,6 +81,14 @@ python scripts/smoke_test.py
 python -m unittest discover -s tests -v
 ```
 
+## Paper-review artifacts
+
+The `artifacts/` directory contains the question identifiers, fixed
+round-aligned traces, and compact reports used for the paper's primary audits.
+These files contain no API credentials. See
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for the exact mapping between
+released artifacts, scripts, and reported tests.
+
 ## Security and privacy
 
 - Never commit credentials, private endpoints, provider-specific routing

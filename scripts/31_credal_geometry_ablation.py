@@ -15,6 +15,7 @@ import math
 import pickle
 import statistics
 import sys
+import warnings
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -29,9 +30,21 @@ from sklearn.svm import SVC
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from oesc_rag.controller.credal_controller import credal_diagnostics, extreme_distributions  # noqa: E402
+warnings.filterwarnings(
+    "ignore",
+    message=r"(divide by zero|overflow|invalid value) encountered in matmul",
+    category=RuntimeWarning,
+    module=r"sklearn\..*",
+)
+
+from oesc_rag.controller.credal_controller import (  # noqa: E402
+    bounded_contraction_ratio,
+    credal_diagnostics,
+    extreme_distributions,
+)
 from oesc_rag.data.build_benchmark import load_benchmark  # noqa: E402
 from oesc_rag.evaluation.metrics import summarize  # noqa: E402
+from oesc_rag.pipeline.freshness_scorer import is_time_sensitive  # noqa: E402
 from oesc_rag.types import (  # noqa: E402
     CandidateAnswer,
     Claim,
@@ -230,7 +243,8 @@ def _fit_train_cv(X: np.ndarray, y: np.ndarray, seed: int, objective: str, tune_
 def _feature_vector(row: dict, sample, feature_set: str) -> list[float]:
     features = StateFeatures(**row["features"])
     previous = _previous_features(row)
-    diag = credal_diagnostics(features, previous_features=previous, time_sensitive=bool(sample.time_sensitive))
+    time_sensitive = is_time_sensitive(sample.question)
+    diag = credal_diagnostics(features, previous_features=previous, time_sensitive=time_sensitive)
     raw = features.as_vector()
     center = [diag.center[s] for s in STATE_LABELS]
     lower = [diag.lower[s] for s in STATE_LABELS]
@@ -238,7 +252,7 @@ def _feature_vector(row: dict, sample, feature_set: str) -> list[float]:
     diameter = [diag.diameter]
     dynamics = [
         diag.diameter,
-        diag.contraction_ratio if diag.contraction_ratio is not None else 1.0,
+        bounded_contraction_ratio(diag.contraction_ratio),
         diag.center_shift if diag.center_shift is not None else 0.0,
         1.0 if diag.triggered_shift else 0.0,
     ]
@@ -255,7 +269,7 @@ def _feature_vector(row: dict, sample, feature_set: str) -> list[float]:
     if feature_set == "raw_plus_dynamics":
         return raw + center + lower + upper + dynamics
     if feature_set == "full_credal":
-        extremes = extreme_distributions(features, time_sensitive=bool(sample.time_sensitive)).reshape(-1).tolist()
+        extremes = extreme_distributions(features, time_sensitive=time_sensitive).reshape(-1).tolist()
         return raw + center + lower + upper + dynamics + extremes
     raise ValueError(f"unknown feature set: {feature_set}")
 

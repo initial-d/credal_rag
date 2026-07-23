@@ -22,12 +22,34 @@ from ..types import STATE_LABELS, StateFeatures
 from .rule_classifier import classify_state
 
 
+# TV diameters lie in [0, 1], but their round-to-round ratio is formally
+# unbounded when the previous diameter is nearly zero.  Bound only the value
+# exposed to statistical calibrators; the raw diagnostic remains available.
+# Current ESC-Bench/OESC-Real logs max out below 2.44, so this guard does not
+# alter any reported example.
+MAX_CALIBRATOR_CONTRACTION_RATIO = 4.0
+
+
 _STATE_TO_IDX = {s: i for i, s in enumerate(STATE_LABELS)}
+
+
+def bounded_contraction_ratio(value: Optional[float]) -> float:
+    """Return a finite contraction-ratio feature for downstream calibrators."""
+
+    ratio = 1.0 if value is None else float(value)
+    if not np.isfinite(ratio):
+        ratio = MAX_CALIBRATOR_CONTRACTION_RATIO
+    return min(max(ratio, 0.0), MAX_CALIBRATOR_CONTRACTION_RATIO)
 
 
 @dataclass(frozen=True)
 class CredalDiagnostics:
-    """Geometric diagnostics of the evidence-state credal set."""
+    """Geometry of the score-induced diagnostic credal set.
+
+    ``center`` is retained as a serialized compatibility name for the
+    arithmetic mean of the listed generators. It is not an invariant centroid
+    of the convex hull: duplicate or interior generators can change it.
+    """
 
     diameter: float
     contraction_ratio: Optional[float]
@@ -290,7 +312,11 @@ def credal_diagnostics(
     initial_only: bool = False,
     expert_mode: str = "controller",
 ) -> CredalDiagnostics:
-    """Compute credal geometry and lower/upper state probabilities."""
+    """Compute generator-mean and convex-hull diagnostic coordinates.
+
+    The normalized generator scores are not asserted to be calibrated or to
+    contain the unknown true conditional distribution.
+    """
 
     dists = get_extreme_distributions(features, time_sensitive=time_sensitive, expert_mode=expert_mode)
     pairwise = [
@@ -486,12 +512,12 @@ def credal_vector(
     time_sensitive: bool = False,
     expert_mode: str = "controller",
 ) -> list[float]:
-    """Vectorize a round as observable credal geometry.
+    """Vectorize a round as a hybrid point--set diagnostic summary.
 
-    This is intentionally not a flat replacement for ``StateFeatures``: it
-    includes lower, upper, and center probabilities over evidence states plus
-    diameter dynamics, so a downstream calibrator sees the set-valued belief
-    object rather than only point diagnostics.
+    The vector includes raw features, the listed-generator mean, coordinate
+    lower/upper masses, and diameter dynamics.  It is not a complete encoding
+    of the convex hull: distinct hulls can share the compact set functionals,
+    and the listed mean is not invariant to duplicate or interior generators.
     """
 
     diag = credal_diagnostics(
@@ -500,18 +526,23 @@ def credal_vector(
         time_sensitive=time_sensitive,
         expert_mode=expert_mode,
     )
-    return (
+    contraction_ratio = bounded_contraction_ratio(diag.contraction_ratio)
+
+    vector = (
         features.as_vector()
         + [diag.center[s] for s in STATE_LABELS]
         + [diag.lower[s] for s in STATE_LABELS]
         + [diag.upper[s] for s in STATE_LABELS]
         + [
             diag.diameter,
-            diag.contraction_ratio if diag.contraction_ratio is not None else 1.0,
+            contraction_ratio,
             diag.center_shift if diag.center_shift is not None else 0.0,
             1.0 if diag.triggered_shift else 0.0,
         ]
     )
+    if not np.all(np.isfinite(np.asarray(vector, dtype=float))):
+        raise ValueError("credal_vector produced a non-finite feature")
+    return vector
 
 
 class CredalMemoryController:
@@ -608,7 +639,7 @@ class CredalMemoryController:
 
 
 class CredalCalibratorController:
-    """Train/test calibrated controller over credal geometry.
+    """Train/test calibrated controller over a point--set diagnostic vector.
 
     The serialized model is produced by ``scripts/25_train_credal_memory.py``.
     It receives the same credal vector used by the memory controller: raw OESC
